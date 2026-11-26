@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --color-bone: #f4f1ea;
+  --color-ink: #0e0e0e;
+  --color-lime: #d6ff3d;
+  --color-lime-deep: #b8e01f;
+  --color-board: #ffffff;
+  --color-slate: #55524b;
+  --color-kraft: #b5875a;
+  --color-kraft-deep: #7a5232;
+  --color-flute: #e6dccb;
+  --color-cut: #c8102e;
+  --color-rule: #dad5ca;
+  --color-control: #7d7a72;
+
+  --radius-control: 2px;
+  --radius-card: 4px;
+
+  --text-display: clamp(2.25rem, 1.4rem + 4vw, 4.5rem);
+  --text-display--line-height: 1.02;
+  --text-h1: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+  --text-h1--line-height: 1.08;
+  --text-h2: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+  --text-h2--line-height: 1.15;
+  --text-h3: 1.25rem;
+  --text-h3--line-height: 1.25;
+
+  --ease-out-quick: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.55;
+    font-variation-settings: "wdth" 100;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      font-size: 1.0625rem;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  .on-ink :focus-visible {
+    outline-color: var(--color-lime);
+  }
+
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility font-display {
+  font-variation-settings: "wdth" 120;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+@utility font-heading {
+  font-variation-settings: "wdth" 112;
+  font-weight: 750;
+}
+
+@utility font-subheading {
+  font-variation-settings: "wdth" 106;
+  font-weight: 650;
+}
+
+@utility font-condensed {
+  font-variation-settings: "wdth" 87.5;
+}
+
+@utility link {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: background-color 150ms var(--ease-out-quick);
+  &:hover {
+    background-color: var(--color-lime);
+  }
+}
+
+@utility pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

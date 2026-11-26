@@ -1,0 +1,398 @@
+supplier_offer_id,variant_id,supplier_id,supplier_name,supplier_product_name,supplier_product_code,supplier_material,supplier_dimensions,supplier_gsm,supplier_pack_quantity,price_value,price_currency,price_unit,moq,source_id,verification_status
+OFF-0001,VAR-LID-HIPS-63MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 4 oz cup,,HIPS,63 mm,,1000,,,,,SRC-VANTA-001,source_stated
+OFF-0002,VAR-LID-HIPS-80MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 8 oz cup,,HIPS,80 mm,,1000,,,,,SRC-VANTA-002,source_stated
+OFF-0003,VAR-LID-HIPS-90MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 10 oz cup,,HIPS,90 mm,,1000,,,,,SRC-VANTA-003,source_stated
+OFF-0004,VAR-LID-HIPS-90MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 11 oz cup,,HIPS,90 mm,,1000,,,,,SRC-VANTA-004,source_stated
+OFF-0005,VAR-LID-HIPS-90MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 12 oz cup,,HIPS,90 mm,,1000,,,,,SRC-VANTA-005,source_stated
+OFF-0006,VAR-LID-HIPS-90MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 16 oz cup,,HIPS,90 mm,,1000,,,,,SRC-VANTA-006,source_stated
+OFF-0007,VAR-LID-HIPS-90MM,SUP-VANTA,Vanta EcoPack,Vanta HIPS cup lid for 20 oz cup,,HIPS,90 mm,,1000,,,,,SRC-VANTA-007,source_stated
+OFF-0008,VAR-CUP-PAPER-NR-30ML,SUP-NR,NR Packaging,NR paper cup 30 ml,,PE coating 15 micron,Top dia 36; bottom dia 28; H 35 (mm; top dia; bottom dia; height),140 up to,500 × 35,,,,,SRC-NR-001,source_stated
+OFF-0009,VAR-CUP-PAPER-NR-35ML,SUP-NR,NR Packaging,NR paper cup 35 ml,,PE coating 15 micron,38; 30; 36 (mm; top dia; bottom dia; height),140 up to,430 × 35,,,,,SRC-NR-002,source_stated
+OFF-0010,VAR-CUP-PAPER-NR-75ML,SUP-NR,NR Packaging,NR paper cup 75 ml,,PE coating 15 micron,50; 36; 52 (mm; top dia; bottom dia; height),180 up to,160 × 48,,,,,SRC-NR-003,source_stated
+OFF-0011,VAR-CUP-PAPER-NR-120ML,SUP-NR,NR Packaging,NR paper cup 120 ml,,PE coating 18 micron,63; 45; 60 (mm; top dia; bottom dia; height),225 up to,20 × 50,,,,,SRC-NR-004,source_stated
+OFF-0012,VAR-CUP-PAPER-NR-150ML,SUP-NR,NR Packaging,NR paper cup 150 ml,,PE coating 18 micron,70; 50; 64.75 (mm; top dia; bottom dia; height),225 up to,20 × 50,,,,,SRC-NR-005,source_stated
+OFF-0013,VAR-CUP-PAPER-NR-180ML,SUP-NR,NR Packaging,NR paper cup 180 ml,,PE coating 18 micron,69; 50; 71 (mm; top dia; bottom dia; height),250 up to,20 × 50,,,,,SRC-NR-006,source_stated
+OFF-0014,VAR-CUP-PAPER-NR-210ML,SUP-NR,NR Packaging,NR paper cup 210 ml,,PE coating 18 micron,72.75; 51; 80 (mm; top dia; bottom dia; height),250 up to,20 × 50,,,,,SRC-NR-007,source_stated
+OFF-0015,VAR-CUP-PAPER-NR-240ML,SUP-NR,NR Packaging,NR paper cup 240 ml,,PE coating 21 micron,79; 55; 90 (mm; top dia; bottom dia; height),300 up to,20 × 50,,,,,SRC-NR-008,source_stated
+OFF-0016,VAR-CUP-PAPER-NR-360ML,SUP-NR,NR Packaging,NR paper cup 360 ml,,PE coating 21 micron,90; 59; 109 (mm; top dia; bottom dia; height),320 up to,20 × 50,,,,,SRC-NR-009,source_stated
+OFF-0017,VAR-CUP-PAPER-NR-480ML,SUP-NR,NR Packaging,NR paper cup 480 ml,,PE coating 21 micron,98; 70; 130 (mm; top dia; bottom dia; height),340 up to,20 × 50,,,,,SRC-NR-010,source_stated
+OFF-0018,VAR-CUP-SW-VANTA-4-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 4 oz,,,62 × 45 × 60 mm,195,1000,,,,,SRC-VANTA-008,source_stated
+OFF-0019,VAR-CUP-SW-VANTA-5-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 5 oz,,,67 × 50 × 63 mm,195,1000,,,,,SRC-VANTA-009,source_stated
+OFF-0020,VAR-CUP-SW-VANTA-8-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 8 oz,,,80 × 56 × 92 mm,248,1000,,,,,SRC-VANTA-010,source_stated
+OFF-0021,VAR-CUP-SW-VANTA-10-OZ-LONG,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 10 oz long,,,80 × 50 × 112 mm,248,1000,,,,,SRC-VANTA-011,source_stated
+OFF-0022,VAR-CUP-SW-VANTA-10-OZ-SHORT,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 10 oz short,,,90 × 60 × 96 mm,298,1000,,,,,SRC-VANTA-012,source_stated
+OFF-0023,VAR-CUP-SW-VANTA-12-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 12 oz,,,90 × 60 × 110 mm,298,1000,,,,,SRC-VANTA-013,source_stated
+OFF-0024,VAR-CUP-SW-VANTA-16-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 16 oz,,,90 × 60 × 137 mm,320,1000,,,,,SRC-VANTA-014,source_stated
+OFF-0025,VAR-CUP-SW-VANTA-20-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Single Wall 20 oz,,,90 × 60 × 160 mm,320,1000,,,,,SRC-VANTA-015,source_stated
+OFF-0026,VAR-CUP-DW-VANTA-4-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 4 oz,,,62 × 45 × 60 mm,195 + 225,500,,,,,SRC-VANTA-016,source_stated
+OFF-0027,VAR-CUP-DW-VANTA-7-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 7 oz,,,73 × 50 × 82 mm,248 + 228,500,,,,,SRC-VANTA-017,source_stated
+OFF-0028,VAR-CUP-DW-VANTA-8-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 8 oz,,,80 × 56 × 92 mm,248 + 245,500,,,,,SRC-VANTA-018,source_stated
+OFF-0029,VAR-CUP-DW-VANTA-10-OZ-LONG,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 10 oz long,,,80 × 50 × 112 mm,248 + 245,500,,,,,SRC-VANTA-019,source_stated
+OFF-0030,VAR-CUP-DW-VANTA-10-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 10 oz,,,90 × 60 × 96 mm,298 + 245,500,,,,,SRC-VANTA-020,source_stated
+OFF-0031,VAR-CUP-DW-VANTA-12-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 12 oz,,,90 × 60 × 110 mm,298 + 245,500,,,,,SRC-VANTA-021,source_stated
+OFF-0032,VAR-CUP-DW-VANTA-16-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 16 oz,,,90 × 60 × 137 mm,320 + 280,500,,,,,SRC-VANTA-022,source_stated
+OFF-0033,VAR-CUP-DW-VANTA-20-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Double Wall 20 oz,,,90 × 60 × 160 mm,320 + 280,500,,,,,SRC-VANTA-023,source_stated
+OFF-0034,VAR-CUP-RW-VANTA-4-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 4 oz,,,62 × 45 × 60 mm,195 + 240,500,,,,,SRC-VANTA-024,source_stated
+OFF-0035,VAR-CUP-RW-VANTA-5-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 5 oz,,,67 × 50 × 63 mm,195 + 240,500,,,,,SRC-VANTA-025,source_stated
+OFF-0036,VAR-CUP-RW-VANTA-6-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 6 oz,,,70 × 50 × 80 mm,195 + 240,500,,,,,SRC-VANTA-026,source_stated
+OFF-0037,VAR-CUP-RW-VANTA-7-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 7 oz,,,73 × 50 × 82 mm,210 + 240,500,,,,,SRC-VANTA-027,source_stated
+OFF-0038,VAR-CUP-RW-VANTA-8-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 8 oz,,,80 × 56 × 92 mm,248 + 240,500,,,,,SRC-VANTA-028,source_stated
+OFF-0039,VAR-CUP-RW-VANTA-10-OZ-LONG,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 10 oz long,,,80 × 50 × 112 mm,248 + 240,500,,,,,SRC-VANTA-029,source_stated
+OFF-0040,VAR-CUP-RW-VANTA-10-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 10 oz,,,90 × 60 × 96 mm,298 + 240,500,,,,,SRC-VANTA-030,source_stated
+OFF-0041,VAR-CUP-RW-VANTA-12-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 12 oz,,,90 × 60 × 110 mm,298 + 240,500,,,,,SRC-VANTA-031,source_stated
+OFF-0042,VAR-CUP-RW-VANTA-16-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 16 oz,,,90 × 60 × 137 mm,320 + 240,500,,,,,SRC-VANTA-032,source_stated
+OFF-0043,VAR-CUP-RW-VANTA-20-OZ,SUP-VANTA,Vanta EcoPack,Vanta — Ripple Wall 20 oz,,,90 × 60 × 160 mm,320 + 240,500,,,,,SRC-VANTA-033,source_stated
+OFF-0044,VAR-BOWL-SALAD-NR-500ML,SUP-NR,NR Packaging,NR Paper Container (Salad Bowl) 500 ml,,,Top 150; bottom 130; H 45 mm,,,,,,,SRC-NR-011,source_stated
+OFF-0045,VAR-BOWL-SALAD-NR-750ML,SUP-NR,NR Packaging,NR Paper Container (Salad Bowl) 750 ml,,,Top 150; bottom 129; H 60 mm,,,,,,,SRC-NR-012,source_stated
+OFF-0046,VAR-BOWL-SALAD-NR-1000ML,SUP-NR,NR Packaging,NR Paper Container (Salad Bowl) 1000 ml,,,Top 150; bottom 129; H 78 mm,,,,,,,SRC-NR-013,source_stated
+OFF-0047,VAR-BOWL-SALAD-NR-1300ML,SUP-NR,NR Packaging,NR Paper Container (Salad Bowl) 1300 ml,,,Top 184; bottom 161; H 70 mm,,,,,,,SRC-NR-014,source_stated
+OFF-0048,VAR-BOWL-SALAD-VANTA-500ML,SUP-VANTA,Vanta EcoPack,Vanta Salad Bowl 500 ml,,,148 × 128 × 51 mm,320 GSM,300,,,,,SRC-VANTA-034,source_stated
+OFF-0049,VAR-BOWL-SALAD-VANTA-750ML,SUP-VANTA,Vanta EcoPack,Vanta Salad Bowl 750 ml,,,148 × 128 × 60 mm,320 GSM,300,,,,,SRC-VANTA-035,source_stated
+OFF-0050,VAR-BOWL-SALAD-VANTA-1000ML,SUP-VANTA,Vanta EcoPack,Vanta Salad Bowl 1000 ml,,,148 × 128 × 80 mm,320 GSM,300,,,,,SRC-VANTA-036,source_stated
+OFF-0051,VAR-LID-SALAD-148MM,SUP-VANTA,Vanta EcoPack,Vanta salad bowl lid,,PET & PP,148 (single dimension),,300,,,,,SRC-VANTA-037,source_stated
+OFF-0052,VAR-BOWL-PAPER-200ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Bowl 200 ml,,,103 × 90 × 45 mm,250 GSM,1000,,,,,SRC-VANTA-038,source_stated
+OFF-0053,VAR-BOWL-PAPER-250ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Bowl 250 ml,,,110 × 90 × 48 mm,250 GSM,1000,,,,,SRC-VANTA-039,source_stated
+OFF-0054,VAR-BOWL-PAPER-350ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Bowl 350 ml,,,110 × 90 × 61 mm,300 GSM,1000,,,,,SRC-VANTA-040,source_stated
+OFF-0055,VAR-BOWL-PAPER-500ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Bowl 500 ml,,,110 × 90 × 82 mm,300 GSM,1000,,,,,SRC-VANTA-041,source_stated
+OFF-0056,VAR-LID-BOWL-110MM,SUP-VANTA,Vanta EcoPack,Vanta paper bowl lid,,,110 (single dimension),300 (as printed in GSM column),1000,,,,,SRC-VANTA-042,source_stated
+OFF-0057,VAR-ICECREAM-CUP-100ML,SUP-VANTA,Vanta EcoPack,Vanta Ice Cream Cup 100 ml,,,72 × 60 × 41 mm,228,1000,,,,,SRC-VANTA-043,source_stated
+OFF-0058,VAR-ICECREAM-CUP-130ML,SUP-VANTA,Vanta EcoPack,Vanta Ice Cream Cup 130 ml,,,80 × 65 × 44 mm,228,1000,,,,,SRC-VANTA-044,source_stated
+OFF-0059,VAR-ICECREAM-CUP-180ML,SUP-VANTA,Vanta EcoPack,Vanta Ice Cream Cup 180 ml,,,85 × 65 × 54 mm,300,1000,,,,,SRC-VANTA-045,source_stated
+OFF-0060,VAR-PAIL-ROUND-16-OZ,SUP-NR,NR Packaging,NR Round-bottom food pail 16 oz (450 ml),,,Top 72 × 87; bottom 87 (single value as printed); H 95 (mm),,,,,,,SRC-NR-015,source_stated
+OFF-0061,VAR-PAIL-ROUND-26-OZ,SUP-NR,NR Packaging,NR Round-bottom food pail 26 oz (750 ml),,,Top 90 × 105; bottom 90 (single value as printed); H 96 (mm),,,,,,,SRC-NR-016,source_stated
+OFF-0062,VAR-PAIL-ROUND-32-OZ,SUP-NR,NR Packaging,NR Round-bottom food pail 32 oz (950 ml),,,Top 98 × 105; bottom 95 (single value as printed); H 120 (mm),,,,,,,SRC-NR-017,source_stated
+OFF-0063,VAR-PAIL-SQUARE-16-OZ,SUP-NR,NR Packaging,NR Square-bottom food pail 16 oz (450 ml),,,Top 92 × 74; bottom 68 × 54; H 89 (mm),,,,,,,SRC-NR-018,source_stated
+OFF-0064,VAR-PAIL-SQUARE-26-OZ,SUP-NR,NR Packaging,NR Square-bottom food pail 26 oz (750 ml),,,Top 108 × 92; bottom 79 × 67; H 102 (mm),,,,,,,SRC-NR-019,source_stated
+OFF-0065,VAR-PAIL-SQUARE-32-OZ,SUP-NR,NR Packaging,NR Square-bottom food pail 32 oz (950 ml),,,Top 114 × 98; bottom 86 × 67; H 108 (mm),,,,,,,SRC-NR-020,source_stated
+OFF-0066,VAR-LUNCH-BOX-NR-500ML,SUP-NR,NR Packaging,NR Lunch Box 500 ml (16 oz),,,Top 152 × 101; bottom 135 × 85; H 40 (mm),,,,,,,SRC-NR-021,source_stated
+OFF-0067,VAR-LUNCH-BOX-NR-700ML,SUP-NR,NR Packaging,NR Lunch Box 700 ml (24 oz),,,Top 170 × 118; bottom 150 × 100; H 45 (mm),,,,,,,SRC-NR-022,source_stated
+OFF-0068,VAR-LUNCH-BOX-NR-900ML,SUP-NR,NR Packaging,NR Lunch Box 900 ml (32 oz),,,Top 168 × 134; bottom 150 × 115; H 46 (mm),,,,,,,SRC-NR-023,source_stated
+OFF-0069,VAR-LUNCH-BOX-NR-1200ML,SUP-NR,NR Packaging,NR Lunch Box 1200 ml (40 oz),,,Top 198 × 138; bottom 180 × 120; H 50 (mm),,,,,,,SRC-NR-024,source_stated
+OFF-0070,VAR-LUNCH-BOX-NR-1400ML,SUP-NR,NR Packaging,NR Lunch Box 1400 ml (45 oz),,,Top 173 × 140; bottom 151 × 120; H 65 (mm),,,,,,,SRC-NR-025,source_stated
+OFF-0071,VAR-LUNCH-BOX-NR-1500ML,SUP-NR,NR Packaging,NR Lunch Box 1500 ml (50 oz),,,Top 216 × 160; bottom 197 × 140; H 49 (mm),,,,,,,SRC-NR-026,source_stated
+OFF-0072,VAR-LUNCH-BOX-NR-1600ML,SUP-NR,NR Packaging,NR Lunch Box 1600 ml (54 oz),,,Top 212 × 144; bottom 190 × 130; H 60 (mm),,,,,,,SRC-NR-027,source_stated
+OFF-0073,VAR-LUNCH-BOX-NR-2000ML,SUP-NR,NR Packaging,NR Lunch Box 2000 ml (66 oz),,,Top 216 × 160; bottom 197 × 140; H 65 (mm),,,,,,,SRC-NR-028,source_stated
+OFF-0074,VAR-LUNCH-BOX-NR-3000ML,SUP-NR,NR Packaging,NR Lunch Box 3000 ml (103 oz),,,Top 224 × 168; bottom 197 × 140; H 90 (mm),,,,,,,SRC-NR-029,source_stated
+OFF-0075,VAR-FOOD-BOX-FOLDED-NR-750ML,SUP-NR,NR Packaging,NR Food Box 750 ml (26 oz),,,Top 160 × 130; bottom 153 × 123; H 37 (mm),,,,,,,SRC-NR-030,source_stated
+OFF-0076,VAR-FOOD-BOX-FOLDED-NR-800ML,SUP-NR,NR Packaging,NR Food Box 800 ml (28 oz),,,Top 130 × 106; bottom 114 × 90; H 65 (mm),,,,,,,SRC-NR-031,source_stated
+OFF-0077,VAR-FOOD-BOX-FOLDED-NR-1000ML,SUP-NR,NR Packaging,NR Food Box 1000 ml (32 oz),,,Top 160 × 135; bottom 150 × 120; H 50 (mm),,,,,,,SRC-NR-032,source_stated
+OFF-0078,VAR-FOOD-BOX-FOLDED-NR-1200ML,SUP-NR,NR Packaging,NR Food Box 1200 ml (40 oz),,,Top 125 × 125; bottom 110 × 105; H 90 (mm),,,,,,,SRC-NR-033,source_stated
+OFF-0079,VAR-FOOD-BOX-FOLDED-NR-1400ML,SUP-NR,NR Packaging,NR Food Box 1400 ml (45 oz),,,Top 173 × 140; bottom 151 × 120; H 65 (mm),,,,,,,SRC-NR-034,source_stated
+OFF-0080,VAR-FOOD-BOX-FOLDED-NR-1500ML,SUP-NR,NR Packaging,NR Food Box 1500 ml (50 oz),,,Top 216 × 160; bottom 197 × 140; H 49 (mm),,,,,,,SRC-NR-035,source_stated
+OFF-0081,VAR-FOOD-BOX-FOLDED-NR-2000ML,SUP-NR,NR Packaging,NR Food Box 2000 ml (66 oz),,,Top 216 × 160; bottom 197 × 140; H 65 (mm),,,,,,,SRC-NR-036,source_stated
+OFF-0082,VAR-FOOD-BOX-FOLDED-NR-3000ML,SUP-NR,NR Packaging,NR Food Box 3000 ml (100 oz),,,Top 224 × 168; bottom 197 × 140; H 90 (mm),,,,,,,SRC-NR-037,source_stated
+OFF-0083,VAR-FOOD-BOX-VANTA-500ML,SUP-VANTA,Vanta EcoPack,Vanta Food Box – Paper Box 500 ml,,,135 × 85 × 37 mm,300,500,,,,,SRC-VANTA-046,source_stated
+OFF-0084,VAR-FOOD-BOX-VANTA-700ML,SUP-VANTA,Vanta EcoPack,Vanta Food Box – Paper Box 700 ml,,,150 × 100 × 45 mm,300,500,,,,,SRC-VANTA-047,source_stated
+OFF-0085,VAR-FOOD-BOX-VANTA-1000ML,SUP-VANTA,Vanta EcoPack,Vanta Food Box – Paper Box 1000 ml,,,165 × 120 × 45 mm,300,500,,,,,SRC-VANTA-048,source_stated
+OFF-0086,VAR-FOOD-BOX-VANTA-1200ML,SUP-VANTA,Vanta EcoPack,Vanta Food Box – Paper Box 1200 ml,,,180 × 120 × 50 mm,300,500,,,,,SRC-VANTA-049,source_stated
+OFF-0087,VAR-BURGER-BOX-NR-TYPE-1,SUP-NR,NR Packaging,NR Burger Box Type 1,,,3.5 × 3.5 × 2.75 in,,,,,,,SRC-NR-038,source_stated
+OFF-0088,VAR-BURGER-BOX-NR-TYPE-2,SUP-NR,NR Packaging,NR Burger Box Type 2,,,4.5 × 4.5 × 3.5 in,,,,,,,SRC-NR-039,source_stated
+OFF-0089,VAR-BURGER-BOX-NR-TYPE-3,SUP-NR,NR Packaging,NR Burger Box Type 3,,,7.0 × 3.5 × 2.75 in,,,,,,,SRC-NR-040,source_stated
+OFF-0090,VAR-BURGER-BOX-NR-WITH-WINDOW,SUP-NR,NR Packaging,NR Burger Box with window,,,3.5 × 3.5 × 2.75 in,,,,,,,SRC-NR-041,source_stated
+OFF-0091,VAR-BURGER-BOX-VANTA-CB-6H,SUP-VANTA,Vanta EcoPack,Vanta Burger Box CB 6H,CB 6H,,102 × 105 × 84 mm,320,300,,,,,SRC-VANTA-050,source_stated
+OFF-0092,VAR-BURGER-BOX-VANTA-CB-6,SUP-VANTA,Vanta EcoPack,Vanta Burger Box CB 6,CB 6,,100 × 100 × 74 mm,320,300,,,,,SRC-VANTA-051,source_stated
+OFF-0093,VAR-BURGER-BOX-VANTA-CB-4,SUP-VANTA,Vanta EcoPack,Vanta Burger Box CB 4,CB 4,,190 × 110 × 74 mm,320,300,,,,,SRC-VANTA-052,source_stated
+OFF-0094,VAR-SANDWICH-TRIANGLE-SINGLE-SLICE,SUP-NR,NR Packaging,Single-slice triangle sandwich box,,,2 × 6 × 6.6 in (L × W × H),,,,,,,SRC-NR-042,source_stated
+OFF-0095,VAR-SANDWICH-TRIANGLE-DOUBLE-SLICE,SUP-NR,NR Packaging,Double-slice triangle sandwich box,,,3 × 6 × 8 in (L × W × H),,,,,,,SRC-NR-043,source_stated
+OFF-0096,VAR-PIZZA-BOX-NR-6IN,SUP-NR,NR Packaging,NR Pizza Box 6 × 6 inch,,Corrugated,6 × 6 × 1.57 in (L × W × H),,,,,,,SRC-NR-044,source_stated
+OFF-0097,VAR-PIZZA-BOX-NR-7IN,SUP-NR,NR Packaging,NR Pizza Box 7 × 7 inch,,Corrugated,7 × 7 × 1.57 in (L × W × H),,,,,,,SRC-NR-045,source_stated
+OFF-0098,VAR-PIZZA-BOX-NR-8IN,SUP-NR,NR Packaging,NR Pizza Box 8 × 8 inch,,Corrugated,8 × 8 × 1.57 in (L × W × H),,,,,,,SRC-NR-046,source_stated
+OFF-0099,VAR-PIZZA-BOX-NR-9IN,SUP-NR,NR Packaging,NR Pizza Box 9 × 9 inch,,Corrugated,9 × 9 × 1.69 in (L × W × H),,,,,,,SRC-NR-047,source_stated
+OFF-0100,VAR-PIZZA-BOX-NR-10IN,SUP-NR,NR Packaging,NR Pizza Box 10 × 10 inch,,Corrugated,10 × 10 × 1.69 in (L × W × H),,,,,,,SRC-NR-048,source_stated
+OFF-0101,VAR-PIZZA-BOX-NR-11IN,SUP-NR,NR Packaging,NR Pizza Box 11 × 11 inch,,Corrugated,11 × 11 × 1.69 in (L × W × H),,,,,,,SRC-NR-049,source_stated
+OFF-0102,VAR-PIZZA-BOX-NR-12IN,SUP-NR,NR Packaging,NR Pizza Box 12 × 12 inch,,Corrugated,12 × 12 × 1.69 in (L × W × H),,,,,,,SRC-NR-050,source_stated
+OFF-0103,VAR-PIZZA-BOX-NR-13IN,SUP-NR,NR Packaging,NR Pizza Box 13 × 13 inch,,Corrugated,13 × 13 × 1.69 in (L × W × H),,,,,,,SRC-NR-051,source_stated
+OFF-0104,VAR-PIZZA-BOX-NR-14IN,SUP-NR,NR Packaging,NR Pizza Box 14 × 14 inch,,Corrugated,14 × 14 × 1.69 in (L × W × H),,,,,,,SRC-NR-052,source_stated
+OFF-0105,VAR-PIZZA-BOX-NR-16IN,SUP-NR,NR Packaging,NR Pizza Box 16 × 16 inch,,Corrugated,16 × 16 × 1.69 in (L × W × H),,,,,,,SRC-NR-053,source_stated
+OFF-0106,VAR-PIZZA-BOX-NR-20IN,SUP-NR,NR Packaging,NR Pizza Box 20 × 20 inch,,Corrugated,20 × 20 × 1.69 in (L × W × H),,,,,,,SRC-NR-054,source_stated
+OFF-0107,VAR-SNACK-PLATE-TYPE-1,SUP-NR,NR Packaging,NR Snack Plate Type 1,,,Top 138 × 106; bottom 110 × 75; H 40 (mm),,,,,,,SRC-NR-055,source_stated
+OFF-0108,VAR-SNACK-PLATE-TYPE-2,SUP-NR,NR Packaging,NR Snack Plate Type 2,,,Top 120 × 139; bottom 169 × 95; H 60 (mm),,,,,,,SRC-NR-056,source_stated
+OFF-0109,VAR-SNACK-PLATE-TYPE-3,SUP-NR,NR Packaging,NR Snack Plate Type 3,,,Top 170 × 125; bottom 69 × 107; H 39 (mm),,,,,,,SRC-NR-057,source_stated
+OFF-0110,VAR-SNACK-PLATE-TYPE-4,SUP-NR,NR Packaging,NR Snack Plate Type 4,,,Top 215 × 150; bottom 85 × 137; H 52.5 (mm),,,,,,,SRC-NR-058,source_stated
+OFF-0111,VAR-SNACK-PLATE-TYPE-5,SUP-NR,NR Packaging,NR Snack Plate Type 5,,,Top 155 × 105; bottom 100 × 60; H 40 (mm),,,,,,,SRC-NR-059,source_stated
+OFF-0112,VAR-SNACK-PLATE-TYPE-6,SUP-NR,NR Packaging,NR Snack Plate Type 6,,,Top 190 × 130; bottom 125 × 70; H 50 (mm),,,,,,,SRC-NR-060,source_stated
+OFF-0113,VAR-SNACK-PLATE-TYPE-7,SUP-NR,NR Packaging,NR Snack Plate Type 7,,,Top 220 × 155; bottom 135 × 90; H 55 (mm),,,,,,,SRC-NR-061,source_stated
+OFF-0114,VAR-PAPER-TRAY-500ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Tray 500 ml,,,135 × 85 × 37 mm,300,500,,,,,SRC-VANTA-053,source_stated
+OFF-0115,VAR-PAPER-TRAY-700ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Tray 700 ml,,,150 × 100 × 45 mm,300,500,,,,,SRC-VANTA-054,source_stated
+OFF-0116,VAR-PAPER-TRAY-1000ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Tray 1000 ml,,,165 × 120 × 45 mm,300,500,,,,,SRC-VANTA-055,source_stated
+OFF-0117,VAR-PAPER-TRAY-1200ML,SUP-VANTA,Vanta EcoPack,Vanta Paper Tray 1200 ml,,,180 × 120 × 50 mm,300,500,,,,,SRC-VANTA-056,source_stated
+OFF-0118,VAR-BOAT-TRAY-VANTA-5-5-INCH,SUP-VANTA,Vanta EcoPack,Vanta Boat Tray 5 × 5 inch,,,120 × 120 × 30 mm,250,1000,,,,,SRC-VANTA-057,source_stated
+OFF-0119,VAR-BOAT-TRAY-VANTA-6-6-INCH,SUP-VANTA,Vanta EcoPack,Vanta Boat Tray 6 × 6 inch,,,150 × 150 × 25 mm,250,1000,,,,,SRC-VANTA-058,source_stated
+OFF-0120,VAR-BOAT-TRAY-VANTA-7-7-INCH,SUP-VANTA,Vanta EcoPack,Vanta Boat Tray 7 × 7 inch,,,180 × 180 × 25 mm,250,1000,,,,,SRC-VANTA-059,source_stated
+OFF-0121,VAR-HOLDER-ALFA-2-CUPS,SUP-NR,NR Packaging,Alfa 2 Cup Holder — 2 cups,,,220 × 115 × 185 mm (L × W × H),,,,,,,SRC-NR-062,source_stated
+OFF-0122,VAR-HOLDER-ECO-2-CUPS,SUP-NR,NR Packaging,Eco 2 Cup Holder — 2 cups,,,170 × 79 × 209 mm (L × W × H),,,,,,,SRC-NR-063,source_stated
+OFF-0123,VAR-HOLDER-ECO-4-CUPS,SUP-NR,NR Packaging,Eco 4 Cup Holder — 4 cups,,,162 × 162 × 227 mm (L × W × H),,,,,,,SRC-NR-064,source_stated
+OFF-0124,VAR-HOLDER-ROYAL-1-CUP-8-OZ,SUP-NR,NR Packaging,"Royal Packed 1 Cup Holder with Insert — 1 cup, 8 oz",,,99 × 99 × 120 mm (L × W × H),,,,,,,SRC-NR-065,source_stated
+OFF-0125,VAR-HOLDER-ROYAL-1-CUP-12-OZ,SUP-NR,NR Packaging,"Royal Packed 1 Cup Holder with Insert — 1 cup, 12 oz",,,115 × 115 × 135 mm (L × W × H),,,,,,,SRC-NR-066,source_stated
+OFF-0126,VAR-HOLDER-ROYAL-2-CUPS-8-OZ,SUP-NR,NR Packaging,"Royal Packed 2 Cup Holder with Insert — 2 cups, 8 oz",,,195 × 98 × 120 mm (L × W × H),,,,,,,SRC-NR-067,source_stated
+OFF-0127,VAR-HOLDER-ROYAL-2-CUPS-12-OZ,SUP-NR,NR Packaging,"Royal Packed 2 Cup Holder with Insert — 2 cups, 12 oz",,,215 × 115 × 135 mm (L × W × H),,,,,,,SRC-NR-068,source_stated
+OFF-0128,VAR-HOLDER-ROYAL-4-CUPS-8-OZ,SUP-NR,NR Packaging,"Royal Packed 4 Cup Holder with Insert — 4 cups, 8 oz",,,195 × 195 × 120 mm (L × W × H),,,,,,,SRC-NR-069,source_stated
+OFF-0129,VAR-HOLDER-ROYAL-4-CUPS-12-OZ,SUP-NR,NR Packaging,"Royal Packed 4 Cup Holder with Insert — 4 cups, 12 oz",,,215 × 215 × 135 mm (L × W × H),,,,,,,SRC-NR-070,source_stated
+OFF-0130,VAR-CARRIER-CUP-70MM-CUP,SUP-VANTA,Vanta EcoPack,Vanta Single/Double Cup Carrier — 70 mm cup size,,,70 mm (single dimension only),300 GSM,1000,,,,,SRC-VANTA-060,source_stated
+OFF-0131,VAR-CARRIER-CUP-80MM-CUP,SUP-VANTA,Vanta EcoPack,Vanta Single/Double Cup Carrier — 80 mm cup size,,,80 mm (single dimension only),300 GSM,1000,,,,,SRC-VANTA-061,source_stated
+OFF-0132,VAR-HOLDER-KRAFT-1-CUP,SUP-VANTA,Vanta EcoPack,Vanta Cup Holder — 1 cup,,Kraft,100 × 90 × 50 mm,,1200,,,,,SRC-VANTA-062,source_stated
+OFF-0133,VAR-HOLDER-KRAFT-2-CUPS,SUP-VANTA,Vanta EcoPack,Vanta Cup Holder — 2 cups,,Kraft,180 × 90 × 50 mm,,1000,,,,,SRC-VANTA-063,source_stated
+OFF-0134,VAR-HOLDER-KRAFT-4-CUPS,SUP-VANTA,Vanta EcoPack,Vanta Cup Holder — 4 cups,,Kraft,180 × 170 × 50 mm,,500,,,,,SRC-VANTA-064,source_stated
+OFF-0135,VAR-STRAW-5MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 5 mm unwrapped,,,5 mm,,15000,,,,,SRC-VANTA-065,source_stated
+OFF-0136,VAR-STRAW-6X200MM-UNWRAPPED,SUP-NR,NR Packaging,"NR paper straw 6 × 6 (6 mm dia, 200 mm)",,,6 mm dia; 200 mm length,,,,,,,SRC-NR-071,source_stated
+OFF-0137,VAR-STRAW-6X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 6 mm unwrapped,,,6 mm,,10000,,,,,SRC-VANTA-066,source_stated
+OFF-0138,VAR-STRAW-6X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 6 mm unwrapped,,,6 mm,,9500,,,,,SRC-VANTA-067,source_stated
+OFF-0139,VAR-STRAW-8X200MM-UNWRAPPED,SUP-NR,NR Packaging,"NR paper straw 8 × 8 (8 mm dia, 200 mm)",,,8 mm dia; 200 mm length,,,,,,,SRC-NR-072,source_stated
+OFF-0140,VAR-STRAW-8X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 8 mm unwrapped,,,8 mm,,10000,,,,,SRC-VANTA-068,source_stated
+OFF-0141,VAR-STRAW-8X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 8 mm unwrapped,,,8 mm,,6500,,,,,SRC-VANTA-069,source_stated
+OFF-0142,VAR-STRAW-10X200MM-UNWRAPPED,SUP-NR,NR Packaging,"NR paper straw 10 × 10 (10 mm dia, 200 mm)",,,10 mm dia; 200 mm length,,,,,,,SRC-NR-073,source_stated
+OFF-0143,VAR-STRAW-10X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 10 mm unwrapped,,,10 mm,,6000,,,,,SRC-VANTA-070,source_stated
+OFF-0144,VAR-STRAW-10X200MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 10 mm unwrapped,,,10 mm,,4000,,,,,SRC-VANTA-071,source_stated
+OFF-0145,VAR-STRAW-12MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 12 mm unwrapped,,,12 mm,,4500,,,,,SRC-VANTA-072,source_stated
+OFF-0146,VAR-STRAW-12MM-UNWRAPPED,SUP-VANTA,Vanta EcoPack,Vanta Paper Straw 12 mm unwrapped,,,12 mm,,3000,,,,,SRC-VANTA-073,source_stated
+OFF-0147,VAR-BUTTER-PAPER-7X7IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 7 × 7,,,7 × 7 inch,40–44,100,,,,,SRC-VANTA-074,source_stated
+OFF-0148,VAR-BUTTER-PAPER-8X8IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 8 × 8,,,8 × 8 inch,40–44,100,,,,,SRC-VANTA-075,source_stated
+OFF-0149,VAR-BUTTER-PAPER-9X9IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 9 × 9,,,9 × 9 inch,40–44,100,,,,,SRC-VANTA-076,source_stated
+OFF-0150,VAR-BUTTER-PAPER-10X10IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 10 × 10,,,10 × 10 inch,40–44,100,,,,,SRC-VANTA-077,source_stated
+OFF-0151,VAR-BUTTER-PAPER-11X11IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 11 × 11,,,11 × 11 inch,40–44,100,,,,,SRC-VANTA-078,source_stated
+OFF-0152,VAR-BUTTER-PAPER-12X12IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 12 × 12,,,12 × 12 inch,40–44,100,,,,,SRC-VANTA-079,source_stated
+OFF-0153,VAR-BUTTER-PAPER-10X14IN,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR 10 × 14,,,10 × 14 inch,40–44,100,,,,,SRC-VANTA-080,source_stated
+OFF-0154,VAR-BUTTER-PAPER-FREE-SIZE,SUP-VANTA,Vanta EcoPack,Vanta Butter Paper / OGR Free / custom,,,Free,40–44,100,,,,,SRC-VANTA-081,source_stated
+OFF-0155,VAR-POUCH-FRANKIE-210X90X36MM,SUP-NR,NR Packaging,NR Frankie pouch,,,210 × 90 × 36 mm (L × W × H),,,,,,,SRC-NR-074,source_stated
+OFF-0156,VAR-POUCH-FRIES-STANDARD,SUP-NR,NR Packaging,NR French fries pouch,,,Top 4 × 2.5; bottom 3 × 1.77; H 4.5 (in),,,,,,,SRC-NR-075,source_stated
+OFF-0157,VAR-CAKE-BOX-NR-10X10X5IN,SUP-NR,NR Packaging,NR 1 kg cake box,,,10 × 10 × 5 in (L × W × H),,,,,,,SRC-NR-076,source_stated
+OFF-0158,VAR-CAKE-BOX-NR-8X8X4IN,SUP-NR,NR Packaging,NR Half kg cake box,,,8 × 8 × 4 in (L × W × H),,,,,,,SRC-NR-077,source_stated
+OFF-0159,VAR-CAKE-BOX-NR-7-5X6-69X3IN,SUP-NR,NR Packaging,NR Other cake box,,,7.5 × 6.69 × 3 in (L × W × H),,,,,,,SRC-NR-078,source_stated
+OFF-0160,VAR-BIRYANI-BOX-STANDARD,SUP-NR,NR Packaging,NR Biryani box,,,Top 142 × 130; bottom 114 × 102; H 65 (mm),,,,,,,SRC-NR-079,source_stated
+OFF-0161,VAR-NOODLE-BOX-NR-97X97,SUP-NR,NR Packaging,NR Noodle box,,,Top 97 × 97; bottom 75 × 75; H 112 (mm),,,,,,,SRC-NR-080,source_stated
+OFF-0162,VAR-BAG-NR-SIZE-1,SUP-NR,NR Packaging,NR Paper Bag Size 1,,,L 26 × B/gusset 12 × H 31 cm,,,,,,,SRC-NR-081,source_stated
+OFF-0163,VAR-BAG-NR-SIZE-2,SUP-NR,NR Packaging,NR Paper Bag Size 2,,,L 30 × B/gusset 20 × H 32 cm,,,,,,,SRC-NR-082,source_stated
+OFF-0164,VAR-BAG-NR-SIZE-3,SUP-NR,NR Packaging,NR Paper Bag Size 3,,,L 33 × B/gusset 20 × H 36 cm,,,,,,,SRC-NR-083,source_stated
+OFF-0165,VAR-BAG-NR-SIZE-4,SUP-NR,NR Packaging,NR Paper Bag Size 4,,,L 36 × B/gusset 20 × H 38 cm,,,,,,,SRC-NR-084,source_stated
+OFF-0166,VAR-BAG-ASTRO-HANDLE-13X10X11,SUP-PAPPCO,Pappco Greenware,13x10x11 Inches Astro Paper Bag with Handle,,,13 × 10 × 11 in,,,,,,,SRC-PAPPCO-001,source_stated
+OFF-0167,VAR-BAG-ASTRO-HANDLE-8-5X6X6-5,SUP-PAPPCO,Pappco Greenware,8.5x6x6.5 Inches Astro Paper Bag with Handle,,,8.5 × 6 × 6.5 in,,,,,,,SRC-PAPPCO-002,source_stated
+OFF-0168,VAR-BAG-ASTRO-HANDLE-11X8X8,SUP-PAPPCO,Pappco Greenware,11x8x8 Inches Astro Paper Bag With Handle,,,11 × 8 × 8 in,,,,,,,SRC-PAPPCO-003,source_stated
+OFF-0169,VAR-BAG-ASTRO-HANDLE-9-5X4-5X13-5,SUP-PAPPCO,Pappco Greenware,9.5x4.5x13.5 Inches Astro Paper Bag with Handle,,,9.5 × 4.5 × 13.5 in,,,,,,,SRC-PAPPCO-004,source_stated
+OFF-0170,VAR-BAG-ASTRO-HANDLE-11-8X7-5X14,SUP-PAPPCO,Pappco Greenware,11.8x7.5x14 Inches Astro Paper Bag with Handle,,,11.8 × 7.5 × 14 in,,,,,,,SRC-PAPPCO-005,source_stated
+OFF-0171,VAR-BAG-ASTRO-HANDLE-11X6X11,SUP-PAPPCO,Pappco Greenware,11x6x11 Inches Astro Paper Bag with Handle,,,11 × 6 × 11 in,,,,,,,SRC-PAPPCO-006,source_stated
+OFF-0172,VAR-BAG-SOS-SOS-4,SUP-PAPPCO,Pappco Greenware,SOS #4 - Astro Paper Bag without Handle,,,,,,,,,,SRC-PAPPCO-007,source_stated
+OFF-0173,VAR-BAG-SOS-SOS-10,SUP-PAPPCO,Pappco Greenware,SOS #10 - Astro Paper Bag without Handle,,,,,,,,,,SRC-PAPPCO-008,source_stated
+OFF-0174,VAR-BAG-SOS-SOS-16,SUP-PAPPCO,Pappco Greenware,SOS #16 - Astro Paper Bag without Handle,,,,,,,,,,SRC-PAPPCO-009,source_stated
+OFF-0175,VAR-BOWL-ONESTOP-1000ML,SUP-PAPPCO,Pappco Greenware,1000ml OneStop Kraft Paper Bowl with PET Lid,,Kraft paper; PET lid,,,,,,,,SRC-PAPPCO-010,source_stated
+OFF-0176,VAR-BOWL-ONESTOP-1100ML,SUP-PAPPCO,Pappco Greenware,1100ml OneStop Kraft Paper Bowl with PET Lid,,Kraft paper; PET lid,,,,,,,,SRC-PAPPCO-011,source_stated
+OFF-0177,VAR-BOWL-ONESTOP-1300ML,SUP-PAPPCO,Pappco Greenware,1300ml OneStop Kraft Paper Bowl with PET Lid,,Kraft paper; PET lid,,,,,,,,SRC-PAPPCO-012,source_stated
+OFF-0178,VAR-BOWL-ONESTOP-500ML,SUP-PAPPCO,Pappco Greenware,500ml OneStop Kraft Paper Bowl with PET Lid,,Kraft paper; PET lid,,,,,,,,SRC-PAPPCO-013,source_stated
+OFF-0179,VAR-BOWL-ONESTOP-750ML,SUP-PAPPCO,Pappco Greenware,750ml OneStop Kraft Paper Bowl with PET Lid,,Kraft paper; PET lid,,,,,,,,SRC-PAPPCO-014,source_stated
+OFF-0180,VAR-TUB-ORIGIN-300ML-KRAFT,SUP-PAPPCO,Pappco Greenware,300ml Origin Kraft Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-015,source_stated
+OFF-0181,VAR-TUB-ORIGIN-500ML-KRAFT,SUP-PAPPCO,Pappco Greenware,500ml Origin Kraft Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-016,source_stated
+OFF-0182,VAR-TUB-ORIGIN-750ML-KRAFT,SUP-PAPPCO,Pappco Greenware,750ml Origin Kraft Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-017,source_stated
+OFF-0183,VAR-TUB-ORIGIN-1000ML-KRAFT,SUP-PAPPCO,Pappco Greenware,1000ml Origin Kraft Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-018,source_stated
+OFF-0184,VAR-TUB-ORIGIN-100ML-WHITE,SUP-PAPPCO,Pappco Greenware,100ml White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-019,source_stated
+OFF-0185,VAR-TUB-ORIGIN-250ML-WHITE,SUP-PAPPCO,Pappco Greenware,250ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-020,source_stated
+OFF-0186,VAR-TUB-ORIGIN-350ML-WHITE,SUP-PAPPCO,Pappco Greenware,350ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-021,source_stated
+OFF-0187,VAR-TUB-ORIGIN-500ML-WHITE,SUP-PAPPCO,Pappco Greenware,500ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-022,source_stated
+OFF-0188,VAR-TUB-ORIGIN-750ML-WHITE,SUP-PAPPCO,Pappco Greenware,750ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-023,source_stated
+OFF-0189,VAR-TUB-ORIGIN-1000ML-WHITE,SUP-PAPPCO,Pappco Greenware,1000ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-024,source_stated
+OFF-0190,VAR-TUB-ORIGIN-1250ML-WHITE,SUP-PAPPCO,Pappco Greenware,1250ml Origin White Paper Tub with Lid,,,,,,,,,,SRC-PAPPCO-025,source_stated
+OFF-0191,VAR-CONT-SNAPIT-ROUND-250ML-98MM,SUP-PAPPCO,Pappco Greenware,Snapit 250ml Round Kraft Paper Container With PP Lid (98mm Dia),,Kraft paper; PP lid,98 mm dia,,,,,,,SRC-PAPPCO-026,source_stated
+OFF-0192,VAR-CONT-SNAPIT-ROUND-500ML-98MM,SUP-PAPPCO,Pappco Greenware,Snapit 500ml Round Kraft Paper Container With PP Lid (98mm Dia),,Kraft paper; PP lid,98 mm dia,,,,,,,SRC-PAPPCO-027,source_stated
+OFF-0193,VAR-CONT-SNAPIT-ROUND-500ML-115MM,SUP-PAPPCO,Pappco Greenware,Snapit 500ml Round Kraft Paper Container With PP Lid (115mm Dia),,Kraft paper; PP lid,115 mm dia,,,,,,,SRC-PAPPCO-028,source_stated
+OFF-0194,VAR-CONT-SNAPIT-ROUND-750ML-115MM,SUP-PAPPCO,Pappco Greenware,Snapit 750ml Round Kraft Paper Container With PP Lid (115mm Dia),,Kraft paper; PP lid,115 mm dia,,,,,,,SRC-PAPPCO-029,source_stated
+OFF-0195,VAR-CONT-SNAPIT-ROUND-1000ML-115MM,SUP-PAPPCO,Pappco Greenware,Snapit 1000ml Round Kraft Paper Container With PP Lid (115mm Dia),,Kraft paper; PP lid,115 mm dia,,,,,,,SRC-PAPPCO-030,source_stated
+OFF-0196,VAR-CONT-SNAPIT-RECT-500ML,SUP-PAPPCO,Pappco Greenware,Snapit 500ml Rectangular Kraft Paper Container with PP Lid,,Kraft paper; PP lid,,,,,,,,SRC-PAPPCO-031,source_stated
+OFF-0197,VAR-CONT-SNAPIT-RECT-650ML,SUP-PAPPCO,Pappco Greenware,Snapit 650ml Rectangular Kraft Paper Container with PP Lid,,Kraft paper; PP lid,,,,,,,,SRC-PAPPCO-032,source_stated
+OFF-0198,VAR-CONT-SNAPIT-RECT-750ML,SUP-PAPPCO,Pappco Greenware,Snapit 750ml Rectangular Kraft Paper Container with PP Lid,,Kraft paper; PP lid,,,,,,,,SRC-PAPPCO-033,source_stated
+OFF-0199,VAR-CONT-SNAPIT-RECT-1000ML,SUP-PAPPCO,Pappco Greenware,Snapit 1000ml Rectangular Kraft Paper Container with PP Lid,,Kraft paper; PP lid,,,,,,,,SRC-PAPPCO-034,source_stated
+OFF-0200,VAR-FOOD-BOX-1000ML-WHITE-ORIGIN,SUP-PAPPCO,Pappco Greenware,1000ml Origin White Paper Food Box,,,,,,,,,,SRC-PAPPCO-035,source_stated
+OFF-0201,VAR-FOOD-BOX-500ML-WHITE-ORIGIN,SUP-PAPPCO,Pappco Greenware,500ml Origin White Paper Food Box,,,,,,,,,,SRC-PAPPCO-036,source_stated
+OFF-0202,VAR-FOOD-BOX-750ML-WHITE-ORIGIN,SUP-PAPPCO,Pappco Greenware,750ml Origin White Paper Food Box,,,,,,,,,,SRC-PAPPCO-037,source_stated
+OFF-0203,VAR-FOOD-BOX-500ML-KRAFT-KFR1,SUP-PAPPCO,Pappco Greenware,500ml KFR1 Kraft Paper Food Box,,,,,,,,,,SRC-PAPPCO-038,source_stated
+OFF-0204,VAR-FOOD-BOX-750ML-KRAFT-KFR1,SUP-PAPPCO,Pappco Greenware,750ml KFR1 Kraft Paper Food Box,,,,,,,,,,SRC-PAPPCO-039,source_stated
+OFF-0205,VAR-HOLDER-QUATTRO-STANDARD,SUP-PAPPCO,Pappco Greenware,Quattro Holder,,,,,,,,,,SRC-PAPPCO-040,source_stated
+OFF-0206,VAR-SANDWICH-BOX-STANDARD,SUP-PAPPCO,Pappco Greenware,Sandwich Box,,,,,,,,,,SRC-PAPPCO-041,source_stated
+OFF-0207,VAR-ROLL-BOX-MERAKI,SUP-PAPPCO,Pappco Greenware,Meraki Roll Box,,,,,,,,,,SRC-PAPPCO-042,source_stated
+OFF-0208,VAR-CAKE-BOX-PAPPCO-1KG-HANDLE,SUP-PAPPCO,Pappco Greenware,1 kg Cake Box with Handle,,,,,,,,,,SRC-PAPPCO-043,source_stated
+OFF-0209,VAR-CAKE-BOX-PAPPCO-HALF-KG,SUP-PAPPCO,Pappco Greenware,1/2 kg Cake Box,,,,,,,,,,SRC-PAPPCO-044,source_stated
+OFF-0210,VAR-UNCL-NIRO-BIG,SUP-PAPPCO,Pappco Greenware,NIRO Box - Big,,,,,,,,,,SRC-PAPPCO-045,needs_review
+OFF-0211,VAR-UNCL-NIRO-SMALL,SUP-PAPPCO,Pappco Greenware,NIRO Box - Small,,,,,,,,,,SRC-PAPPCO-046,needs_review
+OFF-0212,VAR-PASTRY-BOX-4X4X4,SUP-PAPPCO,Pappco Greenware,Lehvanda 4x4x4 Pastry Box,,,,,,,,,,SRC-PAPPCO-047,source_stated
+OFF-0213,VAR-MACARON-BOX-7X2-25X2,SUP-PAPPCO,Pappco Greenware,Lehvanda 7x2.25x2 Macron Box,,,,,,,,,,SRC-PAPPCO-048,source_stated
+OFF-0214,VAR-CAKE-BOX-LEHVANDA-8X8X4,SUP-PAPPCO,Pappco Greenware,Lehvanda 8x8x4 Cake Box with Handle,,,,,,,,,,SRC-PAPPCO-049,source_stated
+OFF-0215,VAR-CAKE-BOX-LEHVANDA-10X10X4,SUP-PAPPCO,Pappco Greenware,Lehvanda 10x10x4 Cake Box with Handle,,,,,,,,,,SRC-PAPPCO-050,source_stated
+OFF-0216,VAR-MUFFIN-BOX-9X6X3,SUP-PAPPCO,Pappco Greenware,Lehvanda 9x6x3 Muffin Box With Insert,,,,,,,,,,SRC-PAPPCO-051,source_stated
+OFF-0217,VAR-HOLDER-ARAKU-STANDARD,SUP-PAPPCO,Pappco Greenware,Araku Holder,,,,,,,,,,SRC-PAPPCO-052,source_stated
+OFF-0218,VAR-UNCL-COOKIN-LAB-STANDARD,SUP-PAPPCO,Pappco Greenware,Cookin Lab Box,,,,,,,,,,SRC-PAPPCO-053,needs_review
+OFF-0219,VAR-ROLL-BOX-SMOKIN-CURRY,SUP-PAPPCO,Pappco Greenware,Smokin Curry Roll Box,,,,,,,,,,SRC-PAPPCO-054,source_stated
+OFF-0220,VAR-BENTO-CAKE-BOX-STANDARD,SUP-PAPPCO,Pappco Greenware,Bento Cake Box,,,,,,,,,,SRC-PAPPCO-055,source_stated
+OFF-0221,VAR-UNCL-ECO-BOX-LARGE,SUP-PAPPCO,Pappco Greenware,Eco Box Large With Lid,,,,,,,,,,SRC-PAPPCO-056,needs_review
+OFF-0222,VAR-UNCL-ECO-BOX-MEDIUM,SUP-PAPPCO,Pappco Greenware,Eco Box Medium With Lid,,,,,,,,,,SRC-PAPPCO-057,needs_review
+OFF-0223,VAR-PIZZA-BOX-GO-8IN,SUP-PAPPCO,Pappco Greenware,8 Inch GO Pizza Box,,,,,,,,,,SRC-PAPPCO-058,source_stated
+OFF-0224,VAR-PIZZA-BOX-GO-9IN,SUP-PAPPCO,Pappco Greenware,9 Inch GO Pizza Box,,,,,,,,,,SRC-PAPPCO-059,source_stated
+OFF-0225,VAR-PIZZA-BOX-GO-10IN,SUP-PAPPCO,Pappco Greenware,10 Inch GO Pizza Box,,,,,,,,,,SRC-PAPPCO-060,source_stated
+OFF-0226,VAR-PIZZA-BOX-GO-12IN,SUP-PAPPCO,Pappco Greenware,12 Inch GO Pizza Box,,,,,,,,,,SRC-PAPPCO-061,source_stated
+OFF-0227,VAR-PIZZA-BOX-GO-13IN,SUP-PAPPCO,Pappco Greenware,13 Inch GO Pizza Box,,,,,,,,,,SRC-PAPPCO-062,source_stated
+OFF-0228,VAR-GARLIC-BREAD-BOX-10IN,SUP-PAPPCO,Pappco Greenware,10 Inch Go Garlic Bread Box,,,,,,,,,,SRC-PAPPCO-063,source_stated
+OFF-0229,VAR-SUSHI-TUBE-STANDARD,SUP-PAPPCO,Pappco Greenware,Sushi POP Tubes,,,,,,,,,,SRC-PAPPCO-064,source_stated
+OFF-0230,VAR-NOODLE-BOX-MERAKI-500ML,SUP-PAPPCO,Pappco Greenware,Meraki Noodle Box - 500ml,,,,,,,,,,SRC-PAPPCO-065,source_stated
+OFF-0231,VAR-NOODLE-BOX-MERAKI-800ML,SUP-PAPPCO,Pappco Greenware,Meraki Noodle Box - 800ml,,,,,,,,,,SRC-PAPPCO-066,source_stated
+OFF-0232,VAR-CUP-DW-250ML-KRAFT,SUP-PAPPCO,Pappco Greenware,250ml Prime Double Wall Kraft Paper Cup,,,,,,,,,,SRC-PAPPCO-067,source_stated
+OFF-0233,VAR-CUP-DW-350ML-KRAFT,SUP-PAPPCO,Pappco Greenware,350ml Prime Double Wall Kraft Paper Cup,,,,,,,,,,SRC-PAPPCO-068,source_stated
+OFF-0234,VAR-CUP-DW-250ML,SUP-PAPPCO,Pappco Greenware,250ml Universal Double Wall Paper Cup,,,,,,,,,,SRC-PAPPCO-069,source_stated
+OFF-0235,VAR-CUP-DW-350ML,SUP-PAPPCO,Pappco Greenware,350ml Universal Double Wall Paper Cup,,,,,,,,,,SRC-PAPPCO-070,source_stated
+OFF-0236,VAR-CUP-RW-250ML-BLACK,SUP-PAPPCO,Pappco Greenware,250ml Universal Black Ripple Wall Paper Cup,,,,,,,,,,SRC-PAPPCO-071,source_stated
+OFF-0237,VAR-CUP-RW-350ML-BLACK,SUP-PAPPCO,Pappco Greenware,350ml Universal Black Ripple Wall Paper Cup,,,,,,,,,,SRC-PAPPCO-072,source_stated
+OFF-0238,VAR-CUP-DW-250ML,SUP-PAPPCO,Pappco Greenware,250ml Double Wall Cup - Prime,,,,,,,,,,SRC-PAPPCO-073,source_stated
+OFF-0239,VAR-CUP-DW-350ML,SUP-PAPPCO,Pappco Greenware,350ml Double Wall Cup - Prime,,,,,,,,,,SRC-PAPPCO-074,source_stated
+OFF-0240,VAR-CUP-DW-450ML,SUP-PAPPCO,Pappco Greenware,450ml Double Wall Cup - Prime,,,,,,,,,,SRC-PAPPCO-075,source_stated
+OFF-0241,VAR-CUP-PAPER-PARTY-GLASS-260ML,SUP-PAPPCO,Pappco Greenware,260ml Party Glass,,,,,,,,,,SRC-PAPPCO-076,source_stated
+OFF-0242,VAR-LID-PAPERLOCK-80MM,SUP-PAPPCO,Pappco Greenware,80mm Paperlock Strawcut Lid,,,80 mm,,,,,,,SRC-PAPPCO-077,source_stated
+OFF-0243,VAR-LID-PAPERLOCK-90MM,SUP-PAPPCO,Pappco Greenware,90mm Paperlock Strawcut Lid,,,90 mm,,,,,,,SRC-PAPPCO-078,source_stated
+OFF-0244,VAR-LID-FIBRELOCK-80MM,SUP-PAPPCO,Pappco Greenware,80mm Fibrelock Sipper Coffee Cup Lid (CN1),CN1,,80 mm,,,,,,,SRC-PAPPCO-079,source_stated
+OFF-0245,VAR-LID-FIBRELOCK-90MM,SUP-PAPPCO,Pappco Greenware,90mm Fibrelock Sipper Coffee Cup Lid (CN1),CN1,,90 mm,,,,,,,SRC-PAPPCO-080,source_stated
+OFF-0246,VAR-STRAW-6X197MM,SUP-PAPPCO,Pappco Greenware,6x197mm Tera Straw,,,6 × 197 mm,,,,,,,SRC-PAPPCO-081,source_stated
+OFF-0247,VAR-STRAW-6X197MM-WRAPPED,SUP-PAPPCO,Pappco Greenware,6x197mm Wrapped Tera Straw,,,6 × 197 mm,,,,,,,SRC-PAPPCO-082,source_stated
+OFF-0248,VAR-STRAW-8X197MM,SUP-PAPPCO,Pappco Greenware,8x197mm Tera Straw,,,8 × 197 mm,,,,,,,SRC-PAPPCO-083,source_stated
+OFF-0249,VAR-STRAW-8X197MM-WRAPPED,SUP-PAPPCO,Pappco Greenware,8x197mm Wrapped Tera Straw,,,8 × 197 mm,,,,,,,SRC-PAPPCO-084,source_stated
+OFF-0250,VAR-STRAW-10X197MM,SUP-PAPPCO,Pappco Greenware,10X197mm Tera Straw,,,10 × 197 mm,,,,,,,SRC-PAPPCO-085,source_stated
+OFF-0251,VAR-STRAW-12X197MM-BUBBLE-TEA,SUP-PAPPCO,Pappco Greenware,12X197mm Bubble Tea Tera Straw,,,12 × 197 mm,,,,,,,SRC-PAPPCO-086,source_stated
+OFF-0252,VAR-STRAW-6X140MM-BLACK-SHORT,SUP-PAPPCO,Pappco Greenware,6x140mm Black Short Tera Straw,,,6 × 140 mm,,,,,,,SRC-PAPPCO-087,source_stated
+OFF-0253,VAR-STRAW-8X250MM-LONG-ISLAND,SUP-PAPPCO,Pappco Greenware,8x250mm Long Island Tera Straw,,,8 × 250 mm,,,,,,,SRC-PAPPCO-088,source_stated
+OFF-0254,VAR-BUTTER-PAPER-6X8IN-PRINTED,SUP-PAPPCO,Pappco Greenware,6x8 Inch Printed Butter Paper,,,6 × 8 in,,,,,,,SRC-PAPPCO-089,source_stated
+OFF-0255,VAR-BUTTER-PAPER-10X10IN-PRINTED,SUP-PAPPCO,Pappco Greenware,10x10 Inch Printed Butter Paper,,,10 × 10 in,,,,,,,SRC-PAPPCO-090,source_stated
+OFF-0256,VAR-BUTTER-PAPER-12X12IN-PRINTED,SUP-PAPPCO,Pappco Greenware,12x12 Inch Printed Butter Paper,,,12 × 12 in,,,,,,,SRC-PAPPCO-091,source_stated
+OFF-0257,VAR-BUTTER-PAPER-10X15IN-PRINTED,SUP-PAPPCO,Pappco Greenware,10x15 Inch Printed Butter Paper,,,10 × 15 in,,,,,,,SRC-PAPPCO-092,source_stated
+OFF-0258,VAR-SAUCE-CUP-50ML,SUP-PAPPCO,Pappco Greenware,50ml White Paper Sauce Cup with PET Lid,,Paper; PET lid,,,,,,,,SRC-PAPPCO-093,source_stated
+OFF-0259,VAR-MEAL-BOX-CORNSTARCH-3-COMPARTMENT,SUP-PAPPCO,Pappco Greenware,3 Compartment Cornstarch Meal Box with Lid,,Cornstarch,,,,,,,,SRC-PAPPCO-094,source_stated
+OFF-0260,VAR-MEAL-BOX-CORNSTARCH-4-COMPARTMENT,SUP-PAPPCO,Pappco Greenware,4 Compartment Cornstarch Meal Box with Lid,,Cornstarch,,,,,,,,SRC-PAPPCO-095,source_stated
+OFF-0261,VAR-MEAL-BOX-CORNSTARCH-5-COMPARTMENT,SUP-PAPPCO,Pappco Greenware,5 Compartment Cornstarch Meal Box with Lid,,Cornstarch,,,,,,,,SRC-PAPPCO-096,source_stated
+OFF-0262,VAR-MEAL-BOX-CORNSTARCH-8-COMPARTMENT,SUP-PAPPCO,Pappco Greenware,8 Compartment Cornstarch Meal Box with Lid,,Cornstarch,,,,,,,,SRC-PAPPCO-097,source_stated
+OFF-0263,VAR-SAMPLE-KIT-KIT-1,SUP-PAPPCO,Pappco Greenware,Sample Kit - All OneStop Kraft Paper Bowls with PET Lid,,,,,,,,,,SRC-PAPPCO-098,source_stated
+OFF-0264,VAR-SAMPLE-KIT-KIT-2,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Paper Bags,,,,,,,,,,SRC-PAPPCO-099,source_stated
+OFF-0265,VAR-SAMPLE-KIT-KIT-3,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Origin White Paper Tubs with Lid,,,,,,,,,,SRC-PAPPCO-100,source_stated
+OFF-0266,VAR-SAMPLE-KIT-KIT-4,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Snapit Rectangular Kraft Paper Containers with PP Lid,,,,,,,,,,SRC-PAPPCO-101,source_stated
+OFF-0267,VAR-SAMPLE-KIT-KIT-5,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Snapit Round Kraft Paper Containers With PP Lid,,,,,,,,,,SRC-PAPPCO-102,source_stated
+OFF-0268,VAR-SAMPLE-KIT-KIT-6,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Origin Kraft Paper Tubs with Lid,,,,,,,,,,SRC-PAPPCO-103,source_stated
+OFF-0269,VAR-SAMPLE-KIT-KIT-7,SUP-PAPPCO,Pappco Greenware,Sample Kit - All KFR1 Kraft Paper Food Boxes,,,,,,,,,,SRC-PAPPCO-104,source_stated
+OFF-0270,VAR-SAMPLE-KIT-KIT-8,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Origin White Paper Food Boxes,,,,,,,,,,SRC-PAPPCO-105,source_stated
+OFF-0271,VAR-SAMPLE-KIT-KIT-9,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Tera Straws,,,,,,,,,,SRC-PAPPCO-106,source_stated
+OFF-0272,VAR-SAMPLE-KIT-KIT-10,SUP-PAPPCO,Pappco Greenware,Sample Kit - Double Wall Cups & Lids,,,,,,,,,,SRC-PAPPCO-107,source_stated
+OFF-0273,VAR-SAMPLE-KIT-KIT-11,SUP-PAPPCO,Pappco Greenware,Sample Kit - All Sauce Cups With Lids,,,,,,,,,,SRC-PAPPCO-108,source_stated
+OFF-0274,VAR-BAG-CARRY-POP-PINK-24X12-5X36,SUP-WEB,Uploaded website catalogue,Retail Pop Pink Paper Bag 24x12.5x36 cm,,,,,250 Pieces,,,,,SRC-WEB-001,source_stated
+OFF-0275,VAR-BAG-CARRY-COOL-BLUE-24X12-5X36,SUP-WEB,Uploaded website catalogue,Blue Retail Cool Blue Paper Bag 24x12.5x36 cm,,,,,250 Pieces,,,,,SRC-WEB-002,source_stated
+OFF-0276,VAR-BAG-CARRY-SEA-GREEN-24X12-5X36,SUP-WEB,Uploaded website catalogue,Green Retail Sea Green Paper Bag 24x12.5x36 cm,,,,,250 Pieces,,,,,SRC-WEB-003,source_stated
+OFF-0277,VAR-BAG-CARRY-WHITE-30X12-5X40-75,SUP-WEB,Uploaded website catalogue,White Nature Large White Paper Bag 30x12.5x40.75 cm,,,,,250 Pieces,,,,,SRC-WEB-004,source_stated
+OFF-0278,VAR-BAG-CARRY-WHITE-24X12-5X36,SUP-WEB,Uploaded website catalogue,White Nature Medium White Paper Bag 24x12.5x36 cm,,,,,250 Pieces,,,,,SRC-WEB-005,source_stated
+OFF-0279,VAR-BAG-CARRY-WHITE-18X12X20,SUP-WEB,Uploaded website catalogue,White Nature Small White Paper Bag 18x12x20 cm,,,,,500 Pieces,,,,,SRC-WEB-006,source_stated
+OFF-0280,VAR-BAG-CARRY-BROWN-30X12-5X40-75,SUP-WEB,Uploaded website catalogue,Brown Nature Large Brown Paper Bag 30x12.5x40.75 cm,,,,,250 Pieces,,,,,SRC-WEB-007,source_stated
+OFF-0281,VAR-BAG-CARRY-BROWN-24X12-5X36,SUP-WEB,Uploaded website catalogue,Brown Nature Medium Brown Paper Bag 24x12.5x36 cm,,,,,250 Pieces,,,,,SRC-WEB-008,source_stated
+OFF-0282,VAR-BAG-CARRY-BROWN-18X12X20,SUP-WEB,Uploaded website catalogue,Brown Nature Small Brown Paper Bag 18x12x20 cm,,,,,500 Pieces,,,,,SRC-WEB-009,source_stated
+OFF-0283,VAR-WRAPPING-PAPER-10X10IN,SUP-WEB,Uploaded website catalogue,White Wrapping Paper 10x10 Inch,,,,,4500 Pieces,,,,,SRC-WEB-010,source_stated
+OFF-0284,VAR-HOLDER-COFFEE-DOUBLE,SUP-WEB,Uploaded website catalogue,Double Coffee Cup Holder,,,,,2800 Pieces,,,,,SRC-WEB-011,source_stated
+OFF-0285,VAR-HOLDER-COFFEE-SINGLE,SUP-WEB,Uploaded website catalogue,Single Coffee Cup Holder,,,,,2000 Pieces,,,,,SRC-WEB-012,source_stated
+OFF-0286,VAR-POUCH-CUTLERY-STANDARD,SUP-WEB,Uploaded website catalogue,Cutlery Pouch,,,,,4000 Pieces,,,,,SRC-WEB-013,source_stated
+OFF-0287,VAR-PIZZA-BOX-WEB-8IN-BROWN,SUP-WEB,Uploaded website catalogue,Brown Pizza Box 8 Inch,,,,,100 Pieces,,,,,SRC-WEB-014,source_stated
+OFF-0288,VAR-PIZZA-BOX-WEB-10IN-BROWN,SUP-WEB,Uploaded website catalogue,Brown Pizza Box 10 Inch,,,,,100 Pieces,,,,,SRC-WEB-015,source_stated
+OFF-0289,VAR-PIZZA-BOX-WEB-12IN-BROWN,SUP-WEB,Uploaded website catalogue,Brown Pizza Box 12 Inch,,,,,100 Pieces,,,,,SRC-WEB-016,source_stated
+OFF-0290,VAR-PIZZA-BOX-WEB-12IN-WHITE,SUP-WEB,Uploaded website catalogue,White Pizza Box 12 Inch,,,,,500 Pieces,,,,,SRC-WEB-017,source_stated
+OFF-0291,VAR-PIZZA-BOX-WEB-10IN-WHITE,SUP-WEB,Uploaded website catalogue,White Pizza Box 10 Inch,,,,,100 Pieces,,,,,SRC-WEB-018,source_stated
+OFF-0292,VAR-PIZZA-BOX-WEB-8IN-WHITE,SUP-WEB,Uploaded website catalogue,White Pizza Box 8 Inch,,,,,100 Pieces,,,,,SRC-WEB-019,source_stated
+OFF-0293,VAR-UNCL-TEA-FLASK-500ML,SUP-WEB,Uploaded website catalogue,Tea Flask With Pouch 500 ml,,,,,400 Pieces,,,,,SRC-WEB-020,needs_review
+OFF-0294,VAR-UNCL-TEA-FLASK-250ML,SUP-WEB,Uploaded website catalogue,Tea Flask With Pouch 250 ml,,,,,400 Pieces,,,,,SRC-WEB-021,needs_review
+OFF-0295,VAR-BAG-FLAT-HANDLE-BROWN-29X15X29-5,SUP-WEB,Uploaded website catalogue,Brown Flat Handle Paper Bag 29x15x29.5 cm,,,,,500 Pieces,,,,,SRC-WEB-022,source_stated
+OFF-0296,VAR-BAG-FLAT-HANDLE-BROWN-32X18X23,SUP-WEB,Uploaded website catalogue,Brown Flat Handle Paper Bag 32x18x23 cm,,,,,500 Pieces,,,,,SRC-WEB-023,source_stated
+OFF-0297,VAR-BAG-FLAT-HANDLE-BROWN-24X15X21-5,SUP-WEB,Uploaded website catalogue,Brown Flat Handle Paper Bag 24x15x21.5 cm,,,,,500 Pieces,,,,,SRC-WEB-024,source_stated
+OFF-0298,VAR-BAG-FLAT-HANDLE-BROWN-18X12-5X20,SUP-WEB,Uploaded website catalogue,Brown Flat Handle Paper Bag 18x12.5x20 cm,,,,,500 Pieces,,,,,SRC-WEB-025,source_stated
+OFF-0299,VAR-BAG-FLAT-HANDLE-BROWN-24X14X25,SUP-WEB,Uploaded website catalogue,Brown Flat Handle Paper Bag 24x14x25 cm,,,,,500 Pieces,,,,,SRC-WEB-026,source_stated
+OFF-0300,VAR-BAG-SQUARE-BOTTOM-BROWN-12,SUP-WEB,Uploaded website catalogue,Brown Square Bottom Bag 12 Brown 18x11x33.5 cm,,,,,1000 Pieces,,,,,SRC-WEB-027,source_stated
+OFF-0301,VAR-BAG-SQUARE-BOTTOM-BROWN-C,SUP-WEB,Uploaded website catalogue,Brown Square Bottom Bag C Brown 21x12x31 cm,,,,,1000 Pieces,,,,,SRC-WEB-028,source_stated
+OFF-0302,VAR-BAG-SQUARE-BOTTOM-BROWN-16,SUP-WEB,Uploaded website catalogue,Brown Square Bottom Bag 16 Brown 24x12x36 cm,,,,,1000 Pieces,,,,,SRC-WEB-029,source_stated
+OFF-0303,VAR-BAG-SQUARE-BOTTOM-BROWN-6,SUP-WEB,Uploaded website catalogue,Brown Square Bottom Bag 6 Brown 15x10x28 cm,,,,,500 Pieces,,,,,SRC-WEB-030,source_stated
+OFF-0304,VAR-BAG-SQUARE-BOTTOM-BROWN-4,SUP-WEB,Uploaded website catalogue,Brown Square Bottom Bag 4 Brown 13x8x24 cm,,,,,2500 Pieces,,,,,SRC-WEB-031,source_stated
+OFF-0305,VAR-BAG-SQUARE-BOTTOM-WHITE-6,SUP-WEB,Uploaded website catalogue,White Square Bottom Bag 6 White 15x10x28 cm,,,,,1000 Pieces,,,,,SRC-WEB-032,source_stated
+OFF-0306,VAR-BAG-SQUARE-BOTTOM-WHITE-12,SUP-WEB,Uploaded website catalogue,White Square Bottom Bag 12 White 18x11x33.5 cm,,,,,1000 Pieces,,,,,SRC-WEB-033,source_stated
+OFF-0307,VAR-BAG-SQUARE-BOTTOM-WHITE-16,SUP-WEB,Uploaded website catalogue,White Square Bottom Bag 16 White 24x12x36 cm,,,,,1000 Pieces,,,,,SRC-WEB-034,source_stated
+OFF-0308,VAR-BAG-SQUARE-BOTTOM-WHITE-C,SUP-WEB,Uploaded website catalogue,White Square Bottom Bag C White 21x12x31 cm,,,,,1000 Pieces,,,,,SRC-WEB-035,source_stated
+OFF-0309,VAR-BAG-FLAT-HANDLE-WHITE-29X15X29-5,SUP-WEB,Uploaded website catalogue,White Flat Handle Paper Bag 29x15x29.5 cm,,,,,250 Pieces,,,,,SRC-WEB-036,source_stated
+OFF-0310,VAR-BAG-FLAT-HANDLE-WHITE-32X18X23,SUP-WEB,Uploaded website catalogue,White Flat Handle Paper Bag 32x18x23 cm,,,,,250 Pieces,,,,,SRC-WEB-037,source_stated
+OFF-0311,VAR-BAG-FLAT-HANDLE-WHITE-24X15X21-5,SUP-WEB,Uploaded website catalogue,White Flat Handle Paper Bag 24x15x21.5 cm,,,,,500 Pieces,,,,,SRC-WEB-038,source_stated
+OFF-0312,VAR-BAG-FLAT-HANDLE-WHITE-18X12-5X20,SUP-WEB,Uploaded website catalogue,White Flat Handle Paper Bag 18x12.5x20 cm,,,,,500 Pieces,,,,,SRC-WEB-039,source_stated
+OFF-0313,VAR-BAG-FLAT-HANDLE-WHITE-24X14X25,SUP-WEB,Uploaded website catalogue,White Flat Handle Paper Bag 24x14x25 cm,,,,,500 Pieces,,,,,SRC-WEB-040,source_stated
+OFF-0314,VAR-BAG-GREASE-RESISTANT-12X8X24,SUP-WEB,Uploaded website catalogue,Grease Resistant 4 Paper Bag 12 x 8 x 24 cm,,,,,1500 Pieces,,,,,SRC-WEB-041,source_stated
+OFF-0315,VAR-BAG-SQUARE-BOTTOM-WHITE-4,SUP-WEB,Uploaded website catalogue,White Square Bottom Bag 4 White 13 x 8 x 24 cm,,,,,2500 Pieces,,,,,SRC-WEB-042,source_stated
+OFF-0316,VAR-BAG-GREASE-RESISTANT-10-5X5-5X17,SUP-WEB,Uploaded website catalogue,Grease Resistant Small Paper Bag 10.5 x 5.5 x 17 cm,,,,,2000 Pieces,,,,,SRC-WEB-043,source_stated
+OFF-0317,VAR-BAG-GREASE-RESISTANT-24X5X30-5,SUP-WEB,Uploaded website catalogue,Grease Resistant Paper Bag 24 x 5 x 30.5 cm,,,,,1500 Pieces,,,,,SRC-WEB-044,source_stated
+OFF-0318,VAR-BAG-DCUT-29X15X30,SUP-WEB,Uploaded website catalogue,Brown D Cut Bag 29 x 15 x 30 cm,,,,,1000 Pieces,,,,,SRC-WEB-045,source_stated
+OFF-0319,VAR-BAG-NON-HANDLE-10-5X7-5X15,SUP-WEB,Uploaded website catalogue,Non Handle Bag 10.5 x 7.5 x 15 Inch,,,,,500 Pieces,,,,,SRC-WEB-046,source_stated
+OFF-0320,VAR-BURGER-BOX-WEB-REGULAR-WHITE,SUP-WEB,Uploaded website catalogue,White Burger Box Regular,,,,,1000 Pieces,,,,,SRC-WEB-047,source_stated
+OFF-0321,VAR-BURGER-BOX-WEB-EXTRA-LARGE-WHITE,SUP-WEB,Uploaded website catalogue,White Burger Box Extra Large,,,,,400 Pieces,,,,,SRC-WEB-048,source_stated
+OFF-0322,VAR-BURGER-BOX-WEB-REGULAR-BROWN,SUP-WEB,Uploaded website catalogue,Brown Burger Box Regular,,,,,300 Pieces,,,,,SRC-WEB-049,source_stated
+OFF-0323,VAR-BURGER-BOX-WEB-EXTRA-LARGE-BROWN,SUP-WEB,Uploaded website catalogue,Brown Burger Box Extra Large,,,,,400 Pieces,,,,,SRC-WEB-050,source_stated
+OFF-0324,VAR-SANDWICH-WEDGE-KRAFT-NO-WINDOW,SUP-WEB,Uploaded website catalogue,Kraft Brown Sandwich Wedge Box Without Window,,,,,1000 Pieces,,,,,SRC-WEB-051,source_stated
+OFF-0325,VAR-LUNCH-BOX-WEB-700ML,SUP-WEB,Uploaded website catalogue,Lunch Box Small 700 ml,,,,,400 Pieces,,,,,SRC-WEB-052,source_stated
+OFF-0326,VAR-LUNCH-BOX-WEB-1100ML,SUP-WEB,Uploaded website catalogue,Lunch Box Medium 1100 ml,,,,,300 Pieces,,,,,SRC-WEB-053,source_stated
+OFF-0327,VAR-BOAT-TRAY-WEB-LARGE-6-5IN,SUP-WEB,Uploaded website catalogue,Brown Boat Tray Large (6.5 Inch),,,,,400 Pieces,,,,,SRC-WEB-054,source_stated
+OFF-0328,VAR-NOODLE-BOX-WEB-34OZ,SUP-WEB,Uploaded website catalogue,Noodle Box 34 oz,,,,,1000 Pieces,,,,,SRC-WEB-055,source_stated
+OFF-0329,VAR-NOODLE-BOX-WEB-24OZ,SUP-WEB,Uploaded website catalogue,Noodle Box 24 oz,,,,,1000 Pieces,,,,,SRC-WEB-056,source_stated
+OFF-0330,VAR-NOODLE-BOX-WEB-16OZ,SUP-WEB,Uploaded website catalogue,Noodle Box 16 oz,,,,,1000 Pieces,,,,,SRC-WEB-057,source_stated
+OFF-0331,VAR-LUNCH-BOX-WEB-1900ML,SUP-WEB,Uploaded website catalogue,White Lunch Box Large White 1900 ml,,,,,300 Pieces,,,,,SRC-WEB-058,source_stated
+OFF-0332,VAR-CUP-DW-250ML-BLACK,SUP-WEB,Uploaded website catalogue,Black Double Wall Paper Cups 250 ml (8 oz),,,,,1000 Pieces,,,,,SRC-WEB-059,source_stated
+OFF-0333,VAR-CUP-RW-360ML-BLACK,SUP-WEB,Uploaded website catalogue,Black Rippled Paper Cups 360 ml (12 oz),,,,,1000 Pieces,,,,,SRC-WEB-060,source_stated
+OFF-0334,VAR-CUP-RW-250ML-BLACK,SUP-WEB,Uploaded website catalogue,Black Rippled Paper Cups 250 ml (8 oz),,,,,1000 Pieces,,,,,SRC-WEB-061,source_stated
+OFF-0335,VAR-CUP-PAPER-PRE-PRINTED-240ML,SUP-WEB,Uploaded website catalogue,Pre Printed Cup 240 ml,,,,,1000 Pieces,,,,,SRC-WEB-062,source_stated
+OFF-0336,VAR-CUP-DW-360ML-BROWN,SUP-WEB,Uploaded website catalogue,Brown Double Wall Cups 360 ml (12 oz),,,,,1000 Pieces,,,,,SRC-WEB-063,source_stated
+OFF-0337,VAR-CUP-DW-250ML-BROWN,SUP-WEB,Uploaded website catalogue,Brown Double Wall Cups 250 ml (8 oz),,,,,1000 Pieces,,,,,SRC-WEB-064,source_stated
+OFF-0338,VAR-CUP-DW-360ML-WHITE,SUP-WEB,Uploaded website catalogue,White Double Wall Cups 360 ml (12 oz),,,,,1000 Pieces,,,,,SRC-WEB-065,source_stated
+OFF-0339,VAR-CUP-DW-250ML-WHITE,SUP-WEB,Uploaded website catalogue,White Double Wall Cups 250 ml (8 oz),,,,,1000 Pieces,,,,,SRC-WEB-066,source_stated
+OFF-0340,VAR-CUP-RW-150ML-BROWN,SUP-WEB,Uploaded website catalogue,Brown Rippled Paper Cups 150 ml,,,,,3000 Pieces,,,,,SRC-WEB-067,source_stated
+OFF-0341,VAR-CUP-RW-360ML-BROWN,SUP-WEB,Uploaded website catalogue,Brown Rippled Paper Cups 360 ml (12 oz),,,,,500 Pieces,,,,,SRC-WEB-068,source_stated
+OFF-0342,VAR-CUP-RW-250ML-BROWN,SUP-WEB,Uploaded website catalogue,Brown Rippled Paper Cups 250 ml (8oz),,,,,1000 Pieces,,,,,SRC-WEB-069,source_stated
+OFF-0343,VAR-LID-SQUARE-CONT-1000-1250ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container Clear Plastic Lid 1000/1250 ml,,,,,500 Pieces,,,,,SRC-WEB-070,source_stated
+OFF-0344,VAR-LID-SQUARE-CONT-750ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container Clear Plastic Lid 750 ml,,,,,1500 Pieces,,,,,SRC-WEB-071,source_stated
+OFF-0345,VAR-LID-SQUARE-CONT-500ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container Clear Plastic Lid 500 ml,,,,,2000 Pieces,,,,,SRC-WEB-072,source_stated
+OFF-0346,VAR-LID-WHITE-CONT-250-350-500ML,SUP-WEB,Uploaded website catalogue,White Paper Lid 250/350/500 ml,,,,,1000 Pieces,,,,,SRC-WEB-073,source_stated
+OFF-0347,VAR-GIFT-TAG-45X70MM,SUP-WEB,Uploaded website catalogue,Premium Kraft Gift Tags,,,"45 x 70 mm, Pre-Punched Hole",,"1000 Tags, 2000 Tags",,,,,SRC-WEB-074,source_stated
+OFF-0348,VAR-CONT-KRAFT-RECT-1000ML,SUP-WEB,Uploaded website catalogue,Kraft Rectangle Kraft Container 1000 ml,,,,,1000 Pieces,,,,,SRC-WEB-075,source_stated
+OFF-0349,VAR-CONT-KRAFT-RECT-750ML,SUP-WEB,Uploaded website catalogue,Kraft Rectangle Kraft Container 750 ml,,,,,1000 Pieces,,,,,SRC-WEB-076,source_stated
+OFF-0350,VAR-CONT-KRAFT-RECT-650ML,SUP-WEB,Uploaded website catalogue,Kraft Rectangle Kraft Container 650 ml,,,,,1000 Pieces,,,,,SRC-WEB-077,source_stated
+OFF-0351,VAR-CONT-KRAFT-RECT-500ML,SUP-WEB,Uploaded website catalogue,Kraft Rectangle Kraft Container 500 ml,,,,,1000 Pieces,,,,,SRC-WEB-078,source_stated
+OFF-0352,VAR-CONT-KRAFT-SQUARE-1250ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container 1250 ml,,,,,500 Pieces,,,,,SRC-WEB-079,source_stated
+OFF-0353,VAR-CONT-KRAFT-SQUARE-1000ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container 1000 ml,,,,,500 Pieces,,,,,SRC-WEB-080,source_stated
+OFF-0354,VAR-CONT-KRAFT-SQUARE-750ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container 750 ml,,,,,500 Pieces,,,,,SRC-WEB-081,source_stated
+OFF-0355,VAR-CONT-KRAFT-SQUARE-500ML,SUP-WEB,Uploaded website catalogue,Kraft Square Kraft Container 500 ml,,,,,500 Pieces,,,,,SRC-WEB-082,source_stated
+OFF-0356,VAR-BOWL-SALAD-WEB-1000ML-KRAFT,SUP-WEB,Uploaded website catalogue,Kraft Round Kraft Salad Container 1000 ml,,,,,500 Pieces,,,,,SRC-WEB-083,source_stated
+OFF-0357,VAR-BOWL-SALAD-WEB-750ML-BROWN-KRAFT,SUP-WEB,Uploaded website catalogue,Brown Kraft Round Salad Container 750 ml,,,,,500 Pieces,,,,,SRC-WEB-084,source_stated
+OFF-0358,VAR-BOWL-SALAD-WEB-500ML-BROWN-KRAFT,SUP-WEB,Uploaded website catalogue,Brown Kraft Round Salad Container 500 ml,,,,,500 Pieces,,,,,SRC-WEB-085,source_stated
+OFF-0359,VAR-BOWL-HARVEST-720ML,SUP-WEB,Uploaded website catalogue,Harvest Bowl 720 ml,,,,,500 Pieces,,,,,SRC-WEB-086,source_stated
+OFF-0360,VAR-BOWL-HARVEST-480ML,SUP-WEB,Uploaded website catalogue,Harvest Bowl 480 ml,,,,,500 Pieces,,,,,SRC-WEB-087,source_stated
+OFF-0361,VAR-CONT-WHITE-500ML,SUP-WEB,Uploaded website catalogue,White Paper Container 500 ml,,,,,500 Pieces,,,,,SRC-WEB-088,source_stated
+OFF-0362,VAR-CONT-WHITE-350ML,SUP-WEB,Uploaded website catalogue,White Paper Container 350 ml,,,,,1000 Pieces,,,,,SRC-WEB-089,source_stated
+OFF-0363,VAR-CONT-WHITE-250ML,SUP-WEB,Uploaded website catalogue,White Paper Container 250 ml,,,,,1000 Pieces,,,,,SRC-WEB-090,source_stated
+OFF-0364,VAR-BOWL-SALAD-WEB-1000ML-WHITE,SUP-WEB,Uploaded website catalogue,White Salad Container 1000 ml,,,,,500 Pieces,,,,,SRC-WEB-091,source_stated
+OFF-0365,VAR-BOWL-SALAD-WEB-750ML-WHITE,SUP-WEB,Uploaded website catalogue,White Salad Container 750 ml,,,,,500 Pieces,,,,,SRC-WEB-092,source_stated
+OFF-0366,VAR-BOWL-SALAD-WEB-500ML-WHITE,SUP-WEB,Uploaded website catalogue,White Salad Container 500 ml,,,,,500 Pieces,,,,,SRC-WEB-093,source_stated
+OFF-0367,VAR-CONT-RIPPLE-750ML,SUP-WEB,Uploaded website catalogue,Paper Rippled Container 750 ml with Lid,,,,,500 Pieces,,,,,SRC-WEB-094,source_stated
+OFF-0368,VAR-CONT-RIPPLE-500ML,SUP-WEB,Uploaded website catalogue,Paper Rippled Container 500 ml with Lid,,,,,500 Pieces,,,,,SRC-WEB-095,source_stated
+OFF-0369,VAR-STICKER-SHEET-MADE-IN-A-CLEAN-KITCHEN,SUP-WEB,Uploaded website catalogue,Made in a Clean Kitchen Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-096,source_stated
+OFF-0370,VAR-STICKER-SHEET-ECO-FRIENDLY,SUP-WEB,Uploaded website catalogue,Eco Friendly Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-097,source_stated
+OFF-0371,VAR-STICKER-SHEET-THANK-YOU,SUP-WEB,Uploaded website catalogue,Thank You Stickers,,,"1.5 in / 3.81 cm Round, 35 per Sheet",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-098,source_stated
+OFF-0372,VAR-STICKER-SHEET-BOUTIQUE-PACKAGING,SUP-WEB,Uploaded website catalogue,Boutique Packaging Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-099,source_stated
+OFF-0373,VAR-STICKER-SHEET-VEGAN,SUP-WEB,Uploaded website catalogue,Vegan Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-100,source_stated
+OFF-0374,VAR-STICKER-SHEET-HANDMADE-WITH-LOVE,SUP-WEB,Uploaded website catalogue,Handmade with Love Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-101,source_stated
+OFF-0375,VAR-STICKER-SHEET-BAKED-WITH-LOVE,SUP-WEB,Uploaded website catalogue,Baked with Love Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-102,source_stated
+OFF-0376,VAR-STICKER-SHEET-HYGIENICALLY-PACKED,SUP-WEB,Uploaded website catalogue,Hygienically Packed Stickers,,,"35 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-103,source_stated
+OFF-0377,VAR-STICKER-SHEET-FRAGILE-HANDLE-WITH-CARE,SUP-WEB,Uploaded website catalogue,Fragile Handle with Care Stickers,,,"48 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-104,source_stated
+OFF-0378,VAR-STICKER-SHEET-MRP-PRICE,SUP-WEB,Uploaded website catalogue,MRP Price Stickers,,,"48 Stickers per Sheet, 25 x 16 cm",,"25 Packs, 50 Packs, 100 Packs",,,,,SRC-WEB-105,source_stated
+OFF-0379,VAR-LABEL-ROLL-GREEN,SUP-WEB,Uploaded website catalogue,Self-Adhesive Label Roll Green,,,"2.5 x 5 cm, 500 Labels per Roll",,"25 Rolls, 50 Rolls, 100 Rolls",,,,,SRC-WEB-106,source_stated
+OFF-0380,VAR-LABEL-ROLL-RED,SUP-WEB,Uploaded website catalogue,Self-Adhesive Label Roll Red,,,"2.5 x 5 cm, 500 Labels per Roll",,"25 Rolls, 50 Rolls, 100 Rolls",,,,,SRC-WEB-107,source_stated
+OFF-0381,VAR-LABEL-ROLL-WHITE,SUP-WEB,Uploaded website catalogue,Self-Adhesive Label Roll White,,,"2.5 x 5 cm, 500 Labels per Roll",,"25 Rolls, 50 Rolls, 100 Rolls",,,,,SRC-WEB-108,source_stated
+OFF-0382,VAR-THERMAL-LABEL-4X6IN,SUP-WEB,Uploaded website catalogue,Thermal Label Roll 4 x 6 in,,,"100 x 150 mm, 250 Labels per Roll",,"25 Rolls, 50 Rolls, 100 Rolls",,,,,SRC-WEB-109,source_stated
+OFF-0383,VAR-PAPER-TAPE-48MM-50M,SUP-WEB,Uploaded website catalogue,Brown Kraft Paper Tape 48 mm x 50 m,,,Self Adhesive Eco-Friendly Paper Tape,,"25 Rolls, 50 Rolls, 100 Rolls",,,,,SRC-WEB-110,source_stated
+OFF-0384,VAR-MAILER-BOX-3PLY-4X4X1-5IN,SUP-WEB,Uploaded website catalogue,3 Ply Corrugated Mailer Box 4 x 4 x 1.5 in,,,"Fold-Lock Assembly, No Glue or Tape Needed",,"250 Boxes, 500 Boxes",,,,,SRC-WEB-111,source_stated
+OFF-0385,VAR-BOX-TELESCOPE-FTB,SUP-CLIENT,Client addition (Hindustan Packaging),Full Telescope Boxes (FTB),,,,,,,,,,SRC-CLIENT-005,source_stated
+OFF-0386,VAR-BOX-TELESCOPE-HTB,SUP-CLIENT,Client addition (Hindustan Packaging),Half Telescope Boxes (HTB),,,,,,,,,,SRC-CLIENT-006,source_stated
+OFF-0387,VAR-BOX-FOLDER-FPF,SUP-CLIENT,Client addition (Hindustan Packaging),Five Panel Folder Boxes (FPF),,,,,,,,,,SRC-CLIENT-007,source_stated
+OFF-0388,VAR-BOX-FOLDER-OPF,SUP-CLIENT,Client addition (Hindustan Packaging),One Piece Folder Boxes (OPF),,,,,,,,,,SRC-CLIENT-008,source_stated
+OFF-0389,VAR-BOX-CUSTOM-3PLY,SUP-CLIENT,Client addition (Hindustan Packaging),3 Ply Corrugated Boxes,,,,,,,,,,SRC-CLIENT-014,source_stated
+OFF-0390,VAR-BOX-CUSTOM-5PLY,SUP-CLIENT,Client addition (Hindustan Packaging),5 Ply Corrugated Boxes,,,,,,,,,,SRC-CLIENT-015,source_stated
+OFF-0391,VAR-BOX-CUSTOM-7PLY,SUP-CLIENT,Client addition (Hindustan Packaging),7 Ply Corrugated Boxes,,,,,,,,,,SRC-CLIENT-016,source_stated
+OFF-0392,VAR-BOX-CUSTOM-9PLY,SUP-CLIENT,Client addition (Hindustan Packaging),9 Ply Corrugated Boxes,,,,,,,,,,SRC-CLIENT-017,source_stated
+OFF-0393,VAR-BOX-CUSTOM-11PLY,SUP-CLIENT,Client addition (Hindustan Packaging),11 Ply Corrugated Boxes,,,,,,,,,,SRC-CLIENT-018,source_stated
+OFF-0394,VAR-CORR-SHEET-2PLY,SUP-CLIENT,Client addition (Hindustan Packaging),2 Ply Corrugated Sheets,,,,,,,,,,SRC-CLIENT-040,source_stated
+OFF-0395,VAR-CORR-SHEET-3PLY,SUP-CLIENT,Client addition (Hindustan Packaging),3 Ply Corrugated Sheets,,,,,,,,,,SRC-CLIENT-041,source_stated
+OFF-0396,VAR-CORR-SHEET-5PLY,SUP-CLIENT,Client addition (Hindustan Packaging),5 Ply Corrugated Sheets,,,,,,,,,,SRC-CLIENT-042,source_stated
+OFF-0397,VAR-CORR-SHEET-7PLY,SUP-CLIENT,Client addition (Hindustan Packaging),7 Ply Corrugated Sheets,,,,,,,,,,SRC-CLIENT-043,source_stated

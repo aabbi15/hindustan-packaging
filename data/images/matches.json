@@ -1,0 +1,1683 @@
+{
+ "note": "Reference matches from the scraped schmancy.in catalogue. Not cleared for publishing.",
+ "products": [
+  {
+   "product_id": "PRD-CUP-PAPER",
+   "slug": "paper-cup",
+   "name": "Paper Cup",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a clean white/kraft paper cup shot (3/4 view, plain, no logo).",
+   "category": "cups-beverage-packaging",
+   "subcategory": "paper-cups"
+  },
+  {
+   "product_id": "PRD-CUP-SW",
+   "slug": "single-wall-paper-cup",
+   "name": "Single Wall Paper Cup",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain single-wall paper cup shot, white or kraft, no branding.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "paper-cups"
+  },
+  {
+   "product_id": "PRD-CUP-DW",
+   "slug": "double-wall-paper-cup",
+   "name": "Double Wall Paper Cup",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain double-wall paper cup, ideally kraft, showing the two-layer wall.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "paper-cups"
+  },
+  {
+   "product_id": "PRD-CUP-RW",
+   "slug": "ripple-wall-paper-cup",
+   "name": "Ripple Wall Paper Cup",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a ripple-wall cup close-up showing the corrugated outer texture.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "paper-cups"
+  },
+  {
+   "product_id": "PRD-LID-HIPS",
+   "slug": "hips-cup-lid",
+   "name": "HIPS Cup Lid",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain HIPS dome/flat lid shot, alone and fitted on a cup.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-lids"
+  },
+  {
+   "product_id": "PRD-LID-PAPERLOCK",
+   "slug": "paperlock-straw-cut-cup-lid",
+   "name": "Paperlock Straw-Cut Cup Lid",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a paper lid with straw-cut slot, alone and fitted on a cup.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-lids"
+  },
+  {
+   "product_id": "PRD-LID-FIBRELOCK",
+   "slug": "fibrelock-sipper-cup-lid",
+   "name": "Fibrelock Sipper Cup Lid",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a fibre sipper lid shot, top and 3/4 view, alone and fitted on a cup.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-lids"
+  },
+  {
+   "product_id": "PRD-SLEEVE",
+   "slug": "coffee-cup-sleeve",
+   "name": "Coffee Cup Sleeve",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain kraft corrugated sleeve shot, flat and wrapped on a cup.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "coffee-sleeves"
+  },
+  {
+   "product_id": "PRD-HOLDER-ALFA",
+   "slug": "alfa-2-cup-holder",
+   "name": "Alfa 2-Cup Holder",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a 2-cup holder shot, empty and with two cups.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-ECO",
+   "slug": "eco-cup-holder",
+   "name": "Eco Cup Holder",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission an eco/pulp-style cup holder shot, empty and holding cups.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-ROYAL",
+   "slug": "royal-cup-holder-with-insert",
+   "name": "Royal Cup Holder with Insert",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a cup holder with insert, showing the insert and cups loaded.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-CARRIER-CUP",
+   "slug": "single-double-cup-carrier",
+   "name": "Single / Double Cup Carrier",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a single and a double cup carrier shot, empty and loaded.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-KRAFT",
+   "slug": "kraft-cup-holder",
+   "name": "Kraft Cup Holder",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a kraft paper cup holder shot, empty and with cups.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-COFFEE",
+   "slug": "coffee-cup-holder",
+   "name": "Coffee Cup Holder",
+   "status": "none",
+   "images": [],
+   "note": "No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a coffee cup holder shot, empty and holding two coffee cups.",
+   "category": "cups-beverage-packaging",
+   "subcategory": "cup-carriers-holders"
+  },
+  {
+   "product_id": "PRD-BOWL-SALAD",
+   "slug": "paper-salad-bowl",
+   "name": "Paper Salad Bowl",
+   "status": "none",
+   "images": [],
+   "note": "Commission: round kraft/white paper salad bowl, front 3/4 view, plain, with and without lid.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-LID-SALAD",
+   "slug": "lid-for-paper-salad-bowl",
+   "name": "Lid for Paper Salad Bowl",
+   "status": "none",
+   "images": [],
+   "note": "Commission: clear PET dome lid on its own plus fitted on a salad bowl.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-BOWL-PAPER",
+   "slug": "paper-bowl",
+   "name": "Paper Bowl",
+   "status": "none",
+   "images": [],
+   "note": "Commission: plain white and kraft paper bowls (soup/food), 3/4 view on white background.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-LID-BOWL",
+   "slug": "lid-for-paper-bowl",
+   "name": "Lid for Paper Bowl",
+   "status": "none",
+   "images": [],
+   "note": "Commission: flat/vented lid for paper bowl, alone and fitted.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-BOWL-ONESTOP",
+   "slug": "kraft-paper-bowl-with-pet-lid",
+   "name": "Kraft Paper Bowl with PET Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: kraft paper bowl with clear PET dome lid, 3/4 view.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-TUB-ORIGIN",
+   "slug": "paper-tub-with-lid",
+   "name": "Paper Tub with Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: round paper tub with lid, closed and open, plain.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-SNAPIT-ROUND",
+   "slug": "snapit-round-kraft-paper-container-with-pp-lid",
+   "name": "Snapit Round Kraft Paper Container with PP Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: round kraft container with snap-on PP lid, 3/4 view.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-SNAPIT-RECT",
+   "slug": "snapit-rectangular-kraft-paper-container-with-pp-lid",
+   "name": "Snapit Rectangular Kraft Paper Container with PP Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: rectangular kraft container with snap-on PP lid.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-KRAFT-RECT",
+   "slug": "rectangular-kraft-paper-container",
+   "name": "Rectangular Kraft Paper Container",
+   "status": "none",
+   "images": [],
+   "note": "Commission: rectangular kraft paper container, open and stacked, plain.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-KRAFT-SQUARE",
+   "slug": "square-kraft-paper-container",
+   "name": "Square Kraft Paper Container",
+   "status": "none",
+   "images": [],
+   "note": "Commission: square kraft paper container, open and with lid.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-LID-SQUARE-CONT",
+   "slug": "clear-plastic-lid-for-square-kraft-container",
+   "name": "Clear Plastic Lid for Square Kraft Container",
+   "status": "none",
+   "images": [],
+   "note": "Commission: clear plastic lid shown fitted on square kraft container.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-BOWL-HARVEST",
+   "slug": "harvest-bowl",
+   "name": "Harvest Bowl",
+   "status": "none",
+   "images": [],
+   "note": "Commission: harvest/salad bowl, plain kraft with lid, 3/4 view.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-RIPPLE",
+   "slug": "rippled-paper-container-with-lid",
+   "name": "Rippled Paper Container with Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: rippled/ripple-wall paper container with lid.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-CONT-WHITE",
+   "slug": "white-paper-container",
+   "name": "White Paper Container",
+   "status": "none",
+   "images": [],
+   "note": "Commission: plain white paper food container, open and lidded.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-LID-WHITE-CONT",
+   "slug": "white-paper-lid-for-paper-container",
+   "name": "White Paper Lid for Paper Container",
+   "status": "none",
+   "images": [],
+   "note": "Commission: white paper lid alone and fitted on container.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-SAUCE-CUP",
+   "slug": "paper-sauce-cup-with-pet-lid",
+   "name": "Paper Sauce Cup with PET Lid",
+   "status": "none",
+   "images": [],
+   "note": "Commission: small paper sauce cup with clear PET lid, close-up.",
+   "category": "food-packaging",
+   "subcategory": "bowls-tubs-containers"
+  },
+  {
+   "product_id": "PRD-ICECREAM-CUP",
+   "slug": "paper-ice-cream-cup",
+   "name": "Paper Ice Cream Cup",
+   "status": "none",
+   "images": [],
+   "note": "Commission: paper ice cream cup (with and without lid/spoon), plain white and kraft.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-CAKE-BOX",
+   "slug": "cake-box",
+   "name": "Cake Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-1kg-9x9x6-kraft_01.png",
+     "handle": "cake-box-for-1kg-9x9x6-kraft",
+     "view": 1,
+     "why": "Plain kraft square cake box with clear window, 3/4 view, clean white background",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/cake-box/01_cake-box-for-1kg-9x9x6-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-1kg-9x9x6-white_01.webp",
+     "handle": "cake-box-for-1kg-9x9x6-white",
+     "view": 1,
+     "why": "Plain white square cake box with window, 3/4 view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/cake-box/02_cake-box-for-1kg-9x9x6-white.webp"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-2kg-10x10x5-kraft_01.png",
+     "handle": "cake-box-for-2kg-10x10x5-kraft",
+     "view": 1,
+     "why": "Plain kraft 10x10x5 cake box with window, 3/4 view (matches 10x10x5 variant)",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/cake-box/03_cake-box-for-2kg-10x10x5-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-1kg-8x8x5-kraft_01.png",
+     "handle": "cake-box-for-1kg-8x8x5-kraft",
+     "view": 1,
+     "why": "Plain kraft 8x8x5 cake box with scalloped round window (8x8 variant)",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/cake-box/04_cake-box-for-1kg-8x8x5-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-1kg-9x9x6-kraft_02.png",
+     "handle": "cake-box-for-1kg-9x9x6-kraft",
+     "view": 2,
+     "why": "Front view of plain kraft window cake box",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/cake-box/05_cake-box-for-1kg-9x9x6-kraft.png"
+    }
+   ],
+   "note": "Good clean shots; no handle-style box in library, commission one if the handle variant needs its own photo.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-PASTRY-BOX",
+   "slug": "pastry-box",
+   "name": "Pastry Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/pastry-boxes/single-pastry-box-kraft_01.png",
+     "handle": "single-pastry-box-kraft",
+     "view": 1,
+     "why": "Plain kraft wedge/slice pastry box with clear window, front view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/pastry-box/01_single-pastry-box-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/pastry-boxes/single-pastry-box-white_01.png",
+     "handle": "single-pastry-box-white",
+     "view": 1,
+     "why": "Plain white wedge pastry box with window, front view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/pastry-box/02_single-pastry-box-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/pastry-boxes/single-pastry-box-kraft_02.png",
+     "handle": "single-pastry-box-kraft",
+     "view": 2,
+     "why": "Kraft wedge pastry box, lid half-open, side view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/pastry-box/03_single-pastry-box-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/pastry-boxes/single-pastry-box-white_02.png",
+     "handle": "single-pastry-box-white",
+     "view": 2,
+     "why": "White wedge pastry box 3/4 view, but has dimension arrows overlaid (10cm/15cm/6.5cm)",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/pastry-box/04_single-pastry-box-white.png"
+    }
+   ],
+   "note": "Triangular slice-style pastry box (not square 4x4x4); phone-quality photos with some shadow, acceptable. White _02 has dimension annotation overlay - avoid as hero.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-MACARON-BOX",
+   "slug": "macaron-box",
+   "name": "Macaron Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/macaron-boxes/sliding-box-for-cookies-and-macarons-7x2-25x2-white_01.png",
+     "handle": "sliding-box-for-cookies-and-macarons-7x2-25x2-white",
+     "view": 1,
+     "why": "Plain white sliding-drawer macaron/cookie box 7x2.25x2, half open, clean shot",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/macaron-box/01_sliding-box-for-cookies-and-macarons-7x2-25x2-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/macaron-boxes/sliding-box-for-cookies-and-macarons-7x2-25x2-white_02.png",
+     "handle": "sliding-box-for-cookies-and-macarons-7x2-25x2-white",
+     "view": 2,
+     "why": "Same plain white sliding box, closed side view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/macaron-box/02_sliding-box-for-cookies-and-macarons-7x2-25x2-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/macaron-boxes/sliding-box-for-cookies-and-macarons-7x4-5x2-kraft_01.png",
+     "handle": "sliding-box-for-cookies-and-macarons-7x4-5x2-kraft",
+     "view": 1,
+     "why": "Kraft sleeve with white tray and divider, wider 7x4.5x2 size (similar style, different size)",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/macaron-box/03_sliding-box-for-cookies-and-macarons-7x4-5x2-kraft.png"
+    }
+   ],
+   "note": "Sliding drawer box; right form and 7x2.25x2 size in white. Kraft version only in the wider 10-macaron size.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-MUFFIN-BOX",
+   "slug": "muffin-box-with-insert",
+   "name": "Muffin Box with Insert",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cupcake-muffin-boxes/cupcake-box-for-6-9x6x3-kraft_01.png",
+     "handle": "cupcake-box-for-6-9x6x3-kraft",
+     "view": 1,
+     "why": "Plain kraft 9x6x3 window box with cupcake insert visible, 3/4 view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/muffin-box-with-insert/01_cupcake-box-for-6-9x6x3-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cupcake-muffin-boxes/cupcake-box-for-6-9x6x3-white_01.png",
+     "handle": "cupcake-box-for-6-9x6x3-white",
+     "view": 1,
+     "why": "Plain white 9x6x3 window box with decorative window, 3/4 view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/muffin-box-with-insert/02_cupcake-box-for-6-9x6x3-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cupcake-muffin-boxes/cupcake-box-for-6-9x6x3-kraft_02.png",
+     "handle": "cupcake-box-for-6-9x6x3-kraft",
+     "view": 2,
+     "why": "Kraft 9x6x3 box, front view",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/muffin-box-with-insert/03_cupcake-box-for-6-9x6x3-kraft.png"
+    }
+   ],
+   "note": "Matched via cupcake-box-for-6 (same 9x6x3 size, insert tray). It is a 6-cup cupcake box; commission a shot showing muffins in the insert if needed.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-BENTO-CAKE-BOX",
+   "slug": "bento-cake-box",
+   "name": "Bento Cake Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-0-5kg-7x7x4inch-kraft_01.png",
+     "handle": "cake-box-for-0-5kg-7x7x4inch-kraft",
+     "view": 1,
+     "why": "Small plain kraft cake box with scalloped window, closest to a compact bento-size cake box",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/bento-cake-box/01_cake-box-for-0-5kg-7x7x4inch-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/bakery-desserts/cake-boxes/cake-box-for-1kg-8x8x5-white_01.png",
+     "handle": "cake-box-for-1kg-8x8x5-white",
+     "view": 1,
+     "why": "Plain white small square cake box with scalloped round window",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/bakery-desserts/bento-cake-box/02_cake-box-for-1kg-8x8x5-white.png"
+    }
+   ],
+   "note": "No true bento (lunch-box style, ~4-5 inch) cake box in library; these are just small standard cake boxes. Commission a bento cake box photo.",
+   "category": "food-packaging",
+   "subcategory": "bakery-desserts"
+  },
+  {
+   "product_id": "PRD-LUNCH-BOX",
+   "slug": "paper-lunch-box",
+   "name": "Paper Lunch Box",
+   "status": "none",
+   "images": [],
+   "note": "No lunch box photo; library has only bakery and burger/sandwich boxes. Commission a plain paper lunch box with and without window.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-FOOD-BOX-FOLDED",
+   "slug": "folded-takeaway-food-box",
+   "name": "Folded Takeaway Food Box",
+   "status": "none",
+   "images": [],
+   "note": "No folded takeaway food box photo (burger-4/burgers-2 are branded mailer-box mockups, not takeaway boxes). Commission a plain folded food box shot.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-FOOD-BOX",
+   "slug": "paper-food-box",
+   "name": "Paper Food Box",
+   "status": "none",
+   "images": [],
+   "note": "No paper food box photo; commission a plain paper food box, closed and open.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-PAIL-ROUND",
+   "slug": "round-bottom-food-pail",
+   "name": "Round-Bottom Food Pail",
+   "status": "none",
+   "images": [],
+   "note": "No pail photo; commission a plain round-bottom food pail with lid.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-PAIL-SQUARE",
+   "slug": "square-bottom-food-pail",
+   "name": "Square-Bottom Food Pail",
+   "status": "none",
+   "images": [],
+   "note": "No pail photo; commission a plain square-bottom food pail with lid.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-BURGER-BOX",
+   "slug": "burger-box",
+   "name": "Burger Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-burger-and-sandwich_01.jpg",
+     "handle": "paper-box-for-burger-and-sandwich",
+     "view": 1,
+     "why": "Plain kraft clamshell burger box, clean white background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/burger-box/01_paper-box-for-burger-and-sandwich.jpg"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-burger-3_01.jpg",
+     "handle": "paper-box-for-burger-3",
+     "view": 1,
+     "why": "Kraft rectangular box with large see-through window (sandwich/burger style); Envato watermark and printed Sandwich Box label",
+     "branded": true,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/burger-box/02-branded_paper-box-for-burger-3.jpg"
+    }
+   ],
+   "note": "Best image is a window-less kraft clamshell; commission a white and a with-window burger box shot to cover both variants.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-SANDWICH-TRIANGLE",
+   "slug": "triangle-sandwich-box",
+   "name": "Triangle Sandwich Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-sandwich_01.jpg",
+     "handle": "paper-box-for-sandwich",
+     "view": 1,
+     "why": "Plain kraft triangle/wedge sandwich box with window, clean white background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/triangle-sandwich-box/01_paper-box-for-sandwich.jpg"
+    }
+   ],
+   "note": "Single image, shown with a window and without a filling; a double-slice size shot would help.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-SANDWICH-WEDGE",
+   "slug": "sandwich-wedge-box",
+   "name": "Sandwich Wedge Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-sandwich_01.jpg",
+     "handle": "paper-box-for-sandwich",
+     "view": 1,
+     "why": "Plain kraft wedge sandwich box, but it has a window whereas the product is listed as no window",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/sandwich-wedge-box/01_paper-box-for-sandwich.jpg"
+    }
+   ],
+   "note": "Right shape and kraft material but the photo has a window; commission a no-window kraft wedge box shot.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-SANDWICH-BOX",
+   "slug": "sandwich-box",
+   "name": "Sandwich Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-sandwich-4_01.jpg",
+     "handle": "paper-box-for-sandwich-4",
+     "view": 1,
+     "why": "Plain kraft open-front sandwich box with sandwich inside and lid flap, clean white background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/sandwich-box/01_paper-box-for-sandwich-4.jpg"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-sandwich_01.jpg",
+     "handle": "paper-box-for-sandwich",
+     "view": 1,
+     "why": "Kraft wedge sandwich box with window, clean, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/sandwich-box/02_paper-box-for-sandwich.jpg"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-sandwich-3_01.jpg",
+     "handle": "paper-box-for-sandwich-3",
+     "view": 1,
+     "why": "Kraft sandwich sleeve box holding a toasted sandwich; supplier email text (jing@fjprinting.com) printed on the box",
+     "branded": true,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/sandwich-box/03-branded_paper-box-for-sandwich-3.jpg"
+    },
+    {
+     "file": "assets/reference/schmancy/food-packaging/pizza-fast-food/burger-sandwich-boxes/paper-box-for-burger-3_01.jpg",
+     "handle": "paper-box-for-burger-3",
+     "view": 1,
+     "why": "Kraft square-cut sandwich box with big window; Envato watermark and printed label",
+     "branded": true,
+     "match_file": "assets/reference/matches/food-packaging/takeaway-restaurant/sandwich-box/04-branded_paper-box-for-burger-3.jpg"
+    }
+   ],
+   "note": "Supplier does not specify the form, so any plain kraft sandwich box fits; prefer the clean first image.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-MEAL-BOX-CORNSTARCH",
+   "slug": "cornstarch-compartment-meal-box-with-lid",
+   "name": "Cornstarch Compartment Meal Box with Lid",
+   "status": "none",
+   "images": [],
+   "note": "No compartment meal box photo; commission a cornstarch compartment meal box with lid, closed and open.",
+   "category": "food-packaging",
+   "subcategory": "takeaway-restaurant"
+  },
+  {
+   "product_id": "PRD-PIZZA-BOX",
+   "slug": "pizza-box",
+   "name": "Pizza Box",
+   "status": "none",
+   "images": [],
+   "note": "No pizza box in library (the only kraft mailer-style boxes are Yellow Images mockups, not pizza boxes). Commission a plain kraft/white pizza box shot, closed and open.",
+   "category": "food-packaging",
+   "subcategory": "pizza-fast-food"
+  },
+  {
+   "product_id": "PRD-GARLIC-BREAD-BOX",
+   "slug": "garlic-bread-box",
+   "name": "Garlic Bread Box",
+   "status": "none",
+   "images": [],
+   "note": "No garlic bread box photo; commission a 10 inch kraft garlic bread box, ideally with a vented window.",
+   "category": "food-packaging",
+   "subcategory": "pizza-fast-food"
+  },
+  {
+   "product_id": "PRD-NOODLE-BOX",
+   "slug": "noodle-box",
+   "name": "Noodle Box",
+   "status": "none",
+   "images": [],
+   "note": "No noodle/oyster-pail box photo; commission a plain kraft noodle box with wire handle, closed and open.",
+   "category": "food-packaging",
+   "subcategory": "asian-specialty-food"
+  },
+  {
+   "product_id": "PRD-SUSHI-TUBE",
+   "slug": "sushi-pop-tube",
+   "name": "Sushi Pop Tube",
+   "status": "none",
+   "images": [],
+   "note": "No sushi tube photo; commission a plain tube container shot.",
+   "category": "food-packaging",
+   "subcategory": "asian-specialty-food"
+  },
+  {
+   "product_id": "PRD-ROLL-BOX",
+   "slug": "roll-box",
+   "name": "Roll Box",
+   "status": "none",
+   "images": [],
+   "note": "No roll box photo (Meraki/Smokin Curry designs); commission a printed roll box shot.",
+   "category": "food-packaging",
+   "subcategory": "asian-specialty-food"
+  },
+  {
+   "product_id": "PRD-BIRYANI-BOX",
+   "slug": "biryani-box",
+   "name": "Biryani Box",
+   "status": "none",
+   "images": [],
+   "note": "No biryani box photo; commission a plain biryani box with lid, with food.",
+   "category": "food-packaging",
+   "subcategory": "asian-specialty-food"
+  },
+  {
+   "product_id": "PRD-SNACK-PLATE",
+   "slug": "paper-snack-plate",
+   "name": "Paper Snack Plate",
+   "status": "none",
+   "images": [],
+   "note": "No snack plate photo; commission a plain paper snack plate, top and angled view.",
+   "category": "food-packaging",
+   "subcategory": "trays-food-holders"
+  },
+  {
+   "product_id": "PRD-PAPER-TRAY",
+   "slug": "paper-tray",
+   "name": "Paper Tray",
+   "status": "none",
+   "images": [],
+   "note": "No paper tray photo; commission a plain kraft tray, empty and with food.",
+   "category": "food-packaging",
+   "subcategory": "trays-food-holders"
+  },
+  {
+   "product_id": "PRD-BOAT-TRAY",
+   "slug": "paper-boat-tray",
+   "name": "Paper Boat Tray",
+   "status": "none",
+   "images": [],
+   "note": "No boat tray photo; commission a plain kraft boat tray, empty and with food.",
+   "category": "food-packaging",
+   "subcategory": "trays-food-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-QUATTRO",
+   "slug": "quattro-food-holder",
+   "name": "Quattro Food Holder",
+   "status": "none",
+   "images": [],
+   "note": "No food holder photo; commission a plain Quattro holder shot with and without food.",
+   "category": "food-packaging",
+   "subcategory": "trays-food-holders"
+  },
+  {
+   "product_id": "PRD-HOLDER-ARAKU",
+   "slug": "araku-food-holder",
+   "name": "Araku Food Holder",
+   "status": "none",
+   "images": [],
+   "note": "No food holder photo; commission a plain Araku holder shot with and without food.",
+   "category": "food-packaging",
+   "subcategory": "trays-food-holders"
+  },
+  {
+   "product_id": "PRD-STRAW",
+   "slug": "paper-straw",
+   "name": "Paper Straw",
+   "status": "none",
+   "images": [],
+   "note": "No straw photos in the library; commission a plain white/kraft paper straw bundle, plus one wrapped and one unwrapped close-up.",
+   "category": "food-service-essentials",
+   "subcategory": "paper-straws"
+  },
+  {
+   "product_id": "PRD-BUTTER-PAPER",
+   "slug": "butter-paper",
+   "name": "Butter Paper",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-service-essentials/butter-greaseproof-paper/butter-paper/butter-paper-sheets-10x10-white_03.png",
+     "handle": "butter-paper-sheets-10x10-white",
+     "view": 3,
+     "why": "Plain white butter paper sheet with a lifted corner, clean on white background.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/butter-greaseproof-paper/butter-paper/01_butter-paper-sheets-10x10-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-service-essentials/butter-greaseproof-paper/butter-paper/butter-paper-sheets-10x10-white_01.png",
+     "handle": "butter-paper-sheets-10x10-white",
+     "view": 1,
+     "why": "Plain white butter paper sheet partly rolled, clean pack shot.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/butter-greaseproof-paper/butter-paper/02_butter-paper-sheets-10x10-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-service-essentials/butter-greaseproof-paper/butter-paper/butter-paper-sheets-10x10-white_02.png",
+     "handle": "butter-paper-sheets-10x10-white",
+     "view": 2,
+     "why": "Stack of white butter paper sheets with top sheet curled, clean.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/butter-greaseproof-paper/butter-paper/03_butter-paper-sheets-10x10-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/food-service-essentials/butter-greaseproof-paper/butter-paper/butter-paper-sheets-10x10-white_04.png",
+     "handle": "butter-paper-sheets-10x10-white",
+     "view": 4,
+     "why": "Same white sheet with 10 cm x 10 cm dimension arrows; useful as a size view.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/butter-greaseproof-paper/butter-paper/04_butter-paper-sheets-10x10-white.png"
+    }
+   ],
+   "note": "Good plain white shots (clean, no third-party brand). View 5 shows a generic 'LOGO' placeholder print, so left out. Coloured sheets exist in the library if colour variants are needed.",
+   "category": "food-service-essentials",
+   "subcategory": "butter-greaseproof-paper"
+  },
+  {
+   "product_id": "PRD-WRAPPING-PAPER",
+   "slug": "white-wrapping-paper",
+   "name": "White Wrapping Paper",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/food-service-essentials/food-wrapping/burger-sandwich-wraps/paper-wraps-for-burgers-and-sandwich_01.jpg",
+     "handle": "paper-wraps-for-burgers-and-sandwich",
+     "view": 1,
+     "why": "Kraft food-wrap sheets printed with a newspaper pattern; right product family, wrong colour and print.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/food-wrapping/white-wrapping-paper/01_paper-wraps-for-burgers-and-sandwich.jpg"
+    }
+   ],
+   "note": "Only food wrap in the library is brown newsprint-print kraft, not white. Commission a plain white food wrapping sheet stack/roll. Plain white butter paper photos look similar but are a different product.",
+   "category": "food-service-essentials",
+   "subcategory": "food-wrapping"
+  },
+  {
+   "product_id": "PRD-STICKER-SHEET",
+   "slug": "printed-sticker-sheet",
+   "name": "Printed Sticker Sheet",
+   "status": "none",
+   "images": [],
+   "note": "No sticker photos; commission a printed sticker sheet with a few die-cut designs.",
+   "category": "food-service-essentials",
+   "subcategory": "labels-stickers"
+  },
+  {
+   "product_id": "PRD-LABEL-ROLL",
+   "slug": "self-adhesive-label-roll",
+   "name": "Self-Adhesive Label Roll",
+   "status": "none",
+   "images": [],
+   "note": "No label roll photos; commission a plain self-adhesive label roll with a few labels peeled.",
+   "category": "food-service-essentials",
+   "subcategory": "labels-stickers"
+  },
+  {
+   "product_id": "PRD-THERMAL-LABEL",
+   "slug": "thermal-label-roll",
+   "name": "Thermal Label Roll",
+   "status": "none",
+   "images": [],
+   "note": "No thermal label photos; commission a white thermal label roll, ideally with a printed shipping label.",
+   "category": "food-service-essentials",
+   "subcategory": "labels-stickers"
+  },
+  {
+   "product_id": "PRD-GIFT-TAG",
+   "slug": "kraft-gift-tag",
+   "name": "Kraft Gift Tag",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/tags/gifttags-hardpaper-2-5x1-5inch-yellow_09.png",
+     "handle": "gifttags-hardpaper-2-5x1-5inch-yellow",
+     "view": 9,
+     "why": "Plain blank hard-paper gift tag with punched hole, clipped-corner shape, clean on white; yellow, not kraft.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/labels-stickers/kraft-gift-tag/01_gifttags-hardpaper-2-5x1-5inch-yellow.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/tags/gifttags-hardpaper-2-5x1-5inch-yellow_01.png",
+     "handle": "gifttags-hardpaper-2-5x1-5inch-yellow",
+     "view": 1,
+     "why": "Plain blank rectangular tag with rounded corners and hole; yellow, not kraft.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/labels-stickers/kraft-gift-tag/02_gifttags-hardpaper-2-5x1-5inch-yellow.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/tags/gifttags-hardpaper-2-5x1-5inch-yellow_03.png",
+     "handle": "gifttags-hardpaper-2-5x1-5inch-yellow",
+     "view": 3,
+     "why": "Blank curved-side (pillow) tag with hole; yellow, not kraft.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/labels-stickers/kraft-gift-tag/03_gifttags-hardpaper-2-5x1-5inch-yellow.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/tags/gifttags-hardpaper-2-5x1-5inch-yellow_05.png",
+     "handle": "gifttags-hardpaper-2-5x1-5inch-yellow",
+     "view": 5,
+     "why": "Blank oval tag with hole; yellow, not kraft.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/labels-stickers/kraft-gift-tag/04_gifttags-hardpaper-2-5x1-5inch-yellow.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/tags/gifttags-hardpaper-2-5x1-5inch-yellow_02.png",
+     "handle": "gifttags-hardpaper-2-5x1-5inch-yellow",
+     "view": 2,
+     "why": "Rectangular tag with ribbon bow and a generic 'YOUR LOGO' placeholder; yellow, not kraft.",
+     "branded": false,
+     "match_file": "assets/reference/matches/food-service-essentials/labels-stickers/kraft-gift-tag/05_gifttags-hardpaper-2-5x1-5inch-yellow.png"
+    }
+   ],
+   "note": "Tag shape is right but all photos are yellow hard paper, not kraft. Views 4 and 6 have dimension arrows. Commission a kraft tag with twine.",
+   "category": "food-service-essentials",
+   "subcategory": "labels-stickers"
+  },
+  {
+   "product_id": "PRD-SAMPLE-KIT",
+   "slug": "product-sample-kit",
+   "name": "Product Sample Kit",
+   "status": "none",
+   "images": [],
+   "note": "No sample kit photos; commission a flat-lay of a small sample box with mini packaging pieces.",
+   "category": "food-service-essentials",
+   "subcategory": "service-accessories"
+  },
+  {
+   "product_id": "PRD-PAPER-TAPE",
+   "slug": "kraft-paper-tape",
+   "name": "Kraft Paper Tape",
+   "status": "none",
+   "images": [],
+   "note": "No tape photos; commission a kraft paper tape roll, one on a box seam.",
+   "category": "food-service-essentials",
+   "subcategory": "service-accessories"
+  },
+  {
+   "product_id": "PRD-CORR-SHEET",
+   "slug": "corrugated-sheet",
+   "name": "Corrugated Sheet",
+   "status": "none",
+   "images": [],
+   "note": "No flat corrugated sheet photo in the library; commission a flat shot of a 3/5-ply board stack with the flute edge visible.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "corrugated-sheets-rolls"
+  },
+  {
+   "product_id": "PRD-CORR-ROLL",
+   "slug": "single-face-corrugated-roll",
+   "name": "Single-Face Corrugated Roll",
+   "status": "none",
+   "images": [],
+   "note": "No roll photo; commission a shot of a single-face corrugated roll showing the fluted face and the open end.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "corrugated-sheets-rolls"
+  },
+  {
+   "product_id": "PRD-PARTITION",
+   "slug": "corrugated-partition-and-divider",
+   "name": "Corrugated Partition & Divider",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_03.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 3,
+     "why": "Open kraft corrugated box with a cross-shaped cardboard divider holding jars and small boxes; the divider is visible and clean (small 'products not included' caption only).",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/partitions-inserts/corrugated-partition-and-divider/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Only one photo shows a divider, and it is shown inside a gift box. Commission a flat or standing shot of a slotted partition grid on its own.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "partitions-inserts"
+  },
+  {
+   "product_id": "PRD-BOTTLE-PARTITION",
+   "slug": "bottle-partition",
+   "name": "Bottle Partition",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_03.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 3,
+     "why": "Cardboard divider creating compartments, two glass jars in one section; shows jars rather than bottles.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/partitions-inserts/bottle-partition/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Weak match: jars, not bottles, and only a cross divider. Commission a bottle-cell grid partition holding bottles.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "partitions-inserts"
+  },
+  {
+   "product_id": "PRD-INSERT",
+   "slug": "protective-corrugated-insert",
+   "name": "Protective Corrugated Insert",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_03.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 3,
+     "why": "Corrugated divider insert fitted inside a kraft box, holding products apart; it is part of a gift box, not a protective insert.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/partitions-inserts/protective-corrugated-insert/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Weak match. Commission a die-cut protective insert/tray shown alone and fitted in a carton.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "partitions-inserts"
+  },
+  {
+   "product_id": "PRD-SRP",
+   "slug": "shelf-ready-packaging",
+   "name": "Shelf-Ready Packaging",
+   "status": "none",
+   "images": [],
+   "note": "No shelf-ready / tear-away retail tray in the library; commission a tray with a perforated front on a shelf.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "retail-display"
+  },
+  {
+   "product_id": "PRD-DISPLAY-BOX",
+   "slug": "retail-display-box",
+   "name": "Retail Display Box",
+   "status": "none",
+   "images": [],
+   "note": "The gift, hamper and pillow boxes are not display boxes; commission a printed display-front or tuck-top display box.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "retail-display"
+  },
+  {
+   "product_id": "PRD-CDU",
+   "slug": "counter-display-unit",
+   "name": "Counter Display Unit",
+   "status": "none",
+   "images": [],
+   "note": "No counter display or PDQ unit photos; commission a corrugated counter unit holding product.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "retail-display"
+  },
+  {
+   "product_id": "PRD-INDUSTRY",
+   "slug": "industry-specific-corrugated-box",
+   "name": "Industry-Specific Corrugated Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 1,
+     "why": "Plain kraft corrugated mailer-style box, closed, clean studio shot, no print.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/industry-applications/industry-specific-corrugated-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 2,
+     "why": "Same kraft corrugated box open, showing the flute walls and tuck-in lid.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/industry-applications/industry-specific-corrugated-box/02_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_04.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 4,
+     "why": "Same box with dimension arrows, still unprinted.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/industry-applications/industry-specific-corrugated-box/03_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 1,
+     "why": "Small grey-kraft corrugated mailer box, open, plain.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/industry-applications/industry-specific-corrugated-box/04_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_03.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 3,
+     "why": "Kraft corrugated box with a divider and sample items inside, for context.",
+     "branded": false,
+     "match_file": "assets/reference/matches/industrial-retail-packaging/industry-applications/industry-specific-corrugated-box/05_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Right material and neutral look, but they are small tuck-top mailer boxes rather than industry-sized cartons. Commission an RSC carton shot with a typical industrial pack inside.",
+   "category": "industrial-retail-packaging",
+   "subcategory": "industry-applications"
+  },
+  {
+   "product_id": "PRD-BAG-ASTRO-HANDLE",
+   "slug": "paper-bag-with-handle",
+   "name": "Paper Bag with Handle",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 2,
+     "why": "front view of plain brown kraft bag with twisted paper handles, clean cutout",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag-with-handle/01_cake-bag-for-1kg-8x8x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_01.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 1,
+     "why": "3/4 view of kraft twisted-handle bag, wide gusset",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag-with-handle/02_cake-bag-for-1kg-8x8x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-white_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-white",
+     "view": 2,
+     "why": "front view of plain white twisted-handle paper bag",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag-with-handle/03_cake-bag-for-1kg-8x8x8-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-2kg-10-5x10-5x8-kraft_01.png",
+     "handle": "cake-bag-for-2kg-10-5x10-5x8-kraft",
+     "view": 1,
+     "why": "larger kraft twisted-handle bag (2kg size) 3/4 view",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag-with-handle/04_cake-bag-for-2kg-10-5x10-5x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_03.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 3,
+     "why": "top-down view showing inside, gusset and handle patch",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag-with-handle/05_cake-bag-for-1kg-8x8x8-kraft.png"
+    }
+   ],
+   "note": "Photos are Schmancy 'cake bags' (squat, wide shape); close to the 13x10x11 in size. Commission a taller photo of the smaller sizes if needed.",
+   "category": "paper-bags-pouches",
+   "subcategory": "shopping-bags"
+  },
+  {
+   "product_id": "PRD-BAG-CARRY",
+   "slug": "paper-carry-bag",
+   "name": "Paper Carry Bag",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-pink_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-pink",
+     "view": 2,
+     "why": "front view of plain dusty-pink paper carry bag with white twisted handles",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-carry-bag/01_cake-bag-for-1kg-8x8x8-pink.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-mint_01.png",
+     "handle": "cake-bag-for-1kg-8x8x8-mint",
+     "view": 1,
+     "why": "3/4 view of plain mint-green carry bag with white twisted handles",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-carry-bag/02_cake-bag-for-1kg-8x8x8-mint.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-white_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-white",
+     "view": 2,
+     "why": "front view of plain white carry bag",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-carry-bag/03_cake-bag-for-1kg-8x8x8-white.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 2,
+     "why": "front view of plain brown kraft carry bag",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-carry-bag/04_cake-bag-for-1kg-8x8x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-pink_01.png",
+     "handle": "cake-bag-for-1kg-8x8x8-pink",
+     "view": 1,
+     "why": "3/4 view of pink carry bag",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-carry-bag/05_cake-bag-for-1kg-8x8x8-pink.png"
+    }
+   ],
+   "note": "Pink, green(mint), white and brown covered; no blue in library and shape is wider/squatter than the 24x12.5x36 cm tall carry bag.",
+   "category": "paper-bags-pouches",
+   "subcategory": "shopping-bags"
+  },
+  {
+   "product_id": "PRD-BAG-FLAT-HANDLE",
+   "slug": "flat-handle-paper-bag",
+   "name": "Flat Handle Paper Bag",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 2,
+     "why": "front view of brown kraft handled bag - but handles are twisted rope, not flat",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/flat-handle-paper-bag/01_cake-bag-for-1kg-8x8x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-white_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-white",
+     "view": 2,
+     "why": "front view of white handled bag - twisted handles, not flat",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/flat-handle-paper-bag/02_cake-bag-for-1kg-8x8x8-white.png"
+    }
+   ],
+   "note": "No flat-handle bag in library; commission brown and white flat-handle bag shots (29x15x29.5 cm).",
+   "category": "paper-bags-pouches",
+   "subcategory": "shopping-bags"
+  },
+  {
+   "product_id": "PRD-BAG-DCUT",
+   "slug": "d-cut-paper-bag",
+   "name": "D-Cut Paper Bag",
+   "status": "none",
+   "images": [],
+   "note": "No die-cut (D-cut) handle bag in library; commission a brown D-cut bag photo, 29x15x30 cm.",
+   "category": "paper-bags-pouches",
+   "subcategory": "shopping-bags"
+  },
+  {
+   "product_id": "PRD-BAG-NR",
+   "slug": "paper-bag",
+   "name": "Paper Bag",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-kraft_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-kraft",
+     "view": 2,
+     "why": "plain brown twisted-handle paper bag, front view",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag/01_cake-bag-for-1kg-8x8x8-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/shopping-bags/cake-bags/cake-bag-for-1kg-8x8x8-white_02.png",
+     "handle": "cake-bag-for-1kg-8x8x8-white",
+     "view": 2,
+     "why": "plain white twisted-handle paper bag, front view",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/shopping-bags/paper-bag/02_cake-bag-for-1kg-8x8x8-white.png"
+    }
+   ],
+   "note": "Product's handle type is unspecified; photo is a generic kraft shopper but wider than the 26x12x31 cm sizes. Commission a tall gusset paper bag shot.",
+   "category": "paper-bags-pouches",
+   "subcategory": "shopping-bags"
+  },
+  {
+   "product_id": "PRD-BAG-SOS",
+   "slug": "sos-paper-bag",
+   "name": "SOS Paper Bag",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/takeaway-bags/burger-sandwich-bags/paper-bag-b-s_01.jpg",
+     "handle": "paper-bag-b-s",
+     "view": 1,
+     "why": "plain kraft flat-bottom SOS bag, no handle, with stack of bags behind; clean white background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/sos-flat-bags/sos-paper-bag/01_paper-bag-b-s.jpg"
+    }
+   ],
+   "note": "Only one SOS photo in library (brown, generic stock-style); commission more angles/sizes (#4, #10, #16) if needed.",
+   "category": "paper-bags-pouches",
+   "subcategory": "sos-flat-bags"
+  },
+  {
+   "product_id": "PRD-BAG-SQUARE-BOTTOM",
+   "slug": "square-bottom-paper-bag",
+   "name": "Square-Bottom Paper Bag",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/takeaway-bags/burger-sandwich-bags/paper-bag-b-s_01.jpg",
+     "handle": "paper-bag-b-s",
+     "view": 1,
+     "why": "plain brown kraft square-bottom (SOS-style) bag without handle, stack behind; clean white background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/sos-flat-bags/square-bottom-paper-bag/01_paper-bag-b-s.jpg"
+    }
+   ],
+   "note": "Brown only; no white square-bottom bag photo in library.",
+   "category": "paper-bags-pouches",
+   "subcategory": "sos-flat-bags"
+  },
+  {
+   "product_id": "PRD-BAG-NON-HANDLE",
+   "slug": "non-handle-paper-bag",
+   "name": "Non-Handle Paper Bag",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/takeaway-bags/burger-sandwich-bags/paper-bag-b-s_01.jpg",
+     "handle": "paper-bag-b-s",
+     "view": 1,
+     "why": "plain brown kraft bag without handles, with stack of bags; clean background, no branding",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/sos-flat-bags/non-handle-paper-bag/01_paper-bag-b-s.jpg"
+    }
+   ],
+   "note": "Single generic photo; commission a 10.5x7.5x15 in specific shot if exact size matters.",
+   "category": "paper-bags-pouches",
+   "subcategory": "sos-flat-bags"
+  },
+  {
+   "product_id": "PRD-BAG-GREASE-RESISTANT",
+   "slug": "grease-resistant-paper-bag",
+   "name": "Grease-Resistant Paper Bag",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/paper-bags-pouches/takeaway-bags/burger-sandwich-bags/paper-bag-b-s_01.jpg",
+     "handle": "paper-bag-b-s",
+     "view": 1,
+     "why": "plain brown kraft takeaway bag, no handle - similar type but not visibly grease-resistant",
+     "branded": false,
+     "match_file": "assets/reference/matches/paper-bags-pouches/takeaway-bags/grease-resistant-paper-bag/01_paper-bag-b-s.jpg"
+    }
+   ],
+   "note": "No photo showing grease-resistant liner or food-service bags in library; commission a takeaway bag with a greaseproof interior/print.",
+   "category": "paper-bags-pouches",
+   "subcategory": "takeaway-bags"
+  },
+  {
+   "product_id": "PRD-POUCH-FRANKIE",
+   "slug": "frankie-pouch",
+   "name": "Frankie Pouch",
+   "status": "none",
+   "images": [],
+   "note": "No Frankie/roll wrap pouch in library; commission a paper pouch open at both ends holding a roll, 210x90x36 mm. (Newsprint wrap sheet in library is not a pouch.)",
+   "category": "paper-bags-pouches",
+   "subcategory": "paper-pouches"
+  },
+  {
+   "product_id": "PRD-POUCH-FRIES",
+   "slug": "french-fries-pouch",
+   "name": "French Fries Pouch",
+   "status": "none",
+   "images": [],
+   "note": "No fries pouch/scoop in library; commission a paper fries pouch filled with fries.",
+   "category": "paper-bags-pouches",
+   "subcategory": "paper-pouches"
+  },
+  {
+   "product_id": "PRD-POUCH-CUTLERY",
+   "slug": "cutlery-pouch",
+   "name": "Cutlery Pouch",
+   "status": "none",
+   "images": [],
+   "note": "No cutlery pouch/sleeve in library (zip-lock pouches are stand-up food pouches, not cutlery sleeves); commission a paper cutlery pouch with fork/spoon/napkin.",
+   "category": "paper-bags-pouches",
+   "subcategory": "paper-pouches"
+  },
+  {
+   "product_id": "PRD-MAILER-BOX",
+   "slug": "corrugated-mailer-box",
+   "name": "Corrugated Mailer Box",
+   "status": "matched",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 1,
+     "why": "Small grey-brown kraft corrugated mailer, open, fold-lock lid with finger notch",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-mailer-box/01_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 1,
+     "why": "Plain brown kraft corrugated mailer box, closed, clean white background",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-mailer-box/02_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 2,
+     "why": "Same plain kraft corrugated mailer, open showing tuck-in lid and flute edge",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-mailer-box/03_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_03.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 3,
+     "why": "Small kraft corrugated mailer closed with dimension arrows (12x11.5x5 cm)",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-mailer-box/04_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 2,
+     "why": "Small kraft corrugated mailer, open, top-down view of interior",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-mailer-box/05_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    }
+   ],
+   "note": "Library's kraft 'corrugated hamper box' is a genuine plain corrugated fold-lock mailer; small one (11.5x12x5 cm ~4.5x4.7x2 in) is closest to the 4x4x1.5 in spec. No 3-ply claim verifiable from photo.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "ecommerce-courier-boxes"
+  },
+  {
+   "product_id": "PRD-SHIPPING-BOX",
+   "slug": "corrugated-shipping-box",
+   "name": "Corrugated Shipping Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 1,
+     "why": "Plain brown kraft corrugated mailer box, closed, clean white background",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-shipping-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 2,
+     "why": "Same plain kraft corrugated mailer, open showing tuck-in lid and flute edge",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-shipping-box/02_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_04.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 4,
+     "why": "Plain kraft corrugated mailer with dimension arrows overlaid (9.5x9.5x3 in)",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/ecommerce-courier-boxes/corrugated-shipping-box/03_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Only mailer-style (tuck-lid) kraft box available, not a taped RSC carton; commission a plain brown taped shipping carton shot.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "ecommerce-courier-boxes"
+  },
+  {
+   "product_id": "PRD-BOX-RSC",
+   "slug": "regular-slotted-container-rsc",
+   "name": "Regular Slotted Container (RSC)",
+   "status": "none",
+   "images": [],
+   "note": "No RSC in library; commission a plain brown RSC with top flaps open/closed and taped seam.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-HSC",
+   "slug": "half-slotted-container-hsc",
+   "name": "Half Slotted Container (HSC)",
+   "status": "none",
+   "images": [],
+   "note": "No HSC in library; commission an open-top slotted box without top flaps.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-FOL",
+   "slug": "full-overlap-slotted-box-fol",
+   "name": "Full Overlap Slotted Box (FOL)",
+   "status": "none",
+   "images": [],
+   "note": "No FOL in library; commission a box with fully overlapping top flaps.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-TELESCOPE",
+   "slug": "telescope-box",
+   "name": "Telescope Box",
+   "status": "none",
+   "images": [],
+   "note": "No telescope (FTB/HTB) box in library; commission lid-over-base corrugated telescope box shot.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-FOLDER",
+   "slug": "corrugated-folder-box",
+   "name": "Corrugated Folder Box",
+   "status": "none",
+   "images": [],
+   "note": "No folder box (FPF/OPF) in library; commission a flat die-cut folder blank and assembled box.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-SELF-LOCKING",
+   "slug": "self-locking-corrugated-box",
+   "name": "Self-Locking Corrugated Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 2,
+     "why": "Same plain kraft corrugated mailer, open showing tuck-in lid and flute edge",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/standard-box-styles/self-locking-corrugated-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 1,
+     "why": "Small grey-brown kraft corrugated mailer, open, fold-lock lid with finger notch",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/standard-box-styles/self-locking-corrugated-box/02_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 1,
+     "why": "Plain brown kraft corrugated mailer box, closed, clean white background",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/standard-box-styles/self-locking-corrugated-box/03_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Mailer-style tuck/fold-lock lid is a self-locking construction, but no photo specifically showing a crash-lock bottom; consider a dedicated shot.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-DIE-CUT",
+   "slug": "die-cut-corrugated-box",
+   "name": "Die-Cut Corrugated Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_02.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 2,
+     "why": "Same plain kraft corrugated mailer, open showing tuck-in lid and flute edge",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/standard-box-styles/die-cut-corrugated-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 1,
+     "why": "Small grey-brown kraft corrugated mailer, open, fold-lock lid with finger notch",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/standard-box-styles/die-cut-corrugated-box/02_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    }
+   ],
+   "note": "Mailers are die-cut but photos show only assembled boxes; commission flat die-cut blank plus assembled box.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "standard-box-styles"
+  },
+  {
+   "product_id": "PRD-BOX-CUSTOM",
+   "slug": "custom-corrugated-box",
+   "name": "Custom Corrugated Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_01.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 1,
+     "why": "Plain brown kraft corrugated mailer box, closed, clean white background",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/heavy-duty-industrial-boxes/custom-corrugated-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_04.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 4,
+     "why": "Plain kraft corrugated mailer with dimension arrows overlaid (9.5x9.5x3 in)",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/heavy-duty-industrial-boxes/custom-corrugated-box/02_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_05.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 5,
+     "why": "Plain kraft corrugated mailer with generic 'YOUR LOGO' placeholder print (no real brand)",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/heavy-duty-industrial-boxes/custom-corrugated-box/03_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    }
+   ],
+   "note": "Plain kraft corrugated box in one size only; commission a multi-size/ply (3/5/7 ply, edge-on flute) line-up.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "heavy-duty-industrial-boxes"
+  },
+  {
+   "product_id": "PRD-BOX-HEAVY-DUTY",
+   "slug": "heavy-duty-industrial-corrugated-box",
+   "name": "Heavy-Duty Industrial Corrugated Box",
+   "status": "none",
+   "images": [],
+   "note": "No heavy-duty/double- or triple-wall box; commission a stacked heavy-duty RSC showing thick board edge.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "heavy-duty-industrial-boxes"
+  },
+  {
+   "product_id": "PRD-BOX-EXPORT",
+   "slug": "export-corrugated-box",
+   "name": "Export Corrugated Box",
+   "status": "none",
+   "images": [],
+   "note": "No export carton in library; commission a palletised export carton with shipping marks.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "heavy-duty-industrial-boxes"
+  },
+  {
+   "product_id": "PRD-BOX-PRINTED",
+   "slug": "printed-corrugated-box",
+   "name": "Printed Corrugated Box",
+   "status": "partial",
+   "images": [
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-large-25x25x8cm-kraft_05.png",
+     "handle": "corrugated-hamper-box-large-25x25x8cm-kraft",
+     "view": 5,
+     "why": "Plain kraft corrugated mailer with generic 'YOUR LOGO' placeholder print (no real brand)",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/printed-corrugated-boxes/printed-corrugated-box/01_corrugated-hamper-box-large-25x25x8cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/corrugated-hamper-box-small-11-5x12x5cm-kraft_04.png",
+     "handle": "corrugated-hamper-box-small-11-5x12x5cm-kraft",
+     "view": 4,
+     "why": "Small kraft corrugated mailer with generic 'YOUR LOGO' placeholder print",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/printed-corrugated-boxes/printed-corrugated-box/02_corrugated-hamper-box-small-11-5x12x5cm-kraft.png"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/hamper-box-small_01.jpg",
+     "handle": "hamper-box-small",
+     "view": 1,
+     "why": "Corrugated mailer with festive red/white Diwali print, closed; printed but festive",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/printed-corrugated-boxes/printed-corrugated-box/03_hamper-box-small.jpg"
+    },
+    {
+     "file": "assets/reference/schmancy/industrial-retail-packaging/gift-and-festive/corrugated-hamper-boxes/hamper-box-small-copy_01.jpg",
+     "handle": "hamper-box-small-copy",
+     "view": 1,
+     "why": "Corrugated mailer with green/pink festive floral print, closed",
+     "branded": false,
+     "match_file": "assets/reference/matches/shipping-corrugated-boxes/printed-corrugated-boxes/printed-corrugated-box/04_hamper-box-small-copy.jpg"
+    }
+   ],
+   "note": "Only a generic 'YOUR LOGO' mock-up on plain kraft mailers and festive-printed mailers; commission a flexo-printed brand-neutral carton with logo/barcode/QR.",
+   "category": "shipping-corrugated-boxes",
+   "subcategory": "printed-corrugated-boxes"
+  }
+ ]
+}

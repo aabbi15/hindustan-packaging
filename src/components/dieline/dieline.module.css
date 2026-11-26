@@ -1,0 +1,98 @@
+/*
+ * The one orchestrated moment (docs/DESIGN.md §5.7):
+ *   0–700 ms    cut and fold lines draw in
+ *   450–800 ms  board fill comes up
+ *   800–1420 ms the panels lift off the flat sheet and fold into the carton
+ *   1300–1800ms lime tape slides across the top seam
+ * Everything is paint-free after the intro: the classes are removed and the SVG sits in its final state.
+ * Under prefers-reduced-motion nothing animates; the flat sheet and the folded carton are simply both on show.
+ */
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fold {
+  0% {
+    transform: var(--f0);
+    opacity: 0;
+  }
+  25% {
+    transform: var(--f1);
+    opacity: 1;
+  }
+  50% {
+    transform: var(--f2);
+  }
+  75% {
+    transform: var(--f3);
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes tape {
+  from {
+    transform: var(--tape-from);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.cut,
+.maskDraw {
+  stroke-dasharray: 100;
+  animation: draw 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.maskDraw {
+  animation-delay: 120ms;
+  animation-duration: 640ms;
+}
+
+.fill {
+  animation: rise 350ms ease-out 450ms both;
+}
+
+.callout {
+  animation: rise 300ms ease-out 650ms both;
+}
+
+.face {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  animation: fold 500ms linear var(--delay, 800ms) both;
+}
+
+.tape {
+  animation: tape 500ms cubic-bezier(0.2, 0.8, 0.2, 1) 1300ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cut,
+  .maskDraw,
+  .fill,
+  .callout,
+  .face,
+  .tape {
+    animation: none;
+    stroke-dasharray: none;
+  }
+}

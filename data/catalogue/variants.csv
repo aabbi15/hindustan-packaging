@@ -1,0 +1,448 @@
+variant_id,product_id,variant_name,variant_code,capacity_value,capacity_unit,length_value,width_value,height_value,dimension_unit,diameter_value,diameter_unit,dimensions_text,material,gsm,ply,flute,colour,wall_type,lid_included,lid_compatibility,window_type,pack_quantity,minimum_order_quantity,is_active,variant_notes
+VAR-LID-HIPS-63MM,PRD-LID-HIPS,63 mm,,,,,,,,63,mm,,HIPS,,,,White / Black,,,,,1000,,TRUE,Listed by the supplier for 4 oz cups.
+VAR-LID-HIPS-80MM,PRD-LID-HIPS,80 mm,,,,,,,,80,mm,,HIPS,,,,White / Black,,,,,1000,,TRUE,Listed by the supplier for 8 oz cups.
+VAR-LID-HIPS-90MM,PRD-LID-HIPS,90 mm,,,,,,,,90,mm,,HIPS,,,,White / Black,,,,,1000,,TRUE,"Listed by the supplier for 10 oz, 11 oz, 12 oz, 16 oz and 20 oz cups."
+VAR-CUP-PAPER-NR-30ML,PRD-CUP-PAPER,30 ml,,30,ml,,,35,mm,,,Top dia 36 mm; bottom dia 28 mm; H 35 mm,Paper; PE coating 15 micron,,,,,,,,,500 × 35,,TRUE,"Paper GSM printed as ""140 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-35ML,PRD-CUP-PAPER,35 ml,,35,ml,,,36,mm,,,Top dia 38 mm; bottom dia 30 mm; H 36 mm,Paper; PE coating 15 micron,,,,,,,,,430 × 35,,TRUE,"Paper GSM printed as ""140 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-75ML,PRD-CUP-PAPER,75 ml,,75,ml,,,52,mm,,,Top dia 50 mm; bottom dia 36 mm; H 52 mm,Paper; PE coating 15 micron,,,,,,,,,160 × 48,,TRUE,"Paper GSM printed as ""180 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-120ML,PRD-CUP-PAPER,120 ml,,120,ml,,,60,mm,,,Top dia 63 mm; bottom dia 45 mm; H 60 mm,Paper; PE coating 18 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""225 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-150ML,PRD-CUP-PAPER,150 ml,,150,ml,,,64.75,mm,,,Top dia 70 mm; bottom dia 50 mm; H 64.75 mm,Paper; PE coating 18 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""225 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-180ML,PRD-CUP-PAPER,180 ml,,180,ml,,,71,mm,,,Top dia 69 mm; bottom dia 50 mm; H 71 mm,Paper; PE coating 18 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""250 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-210ML,PRD-CUP-PAPER,210 ml,,210,ml,,,80,mm,,,Top dia 72.75 mm; bottom dia 51 mm; H 80 mm,Paper; PE coating 18 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""250 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-240ML,PRD-CUP-PAPER,240 ml,,240,ml,,,90,mm,,,Top dia 79 mm; bottom dia 55 mm; H 90 mm,Paper; PE coating 21 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""300 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-360ML,PRD-CUP-PAPER,360 ml,,360,ml,,,109,mm,,,Top dia 90 mm; bottom dia 59 mm; H 109 mm,Paper; PE coating 21 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""320 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-PAPER-NR-480ML,PRD-CUP-PAPER,480 ml,,480,ml,,,130,mm,,,Top dia 98 mm; bottom dia 70 mm; H 130 mm,Paper; PE coating 21 micron,,,,,,,,,20 × 50,,TRUE,"Paper GSM printed as ""340 up to"". Wall type not specified by the supplier for this size."
+VAR-CUP-SW-VANTA-4-OZ,PRD-CUP-SW,4 oz (100 ml),,100,ml,,,,,,,62 × 45 × 60 mm (as printed),,195,,,White,single_wall,,VAR-LID-HIPS-63MM,,1000,,TRUE,
+VAR-CUP-SW-VANTA-5-OZ,PRD-CUP-SW,5 oz (120 ml),,120,ml,,,,,,,67 × 50 × 63 mm (as printed),,195,,,White,single_wall,,,,1000,,TRUE,
+VAR-CUP-SW-VANTA-8-OZ,PRD-CUP-SW,8 oz (150 ml),,150,ml,,,,,,,80 × 56 × 92 mm (as printed),,248,,,White,single_wall,,VAR-LID-HIPS-80MM,,1000,,TRUE,
+VAR-CUP-SW-VANTA-10-OZ-LONG,PRD-CUP-SW,10 oz long (180 ml),,180,ml,,,,,,,80 × 50 × 112 mm (as printed),,248,,,White,single_wall,,,,1000,,TRUE,
+VAR-CUP-SW-VANTA-10-OZ-SHORT,PRD-CUP-SW,10 oz short (190 ml),,190,ml,,,,,,,90 × 60 × 96 mm (as printed),,298,,,White,single_wall,,,,1000,,TRUE,
+VAR-CUP-SW-VANTA-12-OZ,PRD-CUP-SW,12 oz (220 ml),,220,ml,,,,,,,90 × 60 × 110 mm (as printed),,298,,,White,single_wall,,VAR-LID-HIPS-90MM,,1000,,TRUE,
+VAR-CUP-SW-VANTA-16-OZ,PRD-CUP-SW,16 oz (240 ml),,240,ml,,,,,,,90 × 60 × 137 mm (as printed),,320,,,White,single_wall,,VAR-LID-HIPS-90MM,,1000,,TRUE,
+VAR-CUP-SW-VANTA-20-OZ,PRD-CUP-SW,20 oz (280 ml),,280,ml,,,,,,,90 × 60 × 160 mm (as printed),,320,,,White,single_wall,,VAR-LID-HIPS-90MM,,1000,,TRUE,
+VAR-CUP-DW-VANTA-4-OZ,PRD-CUP-DW,4 oz (100 ml),,100,ml,,,,,,,62 × 45 × 60 mm (as printed),,195 + 225,,,White / Kraft,double_wall,,VAR-LID-HIPS-63MM,,500,,TRUE,
+VAR-CUP-DW-VANTA-7-OZ,PRD-CUP-DW,7 oz (120 ml),,120,ml,,,,,,,73 × 50 × 82 mm (as printed),,248 + 228,,,White / Kraft,double_wall,,,,500,,TRUE,
+VAR-CUP-DW-VANTA-8-OZ,PRD-CUP-DW,8 oz (150 ml),,150,ml,,,,,,,80 × 56 × 92 mm (as printed),,248 + 245,,,White / Kraft,double_wall,,VAR-LID-HIPS-80MM,,500,,TRUE,
+VAR-CUP-DW-VANTA-10-OZ-LONG,PRD-CUP-DW,10 oz long (180 ml),,180,ml,,,,,,,80 × 50 × 112 mm (as printed),,248 + 245,,,White / Kraft,double_wall,,,,500,,TRUE,
+VAR-CUP-DW-VANTA-10-OZ,PRD-CUP-DW,10 oz (190 ml),,190,ml,,,,,,,90 × 60 × 96 mm (as printed),,298 + 245,,,White / Kraft,double_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-DW-VANTA-12-OZ,PRD-CUP-DW,12 oz (220 ml),,220,ml,,,,,,,90 × 60 × 110 mm (as printed),,298 + 245,,,White / Kraft,double_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-DW-VANTA-16-OZ,PRD-CUP-DW,16 oz (240 ml),,240,ml,,,,,,,90 × 60 × 137 mm (as printed),,320 + 280,,,White / Kraft,double_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-DW-VANTA-20-OZ,PRD-CUP-DW,20 oz (280 ml),,280,ml,,,,,,,90 × 60 × 160 mm (as printed),,320 + 280,,,White / Kraft,double_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-4-OZ,PRD-CUP-RW,4 oz (100 ml),,100,ml,,,,,,,62 × 45 × 60 mm (as printed),,195 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-63MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-5-OZ,PRD-CUP-RW,5 oz (100 ml),,100,ml,,,,,,,67 × 50 × 63 mm (as printed),,195 + 240,,,Brown / Black / Chex,ripple_wall,,,,500,,TRUE,
+VAR-CUP-RW-VANTA-6-OZ,PRD-CUP-RW,6 oz (100 ml),,100,ml,,,,,,,70 × 50 × 80 mm (as printed),,195 + 240,,,Brown / Black / Chex,ripple_wall,,,,500,,TRUE,
+VAR-CUP-RW-VANTA-7-OZ,PRD-CUP-RW,7 oz (120 ml),,120,ml,,,,,,,73 × 50 × 82 mm (as printed),,210 + 240,,,Brown / Black / Chex,ripple_wall,,,,500,,TRUE,
+VAR-CUP-RW-VANTA-8-OZ,PRD-CUP-RW,8 oz (150 ml),,150,ml,,,,,,,80 × 56 × 92 mm (as printed),,248 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-80MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-10-OZ-LONG,PRD-CUP-RW,10 oz long (180 ml),,180,ml,,,,,,,80 × 50 × 112 mm (as printed),,248 + 240,,,Brown / Black / Chex,ripple_wall,,,,500,,TRUE,
+VAR-CUP-RW-VANTA-10-OZ,PRD-CUP-RW,10 oz (190 ml),,190,ml,,,,,,,90 × 60 × 96 mm (as printed),,298 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-12-OZ,PRD-CUP-RW,12 oz (220 ml),,220,ml,,,,,,,90 × 60 × 110 mm (as printed),,298 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-16-OZ,PRD-CUP-RW,16 oz (240 ml),,240,ml,,,,,,,90 × 60 × 137 mm (as printed),,320 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-CUP-RW-VANTA-20-OZ,PRD-CUP-RW,20 oz (280 ml),,280,ml,,,,,,,90 × 60 × 160 mm (as printed),,320 + 240,,,Brown / Black / Chex,ripple_wall,,VAR-LID-HIPS-90MM,,500,,TRUE,
+VAR-LID-SALAD-148MM,PRD-LID-SALAD,148 mm,,,,,,,,,,148 mm (single dimension as printed),PET & PP,,,,,,,,,300,,TRUE,
+VAR-BOWL-SALAD-NR-500ML,PRD-BOWL-SALAD,500 ml — top 150 / bottom 130 / H 45 mm,,500,ml,,,45,mm,,,Top 150 mm; bottom 130 mm; H 45 mm,,,,,,,,,,,,TRUE,
+VAR-BOWL-SALAD-NR-750ML,PRD-BOWL-SALAD,750 ml — top 150 / bottom 129 / H 60 mm,,750,ml,,,60,mm,,,Top 150 mm; bottom 129 mm; H 60 mm,,,,,,,,,,,,TRUE,
+VAR-BOWL-SALAD-NR-1000ML,PRD-BOWL-SALAD,1000 ml — top 150 / bottom 129 / H 78 mm,,1000,ml,,,78,mm,,,Top 150 mm; bottom 129 mm; H 78 mm,,,,,,,,,,,,TRUE,
+VAR-BOWL-SALAD-NR-1300ML,PRD-BOWL-SALAD,1300 ml — top 184 / bottom 161 / H 70 mm,,1300,ml,,,70,mm,,,Top 184 mm; bottom 161 mm; H 70 mm,,,,,,,,,,,,TRUE,
+VAR-BOWL-SALAD-VANTA-500ML,PRD-BOWL-SALAD,500 ml — 148 × 128 × 51 mm,,500,ml,,,,,,,148 × 128 × 51 mm (as printed),,320,,,White / Kraft,,,VAR-LID-SALAD-148MM,,300,,TRUE,
+VAR-BOWL-SALAD-VANTA-750ML,PRD-BOWL-SALAD,750 ml — 148 × 128 × 60 mm,,750,ml,,,,,,,148 × 128 × 60 mm (as printed),,320,,,White / Kraft,,,VAR-LID-SALAD-148MM,,300,,TRUE,
+VAR-BOWL-SALAD-VANTA-1000ML,PRD-BOWL-SALAD,1000 ml — 148 × 128 × 80 mm,,1000,ml,,,,,,,148 × 128 × 80 mm (as printed),,320,,,White / Kraft,,,VAR-LID-SALAD-148MM,,300,,TRUE,
+VAR-LID-BOWL-110MM,PRD-LID-BOWL,110 mm,,,,,,,,,,110 mm (single dimension as printed),,,,,,,,,,1000,,TRUE,"GSM column printed as ""300"" for this lid; meaning not confirmed."
+VAR-BOWL-PAPER-200ML,PRD-BOWL-PAPER,200 ml,,200,ml,,,,,,,103 × 90 × 45 mm (as printed),,250,,,White / Kraft,,,,,1000,,TRUE,
+VAR-BOWL-PAPER-250ML,PRD-BOWL-PAPER,250 ml,,250,ml,,,,,,,110 × 90 × 48 mm (as printed),,250,,,White / Kraft,,,VAR-LID-BOWL-110MM,,1000,,TRUE,
+VAR-BOWL-PAPER-350ML,PRD-BOWL-PAPER,350 ml,,350,ml,,,,,,,110 × 90 × 61 mm (as printed),,300,,,White / Kraft,,,VAR-LID-BOWL-110MM,,1000,,TRUE,
+VAR-BOWL-PAPER-500ML,PRD-BOWL-PAPER,500 ml,,500,ml,,,,,,,110 × 90 × 82 mm (as printed),,300,,,White / Kraft,,,VAR-LID-BOWL-110MM,,1000,,TRUE,
+VAR-ICECREAM-CUP-100ML,PRD-ICECREAM-CUP,100 ml,,100,ml,,,,,,,72 × 60 × 41 mm (as printed),,228,,,White / Kraft,,,,,1000,,TRUE,
+VAR-ICECREAM-CUP-130ML,PRD-ICECREAM-CUP,130 ml,,130,ml,,,,,,,80 × 65 × 44 mm (as printed),,228,,,White / Kraft,,,,,1000,,TRUE,
+VAR-ICECREAM-CUP-180ML,PRD-ICECREAM-CUP,180 ml,,180,ml,,,,,,,85 × 65 × 54 mm (as printed),,300,,,White / Kraft,,,,,1000,,TRUE,
+VAR-PAIL-ROUND-16-OZ,PRD-PAIL-ROUND,16 oz (450 ml),,450,ml,,,95,mm,,,Top 72 × 87 mm; bottom 87 mm; H 95 mm,,,,,,,,,,,,TRUE,Bottom value is a single number in the source (as printed).
+VAR-PAIL-ROUND-26-OZ,PRD-PAIL-ROUND,26 oz (750 ml),,750,ml,,,96,mm,,,Top 90 × 105 mm; bottom 90 mm; H 96 mm,,,,,,,,,,,,TRUE,Bottom value is a single number in the source (as printed).
+VAR-PAIL-ROUND-32-OZ,PRD-PAIL-ROUND,32 oz (950 ml),,950,ml,,,120,mm,,,Top 98 × 105 mm; bottom 95 mm; H 120 mm,,,,,,,,,,,,TRUE,Bottom value is a single number in the source (as printed).
+VAR-PAIL-SQUARE-16-OZ,PRD-PAIL-SQUARE,16 oz (450 ml),,450,ml,,,89,mm,,,Top 92 × 74 mm; bottom 68 × 54 mm; H 89 mm,,,,,,,,,,,,TRUE,
+VAR-PAIL-SQUARE-26-OZ,PRD-PAIL-SQUARE,26 oz (750 ml),,750,ml,,,102,mm,,,Top 108 × 92 mm; bottom 79 × 67 mm; H 102 mm,,,,,,,,,,,,TRUE,
+VAR-PAIL-SQUARE-32-OZ,PRD-PAIL-SQUARE,32 oz (950 ml),,950,ml,,,108,mm,,,Top 114 × 98 mm; bottom 86 × 67 mm; H 108 mm,,,,,,,,,,,,TRUE,
+VAR-LUNCH-BOX-NR-500ML,PRD-LUNCH-BOX,500 ml (16 oz),,500,ml,,,40,mm,,,Top 152 × 101 mm; bottom 135 × 85 mm; H 40 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-700ML,PRD-LUNCH-BOX,700 ml (24 oz),,700,ml,,,45,mm,,,Top 170 × 118 mm; bottom 150 × 100 mm; H 45 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-900ML,PRD-LUNCH-BOX,900 ml (32 oz),,900,ml,,,46,mm,,,Top 168 × 134 mm; bottom 150 × 115 mm; H 46 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-1200ML,PRD-LUNCH-BOX,1200 ml (40 oz),,1200,ml,,,50,mm,,,Top 198 × 138 mm; bottom 180 × 120 mm; H 50 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-1400ML,PRD-LUNCH-BOX,1400 ml (45 oz),,1400,ml,,,65,mm,,,Top 173 × 140 mm; bottom 151 × 120 mm; H 65 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-1500ML,PRD-LUNCH-BOX,1500 ml (50 oz),,1500,ml,,,49,mm,,,Top 216 × 160 mm; bottom 197 × 140 mm; H 49 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-1600ML,PRD-LUNCH-BOX,1600 ml (54 oz),,1600,ml,,,60,mm,,,Top 212 × 144 mm; bottom 190 × 130 mm; H 60 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-2000ML,PRD-LUNCH-BOX,2000 ml (66 oz),,2000,ml,,,65,mm,,,Top 216 × 160 mm; bottom 197 × 140 mm; H 65 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-LUNCH-BOX-NR-3000ML,PRD-LUNCH-BOX,3000 ml (103 oz),,3000,ml,,,90,mm,,,Top 224 × 168 mm; bottom 197 × 140 mm; H 90 mm,,,,,,,,,With/without window,,,TRUE,Window option is not mapped to individual sizes in the source.
+VAR-FOOD-BOX-FOLDED-NR-750ML,PRD-FOOD-BOX-FOLDED,750 ml (26 oz),,750,ml,,,37,mm,,,Top 160 × 130 mm; bottom 153 × 123 mm; H 37 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-800ML,PRD-FOOD-BOX-FOLDED,800 ml (28 oz),,800,ml,,,65,mm,,,Top 130 × 106 mm; bottom 114 × 90 mm; H 65 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-1000ML,PRD-FOOD-BOX-FOLDED,1000 ml (32 oz),,1000,ml,,,50,mm,,,Top 160 × 135 mm; bottom 150 × 120 mm; H 50 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-1200ML,PRD-FOOD-BOX-FOLDED,1200 ml (40 oz),,1200,ml,,,90,mm,,,Top 125 × 125 mm; bottom 110 × 105 mm; H 90 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-1400ML,PRD-FOOD-BOX-FOLDED,1400 ml (45 oz),,1400,ml,,,65,mm,,,Top 173 × 140 mm; bottom 151 × 120 mm; H 65 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-1500ML,PRD-FOOD-BOX-FOLDED,1500 ml (50 oz),,1500,ml,,,49,mm,,,Top 216 × 160 mm; bottom 197 × 140 mm; H 49 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-2000ML,PRD-FOOD-BOX-FOLDED,2000 ml (66 oz),,2000,ml,,,65,mm,,,Top 216 × 160 mm; bottom 197 × 140 mm; H 65 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-FOLDED-NR-3000ML,PRD-FOOD-BOX-FOLDED,3000 ml (100 oz),,3000,ml,,,90,mm,,,Top 224 × 168 mm; bottom 197 × 140 mm; H 90 mm,,,,,,,,,,,,TRUE,
+VAR-FOOD-BOX-VANTA-500ML,PRD-FOOD-BOX,500 ml — 135 × 85 × 37 mm,,500,ml,,,,,,,135 × 85 × 37 mm (as printed),,300,,,White / Kraft,,,,,500,,TRUE,
+VAR-FOOD-BOX-VANTA-700ML,PRD-FOOD-BOX,700 ml — 150 × 100 × 45 mm,,700,ml,,,,,,,150 × 100 × 45 mm (as printed),,300,,,White / Kraft,,,,,500,,TRUE,
+VAR-FOOD-BOX-VANTA-1000ML,PRD-FOOD-BOX,1000 ml — 165 × 120 × 45 mm,,1000,ml,,,,,,,165 × 120 × 45 mm (as printed),,300,,,White / Kraft,,,,,500,,TRUE,
+VAR-FOOD-BOX-VANTA-1200ML,PRD-FOOD-BOX,1200 ml — 180 × 120 × 50 mm,,1200,ml,,,,,,,180 × 120 × 50 mm (as printed),,300,,,White / Kraft,,,,,500,,TRUE,
+VAR-BURGER-BOX-NR-TYPE-1,PRD-BURGER-BOX,Type 1 — 3.5 × 3.5 × 2.75 in,,,,,,,,,,3.5 × 3.5 × 2.75 in,,,,,,,,,,,,TRUE,
+VAR-BURGER-BOX-NR-TYPE-2,PRD-BURGER-BOX,Type 2 — 4.5 × 4.5 × 3.5 in,,,,,,,,,,4.5 × 4.5 × 3.5 in,,,,,,,,,,,,TRUE,
+VAR-BURGER-BOX-NR-TYPE-3,PRD-BURGER-BOX,Type 3 — 7.0 × 3.5 × 2.75 in,,,,,,,,,,7.0 × 3.5 × 2.75 in,,,,,,,,,,,,TRUE,
+VAR-BURGER-BOX-NR-WITH-WINDOW,PRD-BURGER-BOX,With window — 3.5 × 3.5 × 2.75 in,,,,,,,,,,3.5 × 3.5 × 2.75 in,,,,,,,,,Window,,,TRUE,
+VAR-BURGER-BOX-VANTA-CB-6H,PRD-BURGER-BOX,CB 6H — 102 × 105 × 84 mm,,,,,,,,,,102 × 105 × 84 mm (as printed),,320,,,White / Kraft,,,,,300,,TRUE,
+VAR-BURGER-BOX-VANTA-CB-6,PRD-BURGER-BOX,CB 6 — 100 × 100 × 74 mm,,,,,,,,,,100 × 100 × 74 mm (as printed),,320,,,White / Kraft,,,,,300,,TRUE,
+VAR-BURGER-BOX-VANTA-CB-4,PRD-BURGER-BOX,CB 4 — 190 × 110 × 74 mm,,,,,,,,,,190 × 110 × 74 mm (as printed),,320,,,White / Kraft,,,,,300,,TRUE,
+VAR-SANDWICH-TRIANGLE-SINGLE-SLICE,PRD-SANDWICH-TRIANGLE,Single slice — 2 × 6 × 6.6 in,,,,2,6,6.6,in,,,,,,,,,,,,With/without window,,,TRUE,Window option not separated by size in the source.
+VAR-SANDWICH-TRIANGLE-DOUBLE-SLICE,PRD-SANDWICH-TRIANGLE,Double slice — 3 × 6 × 8 in,,,,3,6,8,in,,,,,,,,,,,,With/without window,,,TRUE,Window option not separated by size in the source.
+VAR-PIZZA-BOX-NR-6IN,PRD-PIZZA-BOX,"6 × 6 inch — corrugated, H 1.57 in",,,,6,6,1.57,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-7IN,PRD-PIZZA-BOX,"7 × 7 inch — corrugated, H 1.57 in",,,,7,7,1.57,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-8IN,PRD-PIZZA-BOX,"8 × 8 inch — corrugated, H 1.57 in",,,,8,8,1.57,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-9IN,PRD-PIZZA-BOX,"9 × 9 inch — corrugated, H 1.69 in",,,,9,9,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-10IN,PRD-PIZZA-BOX,"10 × 10 inch — corrugated, H 1.69 in",,,,10,10,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-11IN,PRD-PIZZA-BOX,"11 × 11 inch — corrugated, H 1.69 in",,,,11,11,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-12IN,PRD-PIZZA-BOX,"12 × 12 inch — corrugated, H 1.69 in",,,,12,12,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-13IN,PRD-PIZZA-BOX,"13 × 13 inch — corrugated, H 1.69 in",,,,13,13,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-14IN,PRD-PIZZA-BOX,"14 × 14 inch — corrugated, H 1.69 in",,,,14,14,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-16IN,PRD-PIZZA-BOX,"16 × 16 inch — corrugated, H 1.69 in",,,,16,16,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-NR-20IN,PRD-PIZZA-BOX,"20 × 20 inch — corrugated, H 1.69 in",,,,20,20,1.69,in,,,,Corrugated,,,,,,,,,,,TRUE,
+VAR-SNACK-PLATE-TYPE-1,PRD-SNACK-PLATE,Type 1,,,,,,40,mm,,,Top 138 × 106 mm; bottom 110 × 75 mm; H 40 mm,,,,,,,,,,,,TRUE,
+VAR-SNACK-PLATE-TYPE-2,PRD-SNACK-PLATE,Type 2,,,,,,60,mm,,,Top 120 × 139 mm; bottom 169 × 95 mm; H 60 mm,,,,,,,,,,,,TRUE,Bottom measurement preserved as printed (looks atypical).
+VAR-SNACK-PLATE-TYPE-3,PRD-SNACK-PLATE,Type 3,,,,,,39,mm,,,Top 170 × 125 mm; bottom 69 × 107 mm; H 39 mm,,,,,,,,,,,,TRUE,Bottom measurement preserved as printed (looks atypical).
+VAR-SNACK-PLATE-TYPE-4,PRD-SNACK-PLATE,Type 4,,,,,,52.5,mm,,,Top 215 × 150 mm; bottom 85 × 137 mm; H 52.5 mm,,,,,,,,,,,,TRUE,
+VAR-SNACK-PLATE-TYPE-5,PRD-SNACK-PLATE,Type 5,,,,,,40,mm,,,Top 155 × 105 mm; bottom 100 × 60 mm; H 40 mm,,,,,,,,,,,,TRUE,
+VAR-SNACK-PLATE-TYPE-6,PRD-SNACK-PLATE,Type 6,,,,,,50,mm,,,Top 190 × 130 mm; bottom 125 × 70 mm; H 50 mm,,,,,,,,,,,,TRUE,
+VAR-SNACK-PLATE-TYPE-7,PRD-SNACK-PLATE,Type 7,,,,,,55,mm,,,Top 220 × 155 mm; bottom 135 × 90 mm; H 55 mm,,,,,,,,,,,,TRUE,
+VAR-PAPER-TRAY-500ML,PRD-PAPER-TRAY,500 ml,,500,ml,,,,,,,135 × 85 × 37 mm (as printed),,300,,,,,,,,500,,TRUE,
+VAR-PAPER-TRAY-700ML,PRD-PAPER-TRAY,700 ml,,700,ml,,,,,,,150 × 100 × 45 mm (as printed),,300,,,,,,,,500,,TRUE,
+VAR-PAPER-TRAY-1000ML,PRD-PAPER-TRAY,1000 ml,,1000,ml,,,,,,,165 × 120 × 45 mm (as printed),,300,,,,,,,,500,,TRUE,
+VAR-PAPER-TRAY-1200ML,PRD-PAPER-TRAY,1200 ml,,1200,ml,,,,,,,180 × 120 × 50 mm (as printed),,300,,,,,,,,500,,TRUE,
+VAR-BOAT-TRAY-VANTA-5-5-INCH,PRD-BOAT-TRAY,5 × 5 inch — 120 × 120 × 30 mm,,,,,,,,,,120 × 120 × 30 mm (as printed),,250,,,,,,,,1000,,TRUE,
+VAR-BOAT-TRAY-VANTA-6-6-INCH,PRD-BOAT-TRAY,6 × 6 inch — 150 × 150 × 25 mm,,,,,,,,,,150 × 150 × 25 mm (as printed),,250,,,,,,,,1000,,TRUE,
+VAR-BOAT-TRAY-VANTA-7-7-INCH,PRD-BOAT-TRAY,7 × 7 inch — 180 × 180 × 25 mm,,,,,,,,,,180 × 180 × 25 mm (as printed),,250,,,,,,,,1000,,TRUE,
+VAR-HOLDER-ALFA-2-CUPS,PRD-HOLDER-ALFA,2 cups (220 × 115 × 185 mm),,,,220,115,185,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ECO-2-CUPS,PRD-HOLDER-ECO,2 cups (170 × 79 × 209 mm),,,,170,79,209,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ECO-4-CUPS,PRD-HOLDER-ECO,4 cups (162 × 162 × 227 mm),,,,162,162,227,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-1-CUP-8-OZ,PRD-HOLDER-ROYAL,1 cup — 8 oz (99 × 99 × 120 mm),,,,99,99,120,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-1-CUP-12-OZ,PRD-HOLDER-ROYAL,1 cup — 12 oz (115 × 115 × 135 mm),,,,115,115,135,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-2-CUPS-8-OZ,PRD-HOLDER-ROYAL,2 cups — 8 oz (195 × 98 × 120 mm),,,,195,98,120,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-2-CUPS-12-OZ,PRD-HOLDER-ROYAL,2 cups — 12 oz (215 × 115 × 135 mm),,,,215,115,135,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-4-CUPS-8-OZ,PRD-HOLDER-ROYAL,4 cups — 8 oz (195 × 195 × 120 mm),,,,195,195,120,mm,,,,,,,,,,,,,,,TRUE,
+VAR-HOLDER-ROYAL-4-CUPS-12-OZ,PRD-HOLDER-ROYAL,4 cups — 12 oz (215 × 215 × 135 mm),,,,215,215,135,mm,,,,,,,,,,,,,,,TRUE,
+VAR-CARRIER-CUP-70MM-CUP,PRD-CARRIER-CUP,For 70 mm cups,,,,,,,,,,70 mm cup size (overall carrier dimensions not stated),,300,,,White / Kraft,,,,,1000,,TRUE,
+VAR-CARRIER-CUP-80MM-CUP,PRD-CARRIER-CUP,For 80 mm cups,,,,,,,,,,80 mm cup size (overall carrier dimensions not stated),,300,,,White / Kraft,,,,,1000,,TRUE,
+VAR-HOLDER-KRAFT-1-CUP,PRD-HOLDER-KRAFT,1 cup (100 × 90 × 50 mm),,,,,,,,,,100 × 90 × 50 mm (as printed),Kraft,,,,Kraft,,,,,1200,,TRUE,
+VAR-HOLDER-KRAFT-2-CUPS,PRD-HOLDER-KRAFT,2 cups (180 × 90 × 50 mm),,,,,,,,,,180 × 90 × 50 mm (as printed),Kraft,,,,Kraft,,,,,1000,,TRUE,
+VAR-HOLDER-KRAFT-4-CUPS,PRD-HOLDER-KRAFT,4 cups (180 × 170 × 50 mm),,,,,,,,,,180 × 170 × 50 mm (as printed),Kraft,,,,Kraft,,,,,500,,TRUE,
+VAR-STRAW-5MM-UNWRAPPED,PRD-STRAW,5 mm — unwrapped,,,,,,,,5,mm,,,,,,,,,,,15000,,TRUE,Length not stated. Custom print not available.
+VAR-STRAW-6X200MM-UNWRAPPED,PRD-STRAW,6 × 200 mm — unwrapped,,,,200,,,mm,6,mm,,,,,,,,,,,,,TRUE,Length per NR; Vanta does not state length. Supplier lists pack quantities of 10000 and 9500 pcs; mapping not clarified. Custom print available.
+VAR-STRAW-8X200MM-UNWRAPPED,PRD-STRAW,8 × 200 mm — unwrapped,,,,200,,,mm,8,mm,,,,,,,,,,,,,TRUE,Length per NR; Vanta does not state length. Supplier lists pack quantities of 10000 and 6500 pcs; mapping not clarified. Custom print available.
+VAR-STRAW-10X200MM-UNWRAPPED,PRD-STRAW,10 × 200 mm — unwrapped,,,,200,,,mm,10,mm,,,,,,,,,,,,,TRUE,Length per NR; Vanta does not state length. Supplier lists pack quantities of 6000 and 4000 pcs; mapping not clarified. Custom print available.
+VAR-STRAW-12MM-UNWRAPPED,PRD-STRAW,12 mm — unwrapped,,,,,,,,12,mm,,,,,,,,,,,,,TRUE,Length not stated. Supplier lists pack quantities of 4500 and 3000 pcs; mapping not clarified. Custom print available.
+VAR-BUTTER-PAPER-7X7IN,PRD-BUTTER-PAPER,7 × 7 inch,,,,7,7,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-8X8IN,PRD-BUTTER-PAPER,8 × 8 inch,,,,8,8,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-9X9IN,PRD-BUTTER-PAPER,9 × 9 inch,,,,9,9,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-10X10IN,PRD-BUTTER-PAPER,10 × 10 inch,,,,10,10,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-11X11IN,PRD-BUTTER-PAPER,11 × 11 inch,,,,11,11,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-12X12IN,PRD-BUTTER-PAPER,12 × 12 inch,,,,12,12,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-10X14IN,PRD-BUTTER-PAPER,10 × 14 inch,,,,10,14,,in,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Type listed as ""Single Color""."
+VAR-BUTTER-PAPER-FREE-SIZE,PRD-BUTTER-PAPER,Free / custom size,,,,,,,,,,,,40–44,,,White / Generic,,,,,100,,TRUE,"Size listed as ""Free"". Type listed as ""Single Color""."
+VAR-POUCH-FRANKIE-210X90X36MM,PRD-POUCH-FRANKIE,210 × 90 × 36 mm,,,,210,90,36,mm,,,,,,,,,,,,,,,TRUE,
+VAR-POUCH-FRIES-STANDARD,PRD-POUCH-FRIES,Top 4 × 2.5 in — H 4.5 in,,,,,,4.5,in,,,Top 4 × 2.5 in; bottom 3 × 1.77 in; H 4.5 in,,,,,,,,,,,,TRUE,
+VAR-CAKE-BOX-NR-10X10X5IN,PRD-CAKE-BOX,1 kg — 10 × 10 × 5 in,,1,kg,10,10,5,in,,,,,,,,,,,,With/without window,,,TRUE,Handle style shown; the source does not map each size to each window/handle configuration.
+VAR-CAKE-BOX-NR-8X8X4IN,PRD-CAKE-BOX,Half kg — 8 × 8 × 4 in,,0.5,kg,8,8,4,in,,,,,,,,,,,,With/without window,,,TRUE,Handle style shown; the source does not map each size to each window/handle configuration.
+VAR-CAKE-BOX-NR-7-5X6-69X3IN,PRD-CAKE-BOX,Other size — 7.5 × 6.69 × 3 in,,,,7.5,6.69,3,in,,,,,,,,,,,,With/without window,,,TRUE,Handle style shown; the source does not map each size to each window/handle configuration.
+VAR-BIRYANI-BOX-STANDARD,PRD-BIRYANI-BOX,Top 142 × 130 mm — H 65 mm,,,,,,65,mm,,,Top 142 × 130 mm; bottom 114 × 102 mm; H 65 mm,,,,,,,,,,,,TRUE,
+VAR-NOODLE-BOX-NR-97X97,PRD-NOODLE-BOX,Top 97 × 97 mm — H 112 mm,,,,,,112,mm,,,Top 97 × 97 mm; bottom 75 × 75 mm; H 112 mm,,,,,,,,,,,,TRUE,
+VAR-BAG-NR-SIZE-1,PRD-BAG-NR,Size 1 — 26 × 12 × 31 cm,,,,26,12,31,cm,,,,,,,,,,,,,,,TRUE,Width is the bag gusset (B) as listed.
+VAR-BAG-NR-SIZE-2,PRD-BAG-NR,Size 2 — 30 × 20 × 32 cm,,,,30,20,32,cm,,,,,,,,,,,,,,,TRUE,Width is the bag gusset (B) as listed.
+VAR-BAG-NR-SIZE-3,PRD-BAG-NR,Size 3 — 33 × 20 × 36 cm,,,,33,20,36,cm,,,,,,,,,,,,,,,TRUE,Width is the bag gusset (B) as listed.
+VAR-BAG-NR-SIZE-4,PRD-BAG-NR,Size 4 — 36 × 20 × 38 cm,,,,36,20,38,cm,,,,,,,,,,,,,,,TRUE,Width is the bag gusset (B) as listed.
+VAR-BAG-ASTRO-HANDLE-13X10X11,PRD-BAG-ASTRO-HANDLE,13 × 10 × 11 in,,,,,,,,,,13 × 10 × 11 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-ASTRO-HANDLE-8-5X6X6-5,PRD-BAG-ASTRO-HANDLE,8.5 × 6 × 6.5 in,,,,,,,,,,8.5 × 6 × 6.5 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-ASTRO-HANDLE-11X8X8,PRD-BAG-ASTRO-HANDLE,11 × 8 × 8 in,,,,,,,,,,11 × 8 × 8 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-ASTRO-HANDLE-9-5X4-5X13-5,PRD-BAG-ASTRO-HANDLE,9.5 × 4.5 × 13.5 in,,,,,,,,,,9.5 × 4.5 × 13.5 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-ASTRO-HANDLE-11-8X7-5X14,PRD-BAG-ASTRO-HANDLE,11.8 × 7.5 × 14 in,,,,,,,,,,11.8 × 7.5 × 14 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-ASTRO-HANDLE-11X6X11,PRD-BAG-ASTRO-HANDLE,11 × 6 × 11 in,,,,,,,,,,11 × 6 × 11 in (as listed; axis order not stated),,,,,,,,,,,,TRUE,
+VAR-BAG-SOS-SOS-4,PRD-BAG-SOS,SOS #4,,,,,,,,,,,,,,,,,,,,,,TRUE,Dimensions not specified by the supplier.
+VAR-BAG-SOS-SOS-10,PRD-BAG-SOS,SOS #10,,,,,,,,,,,,,,,,,,,,,,TRUE,Dimensions not specified by the supplier.
+VAR-BAG-SOS-SOS-16,PRD-BAG-SOS,SOS #16,,,,,,,,,,,,,,,,,,,,,,TRUE,Dimensions not specified by the supplier.
+VAR-BOWL-ONESTOP-1000ML,PRD-BOWL-ONESTOP,1000 ml,,1000,ml,,,,,,,,Kraft paper; PET lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-BOWL-ONESTOP-1100ML,PRD-BOWL-ONESTOP,1100 ml,,1100,ml,,,,,,,,Kraft paper; PET lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-BOWL-ONESTOP-1300ML,PRD-BOWL-ONESTOP,1300 ml,,1300,ml,,,,,,,,Kraft paper; PET lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-BOWL-ONESTOP-500ML,PRD-BOWL-ONESTOP,500 ml,,500,ml,,,,,,,,Kraft paper; PET lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-BOWL-ONESTOP-750ML,PRD-BOWL-ONESTOP,750 ml,,750,ml,,,,,,,,Kraft paper; PET lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-300ML-KRAFT,PRD-TUB-ORIGIN,300 ml — kraft,,300,ml,,,,,,,,,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-500ML-KRAFT,PRD-TUB-ORIGIN,500 ml — kraft,,500,ml,,,,,,,,,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-750ML-KRAFT,PRD-TUB-ORIGIN,750 ml — kraft,,750,ml,,,,,,,,,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-1000ML-KRAFT,PRD-TUB-ORIGIN,1000 ml — kraft,,1000,ml,,,,,,,,,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-100ML-WHITE,PRD-TUB-ORIGIN,100 ml — white,,100,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-250ML-WHITE,PRD-TUB-ORIGIN,250 ml — white,,250,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-350ML-WHITE,PRD-TUB-ORIGIN,350 ml — white,,350,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-500ML-WHITE,PRD-TUB-ORIGIN,500 ml — white,,500,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-750ML-WHITE,PRD-TUB-ORIGIN,750 ml — white,,750,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-1000ML-WHITE,PRD-TUB-ORIGIN,1000 ml — white,,1000,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-TUB-ORIGIN-1250ML-WHITE,PRD-TUB-ORIGIN,1250 ml — white,,1250,ml,,,,,,,,,,,,White,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-ROUND-250ML-98MM,PRD-CONT-SNAPIT-ROUND,250 ml — 98 mm dia,,250,ml,,,,,98,mm,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-ROUND-500ML-98MM,PRD-CONT-SNAPIT-ROUND,500 ml — 98 mm dia,,500,ml,,,,,98,mm,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-ROUND-500ML-115MM,PRD-CONT-SNAPIT-ROUND,500 ml — 115 mm dia,,500,ml,,,,,115,mm,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-ROUND-750ML-115MM,PRD-CONT-SNAPIT-ROUND,750 ml — 115 mm dia,,750,ml,,,,,115,mm,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-ROUND-1000ML-115MM,PRD-CONT-SNAPIT-ROUND,1000 ml — 115 mm dia,,1000,ml,,,,,115,mm,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-RECT-500ML,PRD-CONT-SNAPIT-RECT,500 ml,,500,ml,,,,,,,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-RECT-650ML,PRD-CONT-SNAPIT-RECT,650 ml,,650,ml,,,,,,,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-RECT-750ML,PRD-CONT-SNAPIT-RECT,750 ml,,750,ml,,,,,,,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-CONT-SNAPIT-RECT-1000ML,PRD-CONT-SNAPIT-RECT,1000 ml,,1000,ml,,,,,,,,Kraft paper; PP lid,,,,Kraft,,TRUE,,,,,TRUE,
+VAR-FOOD-BOX-1000ML-WHITE-ORIGIN,PRD-FOOD-BOX,1000 ml — white,,1000,ml,,,,,,,,,,,,White,,,,,,,TRUE,
+VAR-FOOD-BOX-500ML-WHITE-ORIGIN,PRD-FOOD-BOX,500 ml — white,,500,ml,,,,,,,,,,,,White,,,,,,,TRUE,
+VAR-FOOD-BOX-750ML-WHITE-ORIGIN,PRD-FOOD-BOX,750 ml — white,,750,ml,,,,,,,,,,,,White,,,,,,,TRUE,
+VAR-FOOD-BOX-500ML-KRAFT-KFR1,PRD-FOOD-BOX,500 ml — kraft,,500,ml,,,,,,,,,,,,Kraft,,,,,,,TRUE,
+VAR-FOOD-BOX-750ML-KRAFT-KFR1,PRD-FOOD-BOX,750 ml — kraft,,750,ml,,,,,,,,,,,,Kraft,,,,,,,TRUE,
+VAR-HOLDER-QUATTRO-STANDARD,PRD-HOLDER-QUATTRO,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-SANDWICH-BOX-STANDARD,PRD-SANDWICH-BOX,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-ROLL-BOX-MERAKI,PRD-ROLL-BOX,Meraki design,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-CAKE-BOX-PAPPCO-1KG-HANDLE,PRD-CAKE-BOX,1 kg — with handle,,1,kg,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-CAKE-BOX-PAPPCO-HALF-KG,PRD-CAKE-BOX,1/2 kg,,0.5,kg,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-UNCL-NIRO-BIG,PRD-UNCL-NIRO,Big,,,,,,,,,,,,,,,,,,,,,,FALSE,
+VAR-UNCL-NIRO-SMALL,PRD-UNCL-NIRO,Small,,,,,,,,,,,,,,,,,,,,,,FALSE,
+VAR-PASTRY-BOX-4X4X4,PRD-PASTRY-BOX,4 × 4 × 4,,,,,,,,,,4 × 4 × 4 (unit not stated),,,,,,,,,,,,TRUE,
+VAR-MACARON-BOX-7X2-25X2,PRD-MACARON-BOX,7 × 2.25 × 2,,,,,,,,,,7 × 2.25 × 2 (unit not stated),,,,,,,,,,,,TRUE,
+VAR-CAKE-BOX-LEHVANDA-8X8X4,PRD-CAKE-BOX,8 × 8 × 4 — with handle,,,,,,,,,,8 × 8 × 4 (unit not stated),,,,,,,,,,,,TRUE,
+VAR-CAKE-BOX-LEHVANDA-10X10X4,PRD-CAKE-BOX,10 × 10 × 4 — with handle,,,,,,,,,,10 × 10 × 4 (unit not stated),,,,,,,,,,,,TRUE,
+VAR-MUFFIN-BOX-9X6X3,PRD-MUFFIN-BOX,9 × 6 × 3 — with insert,,,,,,,,,,9 × 6 × 3 (unit not stated),,,,,,,,,,,,TRUE,
+VAR-HOLDER-ARAKU-STANDARD,PRD-HOLDER-ARAKU,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-UNCL-COOKIN-LAB-STANDARD,PRD-UNCL-COOKIN-LAB,Size not specified,,,,,,,,,,,,,,,,,,,,,,FALSE,
+VAR-ROLL-BOX-SMOKIN-CURRY,PRD-ROLL-BOX,Smokin Curry design,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-BENTO-CAKE-BOX-STANDARD,PRD-BENTO-CAKE-BOX,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-UNCL-ECO-BOX-LARGE,PRD-UNCL-ECO-BOX,Large,,,,,,,,,,,,,,,,,TRUE,,,,,FALSE,
+VAR-UNCL-ECO-BOX-MEDIUM,PRD-UNCL-ECO-BOX,Medium,,,,,,,,,,,,,,,,,TRUE,,,,,FALSE,
+VAR-PIZZA-BOX-GO-8IN,PRD-PIZZA-BOX,8 inch — GO range,,,,,,,,,,8 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-GO-9IN,PRD-PIZZA-BOX,9 inch — GO range,,,,,,,,,,9 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-GO-10IN,PRD-PIZZA-BOX,10 inch — GO range,,,,,,,,,,10 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-GO-12IN,PRD-PIZZA-BOX,12 inch — GO range,,,,,,,,,,12 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-PIZZA-BOX-GO-13IN,PRD-PIZZA-BOX,13 inch — GO range,,,,,,,,,,13 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-GARLIC-BREAD-BOX-10IN,PRD-GARLIC-BREAD-BOX,10 inch,,,,,,,,,,10 inch (nominal),,,,,,,,,,,,TRUE,
+VAR-SUSHI-TUBE-STANDARD,PRD-SUSHI-TUBE,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-NOODLE-BOX-MERAKI-500ML,PRD-NOODLE-BOX,500 ml,,500,ml,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-NOODLE-BOX-MERAKI-800ML,PRD-NOODLE-BOX,800 ml,,800,ml,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-CUP-DW-250ML-KRAFT,PRD-CUP-DW,250 ml — kraft,,250,ml,,,,,,,,,,,,Kraft,double_wall,,,,,,TRUE,
+VAR-CUP-DW-350ML-KRAFT,PRD-CUP-DW,350 ml — kraft,,350,ml,,,,,,,,,,,,Kraft,double_wall,,,,,,TRUE,
+VAR-CUP-DW-250ML,PRD-CUP-DW,250 ml,,250,ml,,,,,,,,,,,,,double_wall,,,,,,TRUE,
+VAR-CUP-DW-350ML,PRD-CUP-DW,350 ml,,350,ml,,,,,,,,,,,,,double_wall,,,,,,TRUE,
+VAR-CUP-RW-250ML-BLACK,PRD-CUP-RW,250 ml — black,,250,ml,,,,,,,,,,,,Black,ripple_wall,,,,,,TRUE,
+VAR-CUP-RW-350ML-BLACK,PRD-CUP-RW,350 ml — black,,350,ml,,,,,,,,,,,,Black,ripple_wall,,,,,,TRUE,
+VAR-CUP-DW-450ML,PRD-CUP-DW,450 ml,,450,ml,,,,,,,,,,,,,double_wall,,,,,,TRUE,
+VAR-CUP-PAPER-PARTY-GLASS-260ML,PRD-CUP-PAPER,260 ml — party glass,,260,ml,,,,,,,,,,,,,,,,,,,TRUE,Listed as 'Party Glass'; wall construction and form not described.
+VAR-LID-PAPERLOCK-80MM,PRD-LID-PAPERLOCK,80 mm,,,,,,,,80,mm,,,,,,,,,,,,,TRUE,
+VAR-LID-PAPERLOCK-90MM,PRD-LID-PAPERLOCK,90 mm,,,,,,,,90,mm,,,,,,,,,,,,,TRUE,
+VAR-LID-FIBRELOCK-80MM,PRD-LID-FIBRELOCK,80 mm,,,,,,,,80,mm,,,,,,,,,,,,,TRUE,
+VAR-LID-FIBRELOCK-90MM,PRD-LID-FIBRELOCK,90 mm,,,,,,,,90,mm,,,,,,,,,,,,,TRUE,
+VAR-STRAW-6X197MM,PRD-STRAW,6 × 197 mm,,,,197,,,mm,6,mm,,,,,,,,,,,,,TRUE,Wrap not stated.
+VAR-STRAW-6X197MM-WRAPPED,PRD-STRAW,6 × 197 mm — wrapped,,,,197,,,mm,6,mm,,,,,,,,,,,,,TRUE,
+VAR-STRAW-8X197MM,PRD-STRAW,8 × 197 mm,,,,197,,,mm,8,mm,,,,,,,,,,,,,TRUE,Wrap not stated.
+VAR-STRAW-8X197MM-WRAPPED,PRD-STRAW,8 × 197 mm — wrapped,,,,197,,,mm,8,mm,,,,,,,,,,,,,TRUE,
+VAR-STRAW-10X197MM,PRD-STRAW,10 × 197 mm,,,,197,,,mm,10,mm,,,,,,,,,,,,,TRUE,Wrap not stated.
+VAR-STRAW-12X197MM-BUBBLE-TEA,PRD-STRAW,12 × 197 mm — bubble tea,,,,197,,,mm,12,mm,,,,,,,,,,,,,TRUE,Wrap not stated.
+VAR-STRAW-6X140MM-BLACK-SHORT,PRD-STRAW,"6 × 140 mm — black, short",,,,140,,,mm,6,mm,,,,,,Black,,,,,,,TRUE,Wrap not stated.
+VAR-STRAW-8X250MM-LONG-ISLAND,PRD-STRAW,8 × 250 mm — Long Island,,,,250,,,mm,8,mm,,,,,,,,,,,,,TRUE,Wrap not stated.
+VAR-BUTTER-PAPER-6X8IN-PRINTED,PRD-BUTTER-PAPER,6 × 8 inch — printed,,,,6,8,,in,,,,,,,,,,,,,,,TRUE,
+VAR-BUTTER-PAPER-10X10IN-PRINTED,PRD-BUTTER-PAPER,10 × 10 inch — printed,,,,10,10,,in,,,,,,,,,,,,,,,TRUE,
+VAR-BUTTER-PAPER-12X12IN-PRINTED,PRD-BUTTER-PAPER,12 × 12 inch — printed,,,,12,12,,in,,,,,,,,,,,,,,,TRUE,
+VAR-BUTTER-PAPER-10X15IN-PRINTED,PRD-BUTTER-PAPER,10 × 15 inch — printed,,,,10,15,,in,,,,,,,,,,,,,,,TRUE,
+VAR-SAUCE-CUP-50ML,PRD-SAUCE-CUP,50 ml,,50,ml,,,,,,,,Paper; PET lid,,,,White,,TRUE,,,,,TRUE,
+VAR-MEAL-BOX-CORNSTARCH-3-COMPARTMENT,PRD-MEAL-BOX-CORNSTARCH,3 compartments,,,,,,,,,,,Cornstarch,,,,,,TRUE,,,,,TRUE,
+VAR-MEAL-BOX-CORNSTARCH-4-COMPARTMENT,PRD-MEAL-BOX-CORNSTARCH,4 compartments,,,,,,,,,,,Cornstarch,,,,,,TRUE,,,,,TRUE,
+VAR-MEAL-BOX-CORNSTARCH-5-COMPARTMENT,PRD-MEAL-BOX-CORNSTARCH,5 compartments,,,,,,,,,,,Cornstarch,,,,,,TRUE,,,,,TRUE,
+VAR-MEAL-BOX-CORNSTARCH-8-COMPARTMENT,PRD-MEAL-BOX-CORNSTARCH,8 compartments,,,,,,,,,,,Cornstarch,,,,,,TRUE,,,,,TRUE,
+VAR-SAMPLE-KIT-KIT-1,PRD-SAMPLE-KIT,All OneStop Kraft Paper Bowls with PET Lid,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-2,PRD-SAMPLE-KIT,All Paper Bags,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-3,PRD-SAMPLE-KIT,All Origin White Paper Tubs with Lid,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-4,PRD-SAMPLE-KIT,All Snapit Rectangular Kraft Paper Containers with PP Lid,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-5,PRD-SAMPLE-KIT,All Snapit Round Kraft Paper Containers With PP Lid,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-6,PRD-SAMPLE-KIT,All Origin Kraft Paper Tubs with Lid,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-7,PRD-SAMPLE-KIT,All KFR1 Kraft Paper Food Boxes,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-8,PRD-SAMPLE-KIT,All Origin White Paper Food Boxes,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-9,PRD-SAMPLE-KIT,All Tera Straws,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-10,PRD-SAMPLE-KIT,Double Wall Cups & Lids,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-SAMPLE-KIT-KIT-11,PRD-SAMPLE-KIT,All Sauce Cups With Lids,,,,,,,,,,,,,,,,,,,,,,TRUE,Contents represented by the named product range; individual dimensions not specified.
+VAR-BAG-CARRY-POP-PINK-24X12-5X36,PRD-BAG-CARRY,Pop Pink — 24 × 12.5 × 36 cm,,,,,,,,,,24 × 12.5 × 36 cm (as listed; axis order not stated),,,,,Pop Pink,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-COOL-BLUE-24X12-5X36,PRD-BAG-CARRY,Cool Blue — 24 × 12.5 × 36 cm,,,,,,,,,,24 × 12.5 × 36 cm (as listed; axis order not stated),,,,,Cool Blue,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-SEA-GREEN-24X12-5X36,PRD-BAG-CARRY,Sea Green — 24 × 12.5 × 36 cm,,,,,,,,,,24 × 12.5 × 36 cm (as listed; axis order not stated),,,,,Sea Green,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-WHITE-30X12-5X40-75,PRD-BAG-CARRY,"White, large — 30 × 12.5 × 40.75 cm",,,,,,,,,,30 × 12.5 × 40.75 cm (as listed; axis order not stated),,,,,White,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-WHITE-24X12-5X36,PRD-BAG-CARRY,"White, medium — 24 × 12.5 × 36 cm",,,,,,,,,,24 × 12.5 × 36 cm (as listed; axis order not stated),,,,,White,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-WHITE-18X12X20,PRD-BAG-CARRY,"White, small — 18 × 12 × 20 cm",,,,,,,,,,18 × 12 × 20 cm (as listed; axis order not stated),,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BAG-CARRY-BROWN-30X12-5X40-75,PRD-BAG-CARRY,"Brown, large — 30 × 12.5 × 40.75 cm",,,,,,,,,,30 × 12.5 × 40.75 cm (as listed; axis order not stated),,,,,Brown,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-BROWN-24X12-5X36,PRD-BAG-CARRY,"Brown, medium — 24 × 12.5 × 36 cm",,,,,,,,,,24 × 12.5 × 36 cm (as listed; axis order not stated),,,,,Brown,,,,,250 Pieces,,TRUE,
+VAR-BAG-CARRY-BROWN-18X12X20,PRD-BAG-CARRY,"Brown, small — 18 × 12 × 20 cm",,,,,,,,,,18 × 12 × 20 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-WRAPPING-PAPER-10X10IN,PRD-WRAPPING-PAPER,10 × 10 inch,,,,10,10,,in,,,,,,,,White,,,,,4500 Pieces,,TRUE,
+VAR-HOLDER-COFFEE-DOUBLE,PRD-HOLDER-COFFEE,Double (2 cups),,,,,,,,,,,,,,,,,,,,2800 Pieces,,TRUE,
+VAR-HOLDER-COFFEE-SINGLE,PRD-HOLDER-COFFEE,Single (1 cup),,,,,,,,,,,,,,,,,,,,2000 Pieces,,TRUE,
+VAR-POUCH-CUTLERY-STANDARD,PRD-POUCH-CUTLERY,Size not specified,,,,,,,,,,,,,,,,,,,,4000 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-8IN-BROWN,PRD-PIZZA-BOX,8 inch — brown,,,,,,,,,,8 inch (nominal),,,,,Brown,,,,,100 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-10IN-BROWN,PRD-PIZZA-BOX,10 inch — brown,,,,,,,,,,10 inch (nominal),,,,,Brown,,,,,100 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-12IN-BROWN,PRD-PIZZA-BOX,12 inch — brown,,,,,,,,,,12 inch (nominal),,,,,Brown,,,,,100 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-12IN-WHITE,PRD-PIZZA-BOX,12 inch — white,,,,,,,,,,12 inch (nominal),,,,,White,,,,,500 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-10IN-WHITE,PRD-PIZZA-BOX,10 inch — white,,,,,,,,,,10 inch (nominal),,,,,White,,,,,100 Pieces,,TRUE,
+VAR-PIZZA-BOX-WEB-8IN-WHITE,PRD-PIZZA-BOX,8 inch — white,,,,,,,,,,8 inch (nominal),,,,,White,,,,,100 Pieces,,TRUE,
+VAR-UNCL-TEA-FLASK-500ML,PRD-UNCL-TEA-FLASK,500 ml,,500,ml,,,,,,,,,,,,,,,,,400 Pieces,,FALSE,
+VAR-UNCL-TEA-FLASK-250ML,PRD-UNCL-TEA-FLASK,250 ml,,250,ml,,,,,,,,,,,,,,,,,400 Pieces,,FALSE,
+VAR-BAG-FLAT-HANDLE-BROWN-29X15X29-5,PRD-BAG-FLAT-HANDLE,Brown — 29 × 15 × 29.5 cm,,,,,,,,,,29 × 15 × 29.5 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-BROWN-32X18X23,PRD-BAG-FLAT-HANDLE,Brown — 32 × 18 × 23 cm,,,,,,,,,,32 × 18 × 23 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-BROWN-24X15X21-5,PRD-BAG-FLAT-HANDLE,Brown — 24 × 15 × 21.5 cm,,,,,,,,,,24 × 15 × 21.5 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-BROWN-18X12-5X20,PRD-BAG-FLAT-HANDLE,Brown — 18 × 12.5 × 20 cm,,,,,,,,,,18 × 12.5 × 20 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-BROWN-24X14X25,PRD-BAG-FLAT-HANDLE,Brown — 24 × 14 × 25 cm,,,,,,,,,,24 × 14 × 25 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-BROWN-12,PRD-BAG-SQUARE-BOTTOM,"No. 12 — brown, 18 × 11 × 33.5 cm",,,,,,,,,,18 × 11 × 33.5 cm (as listed; axis order not stated),,,,,Brown,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-BROWN-C,PRD-BAG-SQUARE-BOTTOM,"No. C — brown, 21 × 12 × 31 cm",,,,,,,,,,21 × 12 × 31 cm (as listed; axis order not stated),,,,,Brown,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-BROWN-16,PRD-BAG-SQUARE-BOTTOM,"No. 16 — brown, 24 × 12 × 36 cm",,,,,,,,,,24 × 12 × 36 cm (as listed; axis order not stated),,,,,Brown,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-BROWN-6,PRD-BAG-SQUARE-BOTTOM,"No. 6 — brown, 15 × 10 × 28 cm",,,,,,,,,,15 × 10 × 28 cm (as listed; axis order not stated),,,,,Brown,,,,,500 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-BROWN-4,PRD-BAG-SQUARE-BOTTOM,"No. 4 — brown, 13 × 8 × 24 cm",,,,,,,,,,13 × 8 × 24 cm (as listed; axis order not stated),,,,,Brown,,,,,2500 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-WHITE-6,PRD-BAG-SQUARE-BOTTOM,"No. 6 — white, 15 × 10 × 28 cm",,,,,,,,,,15 × 10 × 28 cm (as listed; axis order not stated),,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-WHITE-12,PRD-BAG-SQUARE-BOTTOM,"No. 12 — white, 18 × 11 × 33.5 cm",,,,,,,,,,18 × 11 × 33.5 cm (as listed; axis order not stated),,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-WHITE-16,PRD-BAG-SQUARE-BOTTOM,"No. 16 — white, 24 × 12 × 36 cm",,,,,,,,,,24 × 12 × 36 cm (as listed; axis order not stated),,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-WHITE-C,PRD-BAG-SQUARE-BOTTOM,"No. C — white, 21 × 12 × 31 cm",,,,,,,,,,21 × 12 × 31 cm (as listed; axis order not stated),,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-WHITE-29X15X29-5,PRD-BAG-FLAT-HANDLE,White — 29 × 15 × 29.5 cm,,,,,,,,,,29 × 15 × 29.5 cm (as listed; axis order not stated),,,,,White,,,,,250 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-WHITE-32X18X23,PRD-BAG-FLAT-HANDLE,White — 32 × 18 × 23 cm,,,,,,,,,,32 × 18 × 23 cm (as listed; axis order not stated),,,,,White,,,,,250 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-WHITE-24X15X21-5,PRD-BAG-FLAT-HANDLE,White — 24 × 15 × 21.5 cm,,,,,,,,,,24 × 15 × 21.5 cm (as listed; axis order not stated),,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-WHITE-18X12-5X20,PRD-BAG-FLAT-HANDLE,White — 18 × 12.5 × 20 cm,,,,,,,,,,18 × 12.5 × 20 cm (as listed; axis order not stated),,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BAG-FLAT-HANDLE-WHITE-24X14X25,PRD-BAG-FLAT-HANDLE,White — 24 × 14 × 25 cm,,,,,,,,,,24 × 14 × 25 cm (as listed; axis order not stated),,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BAG-GREASE-RESISTANT-12X8X24,PRD-BAG-GREASE-RESISTANT,No. 4 — 12 × 8 × 24 cm,,,,,,,,,,12 × 8 × 24 cm (as listed; axis order not stated),,,,,,,,,,1500 Pieces,,TRUE,
+VAR-BAG-SQUARE-BOTTOM-WHITE-4,PRD-BAG-SQUARE-BOTTOM,"No. 4 — white, 13 × 8 × 24 cm",,,,,,,,,,13 × 8 × 24 cm (as listed; axis order not stated),,,,,White,,,,,2500 Pieces,,TRUE,
+VAR-BAG-GREASE-RESISTANT-10-5X5-5X17,PRD-BAG-GREASE-RESISTANT,Small — 10.5 × 5.5 × 17 cm,,,,,,,,,,10.5 × 5.5 × 17 cm (as listed; axis order not stated),,,,,,,,,,2000 Pieces,,TRUE,
+VAR-BAG-GREASE-RESISTANT-24X5X30-5,PRD-BAG-GREASE-RESISTANT,24 × 5 × 30.5 cm,,,,,,,,,,24 × 5 × 30.5 cm (as listed; axis order not stated),,,,,,,,,,1500 Pieces,,TRUE,
+VAR-BAG-DCUT-29X15X30,PRD-BAG-DCUT,29 × 15 × 30 cm,,,,,,,,,,29 × 15 × 30 cm (as listed; axis order not stated),,,,,Brown,,,,,1000 Pieces,,TRUE,
+VAR-BAG-NON-HANDLE-10-5X7-5X15,PRD-BAG-NON-HANDLE,10.5 × 7.5 × 15 inch,,,,,,,,,,10.5 × 7.5 × 15 in (as listed; axis order not stated),,,,,,,,,,500 Pieces,,TRUE,
+VAR-BURGER-BOX-WEB-REGULAR-WHITE,PRD-BURGER-BOX,Regular — white,,,,,,,,,,,,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-BURGER-BOX-WEB-EXTRA-LARGE-WHITE,PRD-BURGER-BOX,Extra Large — white,,,,,,,,,,,,,,,White,,,,,400 Pieces,,TRUE,
+VAR-BURGER-BOX-WEB-REGULAR-BROWN,PRD-BURGER-BOX,Regular — brown,,,,,,,,,,,,,,,Brown,,,,,300 Pieces,,TRUE,
+VAR-BURGER-BOX-WEB-EXTRA-LARGE-BROWN,PRD-BURGER-BOX,Extra Large — brown,,,,,,,,,,,,,,,Brown,,,,,400 Pieces,,TRUE,
+VAR-SANDWICH-WEDGE-KRAFT-NO-WINDOW,PRD-SANDWICH-WEDGE,Kraft brown — without window,,,,,,,,,,,,,,,Kraft brown,,,,None,1000 Pieces,,TRUE,
+VAR-LUNCH-BOX-WEB-700ML,PRD-LUNCH-BOX,700 ml — small,,700,ml,,,,,,,,,,,,,,,,,400 Pieces,,TRUE,
+VAR-LUNCH-BOX-WEB-1100ML,PRD-LUNCH-BOX,1100 ml — medium,,1100,ml,,,,,,,,,,,,,,,,,300 Pieces,,TRUE,
+VAR-BOAT-TRAY-WEB-LARGE-6-5IN,PRD-BOAT-TRAY,Large (6.5 inch) — brown,,,,,,,,,,6.5 inch (nominal),,,,,Brown,,,,,400 Pieces,,TRUE,
+VAR-NOODLE-BOX-WEB-34OZ,PRD-NOODLE-BOX,34 oz,,34,oz,,,,,,,,,,,,,,,,,1000 Pieces,,TRUE,
+VAR-NOODLE-BOX-WEB-24OZ,PRD-NOODLE-BOX,24 oz,,24,oz,,,,,,,,,,,,,,,,,1000 Pieces,,TRUE,
+VAR-NOODLE-BOX-WEB-16OZ,PRD-NOODLE-BOX,16 oz,,16,oz,,,,,,,,,,,,,,,,,1000 Pieces,,TRUE,
+VAR-LUNCH-BOX-WEB-1900ML,PRD-LUNCH-BOX,"1900 ml — large, white",,1900,ml,,,,,,,,,,,,White,,,,,300 Pieces,,TRUE,
+VAR-CUP-DW-250ML-BLACK,PRD-CUP-DW,250 ml (8 oz) — black,,250,ml,,,,,,,,,,,,Black,double_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-RW-360ML-BLACK,PRD-CUP-RW,360 ml (12 oz) — black,,360,ml,,,,,,,,,,,,Black,ripple_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-PAPER-PRE-PRINTED-240ML,PRD-CUP-PAPER,240 ml — pre-printed,,240,ml,,,,,,,,,,,,,,,,,1000 Pieces,,TRUE,Wall construction not stated.
+VAR-CUP-DW-360ML-BROWN,PRD-CUP-DW,360 ml (12 oz) — brown,,360,ml,,,,,,,,,,,,Brown,double_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-DW-250ML-BROWN,PRD-CUP-DW,250 ml (8 oz) — brown,,250,ml,,,,,,,,,,,,Brown,double_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-DW-360ML-WHITE,PRD-CUP-DW,360 ml (12 oz) — white,,360,ml,,,,,,,,,,,,White,double_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-DW-250ML-WHITE,PRD-CUP-DW,250 ml (8 oz) — white,,250,ml,,,,,,,,,,,,White,double_wall,,,,1000 Pieces,,TRUE,
+VAR-CUP-RW-150ML-BROWN,PRD-CUP-RW,150 ml — brown,,150,ml,,,,,,,,,,,,Brown,ripple_wall,,,,3000 Pieces,,TRUE,
+VAR-CUP-RW-360ML-BROWN,PRD-CUP-RW,360 ml (12 oz) — brown,,360,ml,,,,,,,,,,,,Brown,ripple_wall,,,,500 Pieces,,TRUE,
+VAR-CUP-RW-250ML-BROWN,PRD-CUP-RW,250 ml (8 oz) — brown,,250,ml,,,,,,,,,,,,Brown,ripple_wall,,,,1000 Pieces,,TRUE,
+VAR-LID-SQUARE-CONT-1000-1250ML,PRD-LID-SQUARE-CONT,For 1000 / 1250 ml containers,,,,,,,,,,,Clear plastic,,,,,,,,,500 Pieces,,TRUE,
+VAR-LID-SQUARE-CONT-750ML,PRD-LID-SQUARE-CONT,For 750 ml containers,,,,,,,,,,,Clear plastic,,,,,,,,,1500 Pieces,,TRUE,
+VAR-LID-SQUARE-CONT-500ML,PRD-LID-SQUARE-CONT,For 500 ml containers,,,,,,,,,,,Clear plastic,,,,,,,,,2000 Pieces,,TRUE,
+VAR-LID-WHITE-CONT-250-350-500ML,PRD-LID-WHITE-CONT,For 250 / 350 / 500 ml containers,,,,,,,,,,,Paper,,,,White,,,,,1000 Pieces,,TRUE,
+VAR-GIFT-TAG-45X70MM,PRD-GIFT-TAG,45 × 70 mm — pre-punched,,,,45,70,,mm,,,,Kraft paper,,,,,,,,,1000 tags; 2000 tags,,TRUE,Pre-punched hole.
+VAR-CONT-KRAFT-RECT-1000ML,PRD-CONT-KRAFT-RECT,1000 ml,,1000,ml,,,,,,,,,,,,Kraft,,,,,1000 Pieces,,TRUE,
+VAR-CONT-KRAFT-RECT-750ML,PRD-CONT-KRAFT-RECT,750 ml,,750,ml,,,,,,,,,,,,Kraft,,,,,1000 Pieces,,TRUE,
+VAR-CONT-KRAFT-RECT-650ML,PRD-CONT-KRAFT-RECT,650 ml,,650,ml,,,,,,,,,,,,Kraft,,,,,1000 Pieces,,TRUE,
+VAR-CONT-KRAFT-RECT-500ML,PRD-CONT-KRAFT-RECT,500 ml,,500,ml,,,,,,,,,,,,Kraft,,,,,1000 Pieces,,TRUE,
+VAR-CONT-KRAFT-SQUARE-1250ML,PRD-CONT-KRAFT-SQUARE,1250 ml,,1250,ml,,,,,,,,,,,,Kraft,,,VAR-LID-SQUARE-CONT-1000-1250ML,,500 Pieces,,TRUE,
+VAR-CONT-KRAFT-SQUARE-1000ML,PRD-CONT-KRAFT-SQUARE,1000 ml,,1000,ml,,,,,,,,,,,,Kraft,,,VAR-LID-SQUARE-CONT-1000-1250ML,,500 Pieces,,TRUE,
+VAR-CONT-KRAFT-SQUARE-750ML,PRD-CONT-KRAFT-SQUARE,750 ml,,750,ml,,,,,,,,,,,,Kraft,,,VAR-LID-SQUARE-CONT-750ML,,500 Pieces,,TRUE,
+VAR-CONT-KRAFT-SQUARE-500ML,PRD-CONT-KRAFT-SQUARE,500 ml,,500,ml,,,,,,,,,,,,Kraft,,,VAR-LID-SQUARE-CONT-500ML,,500 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-1000ML-KRAFT,PRD-BOWL-SALAD,"1000 ml — kraft, round",,1000,ml,,,,,,,,,,,,Kraft,,,,,500 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-750ML-BROWN-KRAFT,PRD-BOWL-SALAD,"750 ml — brown kraft, round",,750,ml,,,,,,,,,,,,Brown Kraft,,,,,500 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-500ML-BROWN-KRAFT,PRD-BOWL-SALAD,"500 ml — brown kraft, round",,500,ml,,,,,,,,,,,,Brown Kraft,,,,,500 Pieces,,TRUE,
+VAR-BOWL-HARVEST-720ML,PRD-BOWL-HARVEST,720 ml,,720,ml,,,,,,,,,,,,,,,,,500 Pieces,,TRUE,
+VAR-BOWL-HARVEST-480ML,PRD-BOWL-HARVEST,480 ml,,480,ml,,,,,,,,,,,,,,,,,500 Pieces,,TRUE,
+VAR-CONT-WHITE-500ML,PRD-CONT-WHITE,500 ml,,500,ml,,,,,,,,,,,,White,,,VAR-LID-WHITE-CONT-250-350-500ML,,500 Pieces,,TRUE,
+VAR-CONT-WHITE-350ML,PRD-CONT-WHITE,350 ml,,350,ml,,,,,,,,,,,,White,,,VAR-LID-WHITE-CONT-250-350-500ML,,1000 Pieces,,TRUE,
+VAR-CONT-WHITE-250ML,PRD-CONT-WHITE,250 ml,,250,ml,,,,,,,,,,,,White,,,VAR-LID-WHITE-CONT-250-350-500ML,,1000 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-1000ML-WHITE,PRD-BOWL-SALAD,1000 ml — white,,1000,ml,,,,,,,,,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-750ML-WHITE,PRD-BOWL-SALAD,750 ml — white,,750,ml,,,,,,,,,,,,White,,,,,500 Pieces,,TRUE,
+VAR-BOWL-SALAD-WEB-500ML-WHITE,PRD-BOWL-SALAD,500 ml — white,,500,ml,,,,,,,,,,,,White,,,,,500 Pieces,,TRUE,
+VAR-CONT-RIPPLE-750ML,PRD-CONT-RIPPLE,750 ml,,750,ml,,,,,,,,,,,,,ripple_wall,TRUE,,,500 Pieces,,TRUE,
+VAR-CONT-RIPPLE-500ML,PRD-CONT-RIPPLE,500 ml,,500,ml,,,,,,,,,,,,,ripple_wall,TRUE,,,500 Pieces,,TRUE,
+VAR-STICKER-SHEET-MADE-IN-A-CLEAN-KITCHEN,PRD-STICKER-SHEET,Made in a Clean Kitchen,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-ECO-FRIENDLY,PRD-STICKER-SHEET,Eco Friendly,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-THANK-YOU,PRD-STICKER-SHEET,Thank You — 1.5 in round,,,,,,,,3.81,cm,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,1.5 in (3.81 cm) round stickers; 35 per sheet.
+VAR-STICKER-SHEET-BOUTIQUE-PACKAGING,PRD-STICKER-SHEET,Boutique Packaging,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-VEGAN,PRD-STICKER-SHEET,Vegan,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-HANDMADE-WITH-LOVE,PRD-STICKER-SHEET,Handmade with Love,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-BAKED-WITH-LOVE,PRD-STICKER-SHEET,Baked with Love,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-HYGIENICALLY-PACKED,PRD-STICKER-SHEET,Hygienically Packed,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,35 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-FRAGILE-HANDLE-WITH-CARE,PRD-STICKER-SHEET,Fragile Handle with Care,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,48 stickers per sheet; sheet size 25 × 16 cm.
+VAR-STICKER-SHEET-MRP-PRICE,PRD-STICKER-SHEET,MRP Price,,,,25,16,,cm,,,,,,,,,,,,,25 packs; 50 packs; 100 packs,,TRUE,48 stickers per sheet; sheet size 25 × 16 cm.
+VAR-LABEL-ROLL-GREEN,PRD-LABEL-ROLL,Green — 2.5 × 5 cm,,,,2.5,5,,cm,,,,,,,,Green,,,,,25 rolls; 50 rolls; 100 rolls,,TRUE,500 labels per roll.
+VAR-LABEL-ROLL-RED,PRD-LABEL-ROLL,Red — 2.5 × 5 cm,,,,2.5,5,,cm,,,,,,,,Red,,,,,25 rolls; 50 rolls; 100 rolls,,TRUE,500 labels per roll.
+VAR-LABEL-ROLL-WHITE,PRD-LABEL-ROLL,White — 2.5 × 5 cm,,,,2.5,5,,cm,,,,,,,,White,,,,,25 rolls; 50 rolls; 100 rolls,,TRUE,500 labels per roll.
+VAR-THERMAL-LABEL-4X6IN,PRD-THERMAL-LABEL,4 × 6 in (100 × 150 mm),,,,100,150,,mm,,,,,,,,,,,,,25 rolls; 50 rolls; 100 rolls,,TRUE,250 labels per roll.
+VAR-PAPER-TAPE-48MM-50M,PRD-PAPER-TAPE,48 mm × 50 m,,,,,,,,,,48 mm width × 50 m length,"Kraft paper, self-adhesive",,,,Brown,,,,,25 rolls; 50 rolls; 100 rolls,,TRUE,
+VAR-MAILER-BOX-3PLY-4X4X1-5IN,PRD-MAILER-BOX,4 × 4 × 1.5 in — 3-ply,,,,,,,,,,4 × 4 × 1.5 in (as listed; axis order not stated),,,3,,,,,,,250 boxes; 500 boxes,,TRUE,"Fold-Lock Assembly, No Glue or Tape Needed (as listed)."
+VAR-BOX-TELESCOPE-FTB,PRD-BOX-TELESCOPE,Full telescope (FTB),,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-BOX-TELESCOPE-HTB,PRD-BOX-TELESCOPE,Half telescope (HTB),,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-BOX-FOLDER-FPF,PRD-BOX-FOLDER,Five-panel folder (FPF),,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-BOX-FOLDER-OPF,PRD-BOX-FOLDER,One-piece folder (OPF),,,,,,,,,,,,,,,,,,,,,,TRUE,
+VAR-BOX-CUSTOM-3PLY,PRD-BOX-CUSTOM,3-ply,,,,,,,,,,,,,3,,,,,,,,,TRUE,
+VAR-BOX-CUSTOM-5PLY,PRD-BOX-CUSTOM,5-ply,,,,,,,,,,,,,5,,,,,,,,,TRUE,
+VAR-BOX-CUSTOM-7PLY,PRD-BOX-CUSTOM,7-ply,,,,,,,,,,,,,7,,,,,,,,,TRUE,
+VAR-BOX-CUSTOM-9PLY,PRD-BOX-CUSTOM,9-ply,,,,,,,,,,,,,9,,,,,,,,,TRUE,
+VAR-BOX-CUSTOM-11PLY,PRD-BOX-CUSTOM,11-ply,,,,,,,,,,,,,11,,,,,,,,,TRUE,
+VAR-CORR-SHEET-2PLY,PRD-CORR-SHEET,2-ply,,,,,,,,,,,,,2,,,,,,,,,TRUE,
+VAR-CORR-SHEET-3PLY,PRD-CORR-SHEET,3-ply,,,,,,,,,,,,,3,,,,,,,,,TRUE,
+VAR-CORR-SHEET-5PLY,PRD-CORR-SHEET,5-ply,,,,,,,,,,,,,5,,,,,,,,,TRUE,
+VAR-CORR-SHEET-7PLY,PRD-CORR-SHEET,7-ply,,,,,,,,,,,,,7,,,,,,,,,TRUE,
+VAR-BKR-CUPCAKE-BOX-FOR-2,PRD-BKR-CUPCAKE-BOX,For 2 — 7.5 × 4.5 × 3 in,,,,7.5,4.5,3,in,,,Internal size 7.5 × 4.5 × 3 in (18.5 × 11.5 × 7.5 cm); product title lists 7 × 4 × 3 in,Paper,,,,,,,,Window,Pack of 10,,TRUE,Holds 2 cupcakes; the source also lists 1 loaf of bread.
+VAR-BKR-CUPCAKE-BOX-FOR-4,PRD-BKR-CUPCAKE-BOX,For 4 — 6.5 × 6.5 × 3 in,,,,6.5,6.5,3,in,,,6.5 × 6.5 × 3 in (16 × 16 × 7.5 cm); product title lists 6 × 6 × 3 in,Paper,,,,,,,,Window,Pack of 10,,TRUE,Holds 4 cupcakes; square box. Cavities are included in the pack.
+VAR-BKR-CUPCAKE-BOX-FOR-6,PRD-BKR-CUPCAKE-BOX,For 6 — 9 × 6 × 3 in,,,,9,6,3,in,,,9 × 6 × 3 in (23.5 × 16 × 7.5 cm),Paper,,,,,,,,Window,Pack of 10,,TRUE,"Holds 6 cupcakes or 6 muffins, or 12 mini cupcakes."
+VAR-BKR-CUPCAKE-BOX-FOR-12,PRD-BKR-CUPCAKE-BOX,For 12 — 12.5 × 9 × 3 in,,,,12.5,9,3,in,,,12.5 × 9 × 3 in (32 × 23.5 × 7.5 cm); product title lists 12 × 9 × 3 in,Paper,,,,,,,,Window,Pack of 10,,TRUE,Holds 12 cupcakes.
+VAR-BKR-WRAP-CUPCAKE-BOX-FOR-4,PRD-BKR-WRAP-CUPCAKE-BOX,For 4 — 6.8 × 6.8 × 2.9 in,,,,6.8,6.8,2.9,in,,,17.5 × 17.5 × 7.5 cm (6.8 × 6.8 × 2.9 in); product title lists 6 × 6 × 3,Paper,,,,,,,,None,Pack of 10,,TRUE,Holds 4 cupcakes; the source also lists 8 chocolates or 2 mini donuts.
+VAR-BKR-WRAP-CUPCAKE-BOX-FOR-6,PRD-BKR-WRAP-CUPCAKE-BOX,For 6 — 9 × 6 × 3 in,,,,9,6,3,in,,,9 × 6 × 3 in (23.5 × 16 × 7.5 cm),Paper,,,,,,,,None,Pack of 10,,TRUE,"Holds 6 cupcakes or 6 muffins, or 12 mini cupcakes."
+VAR-BKR-CUPCAKE-BOX-WITH-HANDLE-FOR-1,PRD-BKR-CUPCAKE-BOX-WITH-HANDLE,For 1 — 3.5 × 3.5 × 3.5 in,,,,3.5,3.5,3.5,in,,,3.5 × 3.5 × 3.5 in,Paper,,,,,,,,Cut-out window,Pack of 10,,TRUE,Holds 1 cupcake or a single jar.
+VAR-BKR-CHOCOLATE-BOX-FOR-4,PRD-BKR-CHOCOLATE-BOX,For 4 — 8 × 8 × 3 cm,,,,8,8,3,cm,,,Inner 8 × 8 × 3 cm (3 × 3 × 1.1 in); outer 10 × 10 × 3 cm,Paper,300,,,,,,,Small window cut-out in the sleeve,Pack of 10,,TRUE,"Holds 4 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-CHOCOLATE-BOX-FOR-5,PRD-BKR-CHOCOLATE-BOX,For 5 — 21 × 4.5 × 3 cm,,,,21,4.5,3,cm,,,21 × 4.5 × 3 cm (8.1 × 1.7 × 1.1 in),Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 5 chocolates. Includes tray, sleeve and insert."
+VAR-BKR-CHOCOLATE-BOX-FOR-6,PRD-BKR-CHOCOLATE-BOX,For 6 — 12.5 × 8 × 4 cm,,,,12.5,8,4,cm,,,Inner 12.5 × 8 × 4 cm (4.8 × 3 × 1.5 in); outer 14.5 × 10 × 4 cm,Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 6 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-CHOCOLATE-BOX-FOR-9,PRD-BKR-CHOCOLATE-BOX,For 9 — 12.5 × 12.5 × 4 cm,,,,12.5,12.5,4,cm,,,Inner 12.5 × 12.5 × 4 cm (5 × 5 × 2 in); outer 15.5 × 15.5 × 4 cm,Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 9 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-CHOCOLATE-BOX-FOR-12,PRD-BKR-CHOCOLATE-BOX,For 12 — 25 × 8 × 4 cm,,,,25,8,4,cm,,,Inner 25 × 8 × 4 cm (9.7 × 3 × 1.5 in); outer 27 × 10 × 4 cm,Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 12 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-CHOCOLATE-BOX-FOR-15,PRD-BKR-CHOCOLATE-BOX,For 15 — 20 × 12.5 × 4 cm,,,,20,12.5,4,cm,,,Inner 20 × 12.5 × 4 cm (7.7 × 4.8 × 1.5 in); outer 23 × 15.5 × 4 cm,Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 15 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-CHOCOLATE-BOX-FOR-24,PRD-BKR-CHOCOLATE-BOX,For 24 — 25 × 16.5 × 4 cm,,,,25,16.5,4,cm,,,Inner 25 × 16.5 × 4 cm (9.7 × 6.5 × 1.5 in); outer 28 × 19.5 × 4 cm,Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 24 chocolates. Includes cavity, sleeve and tray."
+VAR-BKR-BROWNIE-BOX-FOR-2,PRD-BKR-BROWNIE-BOX,For 2 — 7 × 2.75 × 1.5 in,,,,7,2.75,1.5,in,,,7 × 2.75 × 1.5 in (18 × 7 × 3.5 cm),Paper,300,,,,,,,Window,Pack of 10,,TRUE,Holds 2 brownies. The source lists a window at the top with see-through film.
+VAR-BKR-BROWNIE-BOX-FOR-6,PRD-BKR-BROWNIE-BOX,For 6 — 9 × 5 × 2 in,,,,9,5,2,in,,,9 × 5 × 2 in (23 × 12.5 × 5 cm),Paper,300,,,,,,,Window,Pack of 10,,TRUE,Holds 6 brownies.
+VAR-BKR-SLIDING-BROWNIE-BOX-FOR-4,PRD-BKR-SLIDING-BROWNIE-BOX,For 4 — 6.5 × 5 × 1.5 in,,,,6.5,5,1.5,in,,,Internal size 6.5 × 5 × 1.5 in (16.5 × 12.5 × 4 cm); product handle lists 7 × 5 × 1.5 in,Paper,300,,,,,,,,Pack of 10,,TRUE,Holds 4 brownies.
+VAR-BKR-DONUT-BROWNIE-TRAY-BOX-8X8X2IN,PRD-BKR-DONUT-BROWNIE-TRAY-BOX,For 9 brownies or 4 donuts — 8 × 8 × 2 in,,,,8,8,2,in,,,Internal size 8 × 8 × 2 in (20 × 20 × 5 cm),Paper,300,,,,,,,,Pack of 10,,TRUE,"Holds 9 brownies, 16 cookies or 4 donuts."
+VAR-BKB-COOKIE-BOX-SMALL,PRD-BKB-COOKIE-BOX,"Small — 3 in diameter × 4 in high, for 6 to 8 cookies",,,,,,4,in,3,in,Diameter 3 in × height 4 in (listed as 4x3),Paper board,300,,,,,,,See-through window,10 Pieces,,TRUE,Source says it holds 6 to 8 cookies. Several colours and printed designs listed.
+VAR-BKB-COOKIE-BOX-LARGE,PRD-BKB-COOKIE-BOX,"Large — 3 in diameter × 6 in high, for 10 to 12 cookies",,,,,,6,in,3,in,Diameter 3 in × height 6 in (listed as 6x3),Paper board,300,,,,,,,See-through window,10 Pieces,,TRUE,Source says it holds 10 to 12 cookies. Several colours and printed designs listed.
+VAR-BKB-CAKESICLE-BOX-5X9X3CM,PRD-BKB-CAKESICLE-BOX,For 1 — 5 × 9 × 3 cm,,,,5,9,3,cm,,,5 × 9 × 3 cm (2 × 3.5 × 1.24 in),Cardboard,300,,,,,,,,10 Pieces,,TRUE,"Plain colours listed in the source include kraft, white, pink, mint, black, red and yellow, plus printed designs."
+VAR-BKB-MITHAI-BOX-250G,PRD-BKB-MITHAI-BOX,250 g — 6.5 × 5 × 1.5 in internal,,250,g,6.5,5,1.5,in,,,Internal 6.5 × 5 × 1.5 in (16.5 × 12.5 × 4 cm); listed as 7 × 5 × 1.5 in,Paper board,300,,,,,,,,10 Pieces,,TRUE,"Plain colours listed in the source include kraft, white, black, pink, mint and red, plus printed designs. Some photos show a divided insert; the source does not state whether it is included."
+VAR-BKB-TALL-CAKE-BOX-WHITE-10X10X10,PRD-BKB-TALL-CAKE-BOX,White tiered — 10 × 10 × 10 in,,,,10,10,10,in,,,10 × 10 × 10 in,Corrugated board,,,,White,,,,,10 Pieces,,TRUE,White; 10 inch base. Source says logo printing available.
+VAR-BKB-TALL-CAKE-BOX-WHITE-12X12X12,PRD-BKB-TALL-CAKE-BOX,White tiered — 12 × 12 × 12 in,,,,12,12,12,in,,,12 × 12 × 12 in,Corrugated board,,,,White,,,,,10 Pieces,,TRUE,White; 12 inch base. Source says logo printing available.
+VAR-BKB-TALL-CAKE-BOX-WHITE-15X15X20,PRD-BKB-TALL-CAKE-BOX,White tiered — 15 × 15 × 20 in,,,,15,15,20,in,,,15 × 15 × 20 in (listing handle says 38 cm cube),Corrugated board,,,,White,,,,,10 Pieces,,TRUE,White; 15 inch base. Handle and description disagree on height; confirm with supplier.
+VAR-BKB-TALL-CAKE-BOX-WINDOW-8X8X8,PRD-BKB-TALL-CAKE-BOX,"Wide window — 8 × 8 × 8 in, up to 1 kg",,1,kg,8,8,8,in,,,8 × 8 × 8 in,ITC board,300,,,,,,,Top and side window,10 Pieces,,TRUE,Source says top and side view window; capacity stated as up to 1 kg. Only a printed pink design is listed at this size.
+VAR-BKB-TALL-CAKE-BOX-WINDOW-10X10X8,PRD-BKB-TALL-CAKE-BOX,"Wide window — 10 × 10 × 8 in, up to 2 kg",,2,kg,10,10,8,in,,,10 × 10 × 8 in,ITC board,300,,,,,,,Top and side window,10 Pieces,,TRUE,Source says top and side view window; capacity stated as up to 2 kg. Only a printed pink design is listed at this size.
+VAR-BKB-TALL-CAKE-BOX-HANDLE-10X10X8,PRD-BKB-TALL-CAKE-BOX,With handle — 10 × 10 × 8 in,,,,10,10,8,in,,,10 × 10 × 8 in,Corrugated board,,,,Mint,,,,,10 Pieces,,TRUE,Carry handle; for medium and tall cakes. Source says logo printing available. Mint listed at this size.
+VAR-BKB-TALL-CAKE-BOX-HANDLE-12X12X6-5,PRD-BKB-TALL-CAKE-BOX,With handle — 12 × 12 × 6.5 in,,,,12,12,6.5,in,,,12 × 12 × 6.5 in (handle text says cm; description says inches),Corrugated board,,,,Kraft / Mint / Pink,,,,,10 Pieces,,TRUE,"Carry handle; for medium and tall cakes. Source says logo printing available. Kraft, mint and pink listed."
+VAR-BKB-HEX-CAKE-BOX-10IN,PRD-BKB-HEX-CAKE-BOX,10 in,,,,,,,,,,"10 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-HEX-CAKE-BOX-12IN,PRD-BKB-HEX-CAKE-BOX,12 in,,,,,,,,,,"12 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-HEX-CAKE-BOX-14IN,PRD-BKB-HEX-CAKE-BOX,14 in,,,,,,,,,,"14 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-HEX-CAKE-BOX-16IN,PRD-BKB-HEX-CAKE-BOX,16 in,,,,,,,,,,"16 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-HEX-CAKE-BOX-20IN,PRD-BKB-HEX-CAKE-BOX,20 in,,,,,,,,,,"20 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-HEX-CAKE-BOX-24IN,PRD-BKB-HEX-CAKE-BOX,24 in,,,,,,,,,,"24 in (listed as the Height option; description says ""10 base"")",Corrugated board,,,,Kraft with white closure,,,,,,,TRUE,Whether the size is the height or the base width is not clear in the source.
+VAR-BKB-GABLE-BOX-8X4X3-5,PRD-BKB-GABLE-BOX,8 × 4 × 3.5 in (20 × 10 × 9 cm),,,,8,4,3.5,in,,,8 × 4 × 3.5 in (20 × 10 × 9 cm),ITC board,300,,,,,,,Wide window,10 Pieces,,TRUE,"Plain colours listed in the source include kraft, white, pink and mint, plus printed designs. 300 gsm is stated on most listings."
+VAR-GFT-FAVOUR-BOX-8X8X3-5CM,PRD-GFT-FAVOUR-BOX,8 × 8 × 3.5 cm — pack of 10,,,,8,8,3.5,cm,,,8 × 8 × 3.5 cm,,,,,Kraft / White / Mint / Pink / Black / Red,,,,,10,,TRUE,Also shown in printed designs.
+VAR-GFT-WRAPSTYLE-HAMPER-BOX-23X23X6-5CM,PRD-GFT-WRAPSTYLE-HAMPER-BOX,23 × 23 × 6.5 cm — pack of 10,,,,23,23,6.5,cm,,,23 × 23 × 6.5 cm (about 9 × 9 × 2.5 in),ITC board,300,,,,,,,,10,,TRUE,Only printed designs appear in the source.
+VAR-GFT-PILLOW-BOX-9X7X2-5CM,PRD-GFT-PILLOW-BOX,9 × 7 × 2.5 cm — pack of 10,,,,9,7,2.5,cm,,,9 × 7 × 2.5 cm,Paper,,,,Mint / Pink,,,,,10,,TRUE,Also shown in printed designs.
+VAR-GFT-SOAP-BOX-7-5X4-5X9CM-WINDOW,PRD-GFT-SOAP-BOX,With window — 7.5 × 4.5 × 9 cm — pack of 10,,,,7.5,4.5,9,cm,,,7.5 × 4.5 × 9 cm,,,,,Kraft / White / Mint / Pink,,,,Window,10,,TRUE,Also shown in printed designs.
+VAR-GFT-SOAP-BOX-7-5X4-5X9CM-NO-WINDOW,PRD-GFT-SOAP-BOX,Without window — 7.5 × 4.5 × 9 cm — pack of 10,,,,7.5,4.5,9,cm,,,7.5 × 4.5 × 9 cm,,,,,White,,,,No window,10,,TRUE,Source shows one printed design for this version.
+VAR-GFT-GIFT-CARD-ENVELOPE-9X9CM,PRD-GFT-GIFT-CARD-ENVELOPE,9 × 9 cm — pack of 10,,,,9,9,,cm,,,"9 × 9 cm (3.5 × 3.5 in), flat",,,,,Kraft / White / Mint / Pink,,,,,10,,TRUE,Also shown in printed designs.
+VAR-BAG2-GIFTBAG-30X15X20,PRD-BAG2-GIFTBAG,30 × 15 × 20 cm,,,,30,15,20,cm,,,30 × 15 × 20 cm (as listed; axis order not stated),,,,,,,,,,10 Pieces,,TRUE,Source lists the bag in several printed designs; photos show window cutouts on some. Supplied flat.
+VAR-BAG2-CAKEBAG-1KG,PRD-BAG2-CAKEBAG,1 kg — 8 × 8 × 8 in,,1,kg,8,8,8,in,,,8 × 8 × 8 in (as listed; axis order not stated),Paper,110,,,,,,,,10 Pieces,,TRUE,"Source lists colour options: kraft, white, pink, red, mint, floral and floral kraft."
+VAR-BAG2-CAKEBAG-2KG,PRD-BAG2-CAKEBAG,2 kg — 10.5 × 10.5 × 8 in,,2,kg,10.5,10.5,8,in,,,10.5 × 10.5 × 8 in (as listed; axis order not stated),,,,,,,,,,10 Pieces,,TRUE,"Source lists colour options: kraft, white, pink, red, mint, floral and floral kraft."
+VAR-BAG2-ZIPPOUCH-12X20,PRD-BAG2-ZIPPOUCH,12 × 20 cm,,,,,12,20,cm,,,12 × 20 cm (as listed; width × height assumed),,,,,,,,,,50 Pieces,,TRUE,"Source title lists this size for 100 g of contents. Sold in colour options such as kraft, white, black, red, yellow, blue and pink, depending on size."
+VAR-BAG2-ZIPPOUCH-14X20,PRD-BAG2-ZIPPOUCH,14 × 20 cm,,,,,14,20,cm,,,14 × 20 cm (as listed; width × height assumed),,,,,,,,,,50 Pieces,,TRUE,"Source lists this size for 250 to 400 g; description says it holds approx 250 g of powder. Sold in colour options such as kraft, white, black, red, yellow, blue and pink, depending on size."
+VAR-BAG2-ZIPPOUCH-15X22,PRD-BAG2-ZIPPOUCH,15 × 22 cm,,,,,15,22,cm,,,15 × 22 cm (as listed; width × height assumed),,,,,,,,,,50 Pieces,,TRUE,"Source lists this size for 400 to 750 g or 500 g; description says it holds approx 500 g of powder. Sold in colour options such as kraft, white, black, red, yellow, blue and pink, depending on size."
+VAR-BAG2-ZIPPOUCH-16X22,PRD-BAG2-ZIPPOUCH,16 × 22 cm,,,,,16,22,cm,,,16 × 22 cm (as listed; width × height assumed),,,,,,,,,,50 Pieces,,TRUE,"Listed only in kraft, for 500 g; close in size to the 15 x 22 cm pouch, confirm whether it is a separate size. Sold in colour options such as kraft, white, black, red, yellow, blue and pink, depending on size."
+VAR-BAG2-ZIPPOUCH-18X26,PRD-BAG2-ZIPPOUCH,18 × 26 cm,,,,,18,26,cm,,,18 × 26 cm (as listed; width × height assumed),,,,,,,,,,50 Pieces,,TRUE,"Source lists this size for 750 to 1000 g; description says it holds approx 1 kg of powder. Sold in colour options such as kraft, white, black, red, yellow, blue and pink, depending on size."
+VAR-BAG2-FOODWRAP-STANDARD,PRD-BAG2-FOODWRAP,Size not specified,,,,,,,,,,,,,,,,,,,,,,TRUE,Source gives no size or pack quantity.
+VAR-BAG2-CAKEBASE-GOLD-7,PRD-BAG2-CAKEBASE,Gold round — 7 in,,,,,,,,7,in,7 in round (as listed),Laminated board,,,,Gold,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-GOLD-8,PRD-BAG2-CAKEBASE,Gold round — 8 in,,,,,,,,8,in,8 in round (as listed),Laminated board,,,,Gold,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-GOLD-9,PRD-BAG2-CAKEBASE,Gold round — 9 in,,,,,,,,9,in,9 in round (as listed),Laminated board,,,,Gold,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-GOLD-10,PRD-BAG2-CAKEBASE,Gold round — 10 in,,,,,,,,10,in,10 in round (as listed),Laminated board,,,,Gold,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-GOLD-12,PRD-BAG2-CAKEBASE,Gold round — 12 in,,,,,,,,12,in,12 in round (as listed),Laminated board,,,,Gold,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-7,PRD-BAG2-CAKEBASE,Silver round — 7 in,,,,,,,,7,in,7 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-8,PRD-BAG2-CAKEBASE,Silver round — 8 in,,,,,,,,8,in,8 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-9,PRD-BAG2-CAKEBASE,Silver round — 9 in,,,,,,,,9,in,9 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-10,PRD-BAG2-CAKEBASE,Silver round — 10 in,,,,,,,,10,in,10 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-12,PRD-BAG2-CAKEBASE,Silver round — 12 in,,,,,,,,12,in,12 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-14,PRD-BAG2-CAKEBASE,Silver round — 14 in,,,,,,,,14,in,14 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-SILVER-15,PRD-BAG2-CAKEBASE,Silver round — 15 in,,,,,,,,15,in,15 in round (as listed),Laminated board,,,,Silver,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.
+VAR-BAG2-CAKEBASE-WHITE-SQUARE-8,PRD-BAG2-CAKEBASE,White square — 8 in,,,,8,8,,in,,,8 in square (as listed),Laminated board,,,,White,,,,,10 Pieces,,TRUE,Size can vary by about 0.25 to 0.3 inch per source note.

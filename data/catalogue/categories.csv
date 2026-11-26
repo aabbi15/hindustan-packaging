@@ -1,0 +1,38 @@
+category_id,name,slug,parent_category_id,description,display_order,is_active
+CAT-FOOD,Food Packaging,food-packaging,,"Boxes, bowls, trays and containers for food businesses.",1,TRUE
+SUB-BAKERY,Bakery & Desserts,bakery-desserts,CAT-FOOD,"Cake, pastry and muffin boxes, dessert tubs and specialty bakery boxes.",1,TRUE
+SUB-TAKEAWAY,Takeaway & Restaurant,takeaway-restaurant,CAT-FOOD,"Meal, lunch, burger and sandwich boxes, food pails and takeaway containers.",2,TRUE
+SUB-PIZZA,Pizza & Fast Food,pizza-fast-food,CAT-FOOD,"Pizza boxes by inch size, garlic-bread boxes and fast-food holders.",3,TRUE
+SUB-ASIAN,Asian & Specialty Food,asian-specialty-food,CAT-FOOD,"Noodle boxes, sushi tubes and other cuisine-specific formats.",4,TRUE
+SUB-BOWLS,"Bowls, Tubs & Containers",bowls-tubs-containers,CAT-FOOD,"Salad bowls, paper bowls, kraft tubs, Snapit containers and sauce cups.",5,TRUE
+SUB-TRAYS,Trays & Food Holders,trays-food-holders,CAT-FOOD,"Paper trays, boats, plates, meal holders and serving trays.",6,TRUE
+CAT-CUPS,Cups & Beverage Packaging,cups-beverage-packaging,,Cups and accessories for hot and cold drinks.,2,TRUE
+SUB-PAPER-CUPS,Paper Cups,paper-cups,CAT-CUPS,"Single-wall, double-wall and ripple-wall cups for hot and cold drinks.",1,TRUE
+SUB-CUP-LIDS,Cup Lids,cup-lids,CAT-CUPS,Lids by diameter and material with explicit cup compatibility.,2,TRUE
+SUB-SLEEVES,Coffee Sleeves,coffee-sleeves,CAT-CUPS,Cup sleeves grouped by fit and material.,3,TRUE
+SUB-CARRIERS,Cup Carriers & Holders,cup-carriers-holders,CAT-CUPS,"Single, double and multi-cup carriers and holders.",4,TRUE
+CAT-BAGS,Paper Bags & Pouches,paper-bags-pouches,,Carry bags and food pouches.,3,TRUE
+SUB-SHOPPING-BAGS,Shopping Bags,shopping-bags,CAT-BAGS,Handled retail paper bags.,1,TRUE
+SUB-SOS-BAGS,SOS & Flat Bags,sos-flat-bags,CAT-BAGS,Self-opening square-bottom and flat paper bags.,2,TRUE
+SUB-TAKEAWAY-BAGS,Takeaway Bags,takeaway-bags,CAT-BAGS,Food takeaway bags with and without handles.,3,TRUE
+SUB-POUCHES,Paper Pouches,paper-pouches,CAT-BAGS,"Sandwich, burger, fries, snack and cutlery pouches.",4,TRUE
+CAT-ESSENTIALS,Food Service Essentials,food-service-essentials,,Consumables and supporting items for food service.,4,TRUE
+SUB-STRAWS,Paper Straws,paper-straws,CAT-ESSENTIALS,"Paper straws by diameter, length and wrap.",1,TRUE
+SUB-BUTTER-PAPER,Butter & Greaseproof Paper,butter-greaseproof-paper,CAT-ESSENTIALS,Butter paper and greaseproof sheets by size and GSM.,2,TRUE
+SUB-WRAPPING,Food Wrapping,food-wrapping,CAT-ESSENTIALS,Printed and unprinted wrapping sheets and liners.,3,TRUE
+SUB-LABELS,Labels & Stickers,labels-stickers,CAT-ESSENTIALS,"Paper labels, stickers and tags.",4,TRUE
+SUB-SERVICE-ACCESSORIES,Service Accessories,service-accessories,CAT-ESSENTIALS,"Sample kits, paper tape and other supporting items.",5,TRUE
+CAT-SHIPPING,Shipping & Corrugated Boxes,shipping-corrugated-boxes,,"Boxes for dispatch, e-commerce, logistics and moving.",5,TRUE
+SUB-ECOMMERCE,E-commerce & Courier Boxes,ecommerce-courier-boxes,CAT-SHIPPING,"Mailer boxes, shipping cartons and e-commerce cartons.",1,TRUE
+SUB-BOX-STYLES,Standard Box Styles,standard-box-styles,CAT-SHIPPING,"RSC, HSC, FOL, telescope, folder, self-locking and die-cut styles.",2,TRUE
+SUB-HEAVY-DUTY,Heavy-Duty & Industrial Boxes,heavy-duty-industrial-boxes,CAT-SHIPPING,"Custom-size, heavy-duty, export and industrial dispatch cartons.",3,TRUE
+SUB-MOVING,Moving & Storage Boxes,moving-storage-boxes,CAT-SHIPPING,Moving and storage cartons.,4,TRUE
+SUB-PRINTED-BOXES,Printed Corrugated Boxes,printed-corrugated-boxes,CAT-SHIPPING,"Flexographic and offset printed boxes with logo, barcode and QR options.",5,TRUE
+CAT-INDUSTRIAL,Industrial & Retail Packaging,industrial-retail-packaging,,Protective and presentation packaging.,6,TRUE
+SUB-SHEETS-ROLLS,Corrugated Sheets & Rolls,corrugated-sheets-rolls,CAT-INDUSTRIAL,Multi-ply corrugated sheets and single-face rolls.,1,TRUE
+SUB-PARTITIONS,Partitions & Inserts,partitions-inserts,CAT-INDUSTRIAL,"Partitions, dividers, bottle partitions and protective inserts.",2,TRUE
+SUB-RETAIL-DISPLAY,Retail & Display,retail-display,CAT-INDUSTRIAL,"Shelf-ready packaging, retail display boxes and counter displays.",3,TRUE
+SUB-INDUSTRY-APPS,Industry Applications,industry-applications,CAT-INDUSTRIAL,Corrugated packaging by industry.,4,TRUE
+CAT-UNCLASSIFIED,Unclassified — needs review,unclassified,,Products that could not be mapped confidently. Not shown on the website.,99,FALSE
+SUB-UNCLASSIFIED,Unclassified — needs review,unclassified-review,CAT-UNCLASSIFIED,Products that could not be mapped confidently. Not shown on the website.,1,FALSE
+SUB-GIFT,Gift & Festive Boxes,gift-festive-boxes,CAT-INDUSTRIAL,"Hamper, favour, pillow and soap boxes and gift card envelopes.",5,TRUE

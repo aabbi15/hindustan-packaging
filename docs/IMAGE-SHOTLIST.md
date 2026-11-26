@@ -1,0 +1,93 @@
+# Photo shot list
+
+Active products with no photo yet. Generated from `src/generated/catalogue.json`. Photos in place are reference or supplier photos with rights `permission_pending`, so replacing them with our own is also on the list (see `docs/IMAGES.md`).
+
+
+## Cups & Beverage Packaging
+
+| Product | Shot to take |
+|---|---|
+| Paper Cup (`paper-cup`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a clean white/kraft paper cup shot (3/4 view, plain, no logo). |
+| Single Wall Paper Cup (`single-wall-paper-cup`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain single-wall paper cup shot, white or kraft, no branding. |
+| HIPS Cup Lid (`hips-cup-lid`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain HIPS dome/flat lid shot, alone and fitted on a cup. |
+| Fibrelock Sipper Cup Lid (`fibrelock-sipper-cup-lid`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a fibre sipper lid shot, top and 3/4 view, alone and fitted on a cup. |
+| Coffee Cup Sleeve (`coffee-cup-sleeve`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a plain kraft corrugated sleeve shot, flat and wrapped on a cup. |
+| Alfa 2-Cup Holder (`alfa-2-cup-holder`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a 2-cup holder shot, empty and with two cups. |
+| Eco Cup Holder (`eco-cup-holder`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission an eco/pulp-style cup holder shot, empty and holding cups. |
+| Royal Cup Holder with Insert (`royal-cup-holder-with-insert`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a cup holder with insert, showing the insert and cups loaded. |
+| Single / Double Cup Carrier (`single-double-cup-carrier`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a single and a double cup carrier shot, empty and loaded. |
+| Kraft Cup Holder (`kraft-cup-holder`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a kraft paper cup holder shot, empty and with cups. |
+| Coffee Cup Holder (`coffee-cup-holder`) | No beverage packaging in library (only bakery, gifting, burger/sandwich, butter paper, pouches); no cup/lid/sleeve/carrier photo exists. Commission a coffee cup holder shot, empty and holding two coffee cups. |
+
+## Food Packaging
+
+| Product | Shot to take |
+|---|---|
+| Paper Salad Bowl (`paper-salad-bowl`) | Commission: round kraft/white paper salad bowl, front 3/4 view, plain, with and without lid. |
+| Lid for Paper Salad Bowl (`lid-for-paper-salad-bowl`) | Commission: clear PET dome lid on its own plus fitted on a salad bowl. |
+| Paper Bowl (`paper-bowl`) | Commission: plain white and kraft paper bowls (soup/food), 3/4 view on white background. |
+| Lid for Paper Bowl (`lid-for-paper-bowl`) | Commission: flat/vented lid for paper bowl, alone and fitted. |
+| Rectangular Kraft Paper Container (`rectangular-kraft-paper-container`) | Commission: rectangular kraft paper container, open and stacked, plain. |
+| Square Kraft Paper Container (`square-kraft-paper-container`) | Commission: square kraft paper container, open and with lid. |
+| Clear Plastic Lid for Square Kraft Container (`clear-plastic-lid-for-square-kraft-container`) | Commission: clear plastic lid shown fitted on square kraft container. |
+| Harvest Bowl (`harvest-bowl`) | Commission: harvest/salad bowl, plain kraft with lid, 3/4 view. |
+| Rippled Paper Container with Lid (`rippled-paper-container-with-lid`) | Commission: rippled/ripple-wall paper container with lid. |
+| White Paper Container (`white-paper-container`) | Commission: plain white paper food container, open and lidded. |
+| White Paper Lid for Paper Container (`white-paper-lid-for-paper-container`) | Commission: white paper lid alone and fitted on container. |
+| Paper Ice Cream Cup (`paper-ice-cream-cup`) | Commission: paper ice cream cup (with and without lid/spoon), plain white and kraft. |
+| Paper Lunch Box (`paper-lunch-box`) | No lunch box photo; library has only bakery and burger/sandwich boxes. Commission a plain paper lunch box with and without window. |
+| Folded Takeaway Food Box (`folded-takeaway-food-box`) | No folded takeaway food box photo (burger-4/burgers-2 are branded mailer-box mockups, not takeaway boxes). Commission a plain folded food box shot. |
+| Round-Bottom Food Pail (`round-bottom-food-pail`) | No pail photo; commission a plain round-bottom food pail with lid. |
+| Square-Bottom Food Pail (`square-bottom-food-pail`) | No pail photo; commission a plain square-bottom food pail with lid. |
+| Cornstarch Compartment Meal Box with Lid (`cornstarch-compartment-meal-box-with-lid`) | No compartment meal box photo; commission a cornstarch compartment meal box with lid, closed and open. |
+| Noodle Box (`noodle-box`) | No noodle/oyster-pail box photo; commission a plain kraft noodle box with wire handle, closed and open. |
+| Roll Box (`roll-box`) | No roll box photo (Meraki/Smokin Curry designs); commission a printed roll box shot. |
+| Biryani Box (`biryani-box`) | No biryani box photo; commission a plain biryani box with lid, with food. |
+| Paper Snack Plate (`paper-snack-plate`) | No snack plate photo; commission a plain paper snack plate, top and angled view. |
+| Paper Tray (`paper-tray`) | No paper tray photo; commission a plain kraft tray, empty and with food. |
+| Paper Boat Tray (`paper-boat-tray`) | No boat tray photo; commission a plain kraft boat tray, empty and with food. |
+| Quattro Food Holder (`quattro-food-holder`) | No food holder photo; commission a plain Quattro holder shot with and without food. |
+| Araku Food Holder (`araku-food-holder`) | No food holder photo; commission a plain Araku holder shot with and without food. |
+
+## Paper Bags & Pouches
+
+| Product | Shot to take |
+|---|---|
+| D-Cut Paper Bag (`d-cut-paper-bag`) | No die-cut (D-cut) handle bag in library; commission a brown D-cut bag photo, 29x15x30 cm. |
+| Frankie Pouch (`frankie-pouch`) | No Frankie/roll wrap pouch in library; commission a paper pouch open at both ends holding a roll, 210x90x36 mm. (Newsprint wrap sheet in library is not a pouch.) |
+| French Fries Pouch (`french-fries-pouch`) | No fries pouch/scoop in library; commission a paper fries pouch filled with fries. |
+| Cutlery Pouch (`cutlery-pouch`) | No cutlery pouch/sleeve in library (zip-lock pouches are stand-up food pouches, not cutlery sleeves); commission a paper cutlery pouch with fork/spoon/napkin. |
+
+## Food Service Essentials
+
+| Product | Shot to take |
+|---|---|
+| Printed Sticker Sheet (`printed-sticker-sheet`) | No sticker photos; commission a printed sticker sheet with a few die-cut designs. |
+| Self-Adhesive Label Roll (`self-adhesive-label-roll`) | No label roll photos; commission a plain self-adhesive label roll with a few labels peeled. |
+| Thermal Label Roll (`thermal-label-roll`) | No thermal label photos; commission a white thermal label roll, ideally with a printed shipping label. |
+| Product Sample Kit (`product-sample-kit`) | No sample kit photos; commission a flat-lay of a small sample box with mini packaging pieces. |
+| Kraft Paper Tape (`kraft-paper-tape`) | No tape photos; commission a kraft paper tape roll, one on a box seam. |
+
+## Shipping & Corrugated Boxes
+
+| Product | Shot to take |
+|---|---|
+| Regular Slotted Container (RSC) (`regular-slotted-container-rsc`) | No RSC in library; commission a plain brown RSC with top flaps open/closed and taped seam. |
+| Half Slotted Container (HSC) (`half-slotted-container-hsc`) | No HSC in library; commission an open-top slotted box without top flaps. |
+| Full Overlap Slotted Box (FOL) (`full-overlap-slotted-box-fol`) | No FOL in library; commission a box with fully overlapping top flaps. |
+| Telescope Box (`telescope-box`) | No telescope (FTB/HTB) box in library; commission lid-over-base corrugated telescope box shot. |
+| Corrugated Folder Box (`corrugated-folder-box`) | No folder box (FPF/OPF) in library; commission a flat die-cut folder blank and assembled box. |
+| Heavy-Duty Industrial Corrugated Box (`heavy-duty-industrial-corrugated-box`) | No heavy-duty/double- or triple-wall box; commission a stacked heavy-duty RSC showing thick board edge. |
+| Export Corrugated Box (`export-corrugated-box`) | No export carton in library; commission a palletised export carton with shipping marks. |
+
+## Industrial & Retail Packaging
+
+| Product | Shot to take |
+|---|---|
+| Corrugated Sheet (`corrugated-sheet`) | No flat corrugated sheet photo in the library; commission a flat shot of a 3/5-ply board stack with the flute edge visible. |
+| Single-Face Corrugated Roll (`single-face-corrugated-roll`) | No roll photo; commission a shot of a single-face corrugated roll showing the fluted face and the open end. |
+| Bottle Partition (`bottle-partition`) | Weak match: jars, not bottles, and only a cross divider. Commission a bottle-cell grid partition holding bottles. |
+| Protective Corrugated Insert (`protective-corrugated-insert`) | Weak match. Commission a die-cut protective insert/tray shown alone and fitted in a carton. |
+| Shelf-Ready Packaging (`shelf-ready-packaging`) | No shelf-ready / tear-away retail tray in the library; commission a tray with a perforated front on a shelf. |
+| Retail Display Box (`retail-display-box`) | The gift, hamper and pillow boxes are not display boxes; commission a printed display-front or tuck-top display box. |
+| Counter Display Unit (`counter-display-unit`) | No counter display or PDQ unit photos; commission a corrugated counter unit holding product. |
