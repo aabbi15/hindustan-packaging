@@ -304,7 +304,7 @@ function QuoteFormInner({
     return FIELD_LABELS[key] ?? key;
   }
 
-  const section = (n: Step) => cn(n === step ? "block" : "hidden lg:block");
+  const section = (n: Step) => cn(n === step ? "step-in block lg:animate-none" : "hidden lg:block");
   const stepHeading = (n: Step) => (
     <h2
       id={`quote-step-${n}`}
@@ -355,7 +355,7 @@ function QuoteFormInner({
                 <li
                   key={n}
                   aria-current={n === step ? "step" : undefined}
-                  className={cn("h-1.5 rounded-full", n <= step ? "bg-ink" : "bg-rule")}
+                  className={cn("h-1.5 rounded-full transition-colors duration-300 ease-out-strong", n <= step ? "bg-ink" : "bg-rule")}
                 >
                   <span className="sr-only">
                     Step {n}: {STEP_TITLES[n]}
@@ -372,7 +372,7 @@ function QuoteFormInner({
             <div
               ref={summaryRef}
               tabIndex={-1}
-              className="rounded-card border-2 border-cut bg-board p-4 focus-visible:outline-offset-4"
+              className="fade-in rounded-card border-2 border-cut bg-board p-4 focus-visible:outline-offset-4"
             >
               <h2 className="flex items-start gap-2 font-subheading text-h3 text-cut">
                 <CircleAlert aria-hidden className="mt-0.5 h-5 w-5 shrink-0" />

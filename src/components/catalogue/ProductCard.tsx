@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { cn } from "@/lib/cn";
 import { getCategoryById, productHref } from "@/lib/catalogue";
-import { illustrationKind } from "@/lib/catalogue-ui/illustration-kind";
 import { optionSummary } from "@/lib/catalogue-ui/format";
 import type { UiProduct } from "@/lib/catalogue-ui/types";
 import { ProductThumb } from "./ProductImage";
-import { IllustrationMat } from "./ProductIllustration";
+import { HomePhoto, isHomePhoto } from "@/components/home/HomePhoto";
 
-export function productIllustrationKind(product: Pick<UiProduct, "product_type" | "category" | "slug">) {
-  return illustrationKind(product.product_type, getCategoryById(product.category.subcategory_id)?.slug, product.slug);
+/** Photo of the product's category, shown only when a product has no photo of its own. */
+export function categoryPhotoKey(product: Pick<UiProduct, "category">) {
+  const slug = getCategoryById(product.category.category_id)?.slug;
+  return slug && isHomePhoto(slug) ? slug : null;
 }
 
 /** One card per product family (never per size). The title link is stretched over the whole card. */
@@ -26,13 +27,17 @@ export function ProductCard({
   const href = variantId ? `${productHref(product)}?v=${encodeURIComponent(variantId)}` : productHref(product);
 
   return (
-    <article className="relative flex h-full flex-col rounded-card border border-rule bg-board transition-colors duration-150 hover:border-ink has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-ink">
+    <article className="zoom-group relative flex h-full flex-col rounded-card border border-rule bg-board transition-colors duration-150 hover:border-ink has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-ink">
       <div className="p-1.5 sm:p-2">
         {product.media.length > 0 ? (
           <ProductThumb media={product.media} name={product.product_name} />
-        ) : (
-          <IllustrationMat kind={productIllustrationKind(product)} />
-        )}
+        ) : categoryPhotoKey(product) ? (
+          <HomePhoto
+            photo={categoryPhotoKey(product)!}
+            className="rounded-card"
+            sizes="(min-width: 1280px) 22vw, (min-width: 768px) 30vw, 46vw"
+          />
+        ) : null}
       </div>
       <div className="flex flex-1 flex-col gap-1.5 px-3 pt-2 pb-4 sm:px-4">
         <h3 className="font-subheading text-base leading-snug sm:text-lg">

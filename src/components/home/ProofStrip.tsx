@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 import { getCategoryTree } from "@/lib/catalogue";
 
 /**
@@ -26,13 +27,13 @@ export function ProofStrip() {
     },
   ];
   return (
-    <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
+    <Reveal as="ul" mode="stagger" className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
       {items.map((item) => (
         <li key={item.title} className="border-l-[1.5px] border-ink pl-4">
           <h3 className="font-subheading text-lg">{item.title}</h3>
           <p className="mt-1 text-[0.9375rem] text-slate">{item.body}</p>
         </li>
       ))}
-    </ul>
+    </Reveal>
   );
 }

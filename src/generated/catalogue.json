@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-23T11:45:06.487Z",
+  "generated_at": "2026-11-26T19:24:21.498Z",
   "counts": {
     "categories": 6,
     "subcategories": 29,
     "product_families": 123,
     "variants": 440,
     "supplier_offers": 390,
-    "media": 253,
+    "media": 312,
     "source_records": 552,
     "unresolved_source_records": 11
   },
@@ -913,7 +913,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-cup-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CUP-PAPER",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/paper-cups/paper-cup_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Cup, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CUP-SW",
@@ -1292,7 +1303,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-single-wall-paper-cup-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CUP-SW",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/paper-cups/single-wall-paper-cup_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Single Wall Paper Cup, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CUP-DW",
@@ -3185,7 +3207,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-hips-cup-lid-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-HIPS",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-lids/hips-cup-lid_01.jpg",
+          "media_role": "primary",
+          "alt_text": "HIPS Cup Lid, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LID-PAPERLOCK",
@@ -3444,7 +3477,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-fibrelock-sipper-cup-lid-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-FIBRELOCK",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-lids/fibrelock-sipper-cup-lid_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Fibrelock Sipper Cup Lid, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-SLEEVE",
@@ -3466,7 +3510,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-coffee-cup-sleeve-01",
+          "owner_type": "product",
+          "owner_id": "PRD-SLEEVE",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/coffee-sleeves/coffee-cup-sleeve_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Coffee Cup Sleeve, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-ALFA",
@@ -3534,7 +3589,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-alfa-2-cup-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-ALFA",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/alfa-2-cup-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Alfa 2-Cup Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-ECO",
@@ -3647,7 +3713,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-eco-cup-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-ECO",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/eco-cup-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Eco Cup Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-ROYAL",
@@ -3940,7 +4017,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-royal-cup-holder-with-insert-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-ROYAL",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/royal-cup-holder-with-insert_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Royal Cup Holder with Insert, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CARRIER-CUP",
@@ -4043,7 +4131,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-single-double-cup-carrier-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CARRIER-CUP",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/single-double-cup-carrier_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Single / Double Cup Carrier, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-KRAFT",
@@ -4186,7 +4285,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-kraft-cup-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-KRAFT",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/kraft-cup-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Kraft Cup Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-COFFEE",
@@ -4289,7 +4399,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-coffee-cup-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-COFFEE",
+          "media_url_or_path": "/images/products/cups-beverage-packaging/cup-carriers-holders/coffee-cup-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Coffee Cup Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOWL-SALAD",
@@ -4891,7 +5012,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-salad-bowl-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOWL-SALAD",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/paper-salad-bowl_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Salad Bowl, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LID-SALAD",
@@ -4956,7 +5088,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-lid-for-paper-salad-bowl-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-SALAD",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/lid-for-paper-salad-bowl_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Lid for Paper Salad Bowl, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOWL-PAPER",
@@ -5159,7 +5302,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-bowl-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOWL-PAPER",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/paper-bowl_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Bowl, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LID-BOWL",
@@ -5224,7 +5378,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-lid-for-paper-bowl-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-BOWL",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/lid-for-paper-bowl_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Lid for Paper Bowl, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOWL-ONESTOP",
@@ -6795,7 +6960,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-rectangular-kraft-paper-container-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CONT-KRAFT-RECT",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/rectangular-kraft-paper-container_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Rectangular Kraft Paper Container, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CONT-KRAFT-SQUARE",
@@ -7000,7 +7176,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-square-kraft-paper-container-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CONT-KRAFT-SQUARE",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/square-kraft-paper-container_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Square Kraft Paper Container, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LID-SQUARE-CONT",
@@ -7145,7 +7332,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-clear-plastic-lid-for-square-kraft-container-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-SQUARE-CONT",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/clear-plastic-lid-for-square-kraft-container_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Clear Plastic Lid for Square Kraft Container, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOWL-HARVEST",
@@ -7254,7 +7452,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-harvest-bowl-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOWL-HARVEST",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/harvest-bowl_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Harvest Bowl, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CONT-RIPPLE",
@@ -7363,7 +7572,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-rippled-paper-container-with-lid-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CONT-RIPPLE",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/rippled-paper-container-with-lid_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Rippled Paper Container with Lid, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CONT-WHITE",
@@ -7523,7 +7743,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-white-paper-container-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CONT-WHITE",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/white-paper-container_01.jpg",
+          "media_role": "primary",
+          "alt_text": "White Paper Container, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LID-WHITE-CONT",
@@ -7588,7 +7819,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-white-paper-lid-for-paper-container-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LID-WHITE-CONT",
+          "media_url_or_path": "/images/products/food-packaging/bowls-tubs-containers/white-paper-lid-for-paper-container_01.jpg",
+          "media_role": "primary",
+          "alt_text": "White Paper Lid for Paper Container, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-SAUCE-CUP",
@@ -7839,7 +8081,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-ice-cream-cup-01",
+          "owner_type": "product",
+          "owner_id": "PRD-ICECREAM-CUP",
+          "media_url_or_path": "/images/products/food-packaging/bakery-desserts/paper-ice-cream-cup_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Ice Cream Cup, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CAKE-BOX",
@@ -9212,7 +9465,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-lunch-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LUNCH-BOX",
+          "media_url_or_path": "/images/products/food-packaging/takeaway-restaurant/paper-lunch-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Lunch Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-FOOD-BOX-FOLDED",
@@ -9603,7 +9867,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-folded-takeaway-food-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-FOOD-BOX-FOLDED",
+          "media_url_or_path": "/images/products/food-packaging/takeaway-restaurant/folded-takeaway-food-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Folded Takeaway Food Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-FOOD-BOX",
@@ -10225,7 +10500,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-round-bottom-food-pail-01",
+          "owner_type": "product",
+          "owner_id": "PRD-PAIL-ROUND",
+          "media_url_or_path": "/images/products/food-packaging/takeaway-restaurant/round-bottom-food-pail_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Round-Bottom Food Pail, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-PAIL-SQUARE",
@@ -10386,7 +10672,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-square-bottom-food-pail-01",
+          "owner_type": "product",
+          "owner_id": "PRD-PAIL-SQUARE",
+          "media_url_or_path": "/images/products/food-packaging/takeaway-restaurant/square-bottom-food-pail_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Square-Bottom Food Pail, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BURGER-BOX",
@@ -11357,7 +11654,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-cornstarch-compartment-meal-box-with-lid-01",
+          "owner_type": "product",
+          "owner_id": "PRD-MEAL-BOX-CORNSTARCH",
+          "media_url_or_path": "/images/products/food-packaging/takeaway-restaurant/cornstarch-compartment-meal-box-with-lid_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Cornstarch Compartment Meal Box with Lid, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-PIZZA-BOX",
@@ -12711,7 +13019,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-noodle-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-NOODLE-BOX",
+          "media_url_or_path": "/images/products/food-packaging/asian-specialty-food/noodle-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Noodle Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-SUSHI-TUBE",
@@ -12890,7 +13209,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-roll-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-ROLL-BOX",
+          "media_url_or_path": "/images/products/food-packaging/asian-specialty-food/roll-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Roll Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BIRYANI-BOX",
@@ -12958,7 +13288,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-biryani-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BIRYANI-BOX",
+          "media_url_or_path": "/images/products/food-packaging/asian-specialty-food/biryani-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Biryani Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-SNACK-PLATE",
@@ -13282,7 +13623,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-snack-plate-01",
+          "owner_type": "product",
+          "owner_id": "PRD-SNACK-PLATE",
+          "media_url_or_path": "/images/products/food-packaging/trays-food-holders/paper-snack-plate_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Snack Plate, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-PAPER-TRAY",
@@ -13477,7 +13829,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-tray-01",
+          "owner_type": "product",
+          "owner_id": "PRD-PAPER-TRAY",
+          "media_url_or_path": "/images/products/food-packaging/trays-food-holders/paper-tray_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Tray, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOAT-TRAY",
@@ -13662,7 +14025,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-paper-boat-tray-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOAT-TRAY",
+          "media_url_or_path": "/images/products/food-packaging/trays-food-holders/paper-boat-tray_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Paper Boat Tray, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-QUATTRO",
@@ -13725,7 +14099,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-quattro-food-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-QUATTRO",
+          "media_url_or_path": "/images/products/food-packaging/trays-food-holders/quattro-food-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Quattro Food Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-HOLDER-ARAKU",
@@ -13788,7 +14173,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-araku-food-holder-01",
+          "owner_type": "product",
+          "owner_id": "PRD-HOLDER-ARAKU",
+          "media_url_or_path": "/images/products/food-packaging/trays-food-holders/araku-food-holder_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Araku Food Holder, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BAG-ASTRO-HANDLE",
@@ -15155,7 +15551,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-d-cut-paper-bag-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BAG-DCUT",
+          "media_url_or_path": "/images/products/paper-bags-pouches/shopping-bags/d-cut-paper-bag_01.jpg",
+          "media_role": "primary",
+          "alt_text": "D-Cut Paper Bag, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BAG-NR",
@@ -16305,7 +16712,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-frankie-pouch-01",
+          "owner_type": "product",
+          "owner_id": "PRD-POUCH-FRANKIE",
+          "media_url_or_path": "/images/products/paper-bags-pouches/paper-pouches/frankie-pouch_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Frankie Pouch, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-POUCH-FRIES",
@@ -16373,7 +16791,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-french-fries-pouch-01",
+          "owner_type": "product",
+          "owner_id": "PRD-POUCH-FRIES",
+          "media_url_or_path": "/images/products/paper-bags-pouches/paper-pouches/french-fries-pouch_01.jpg",
+          "media_role": "primary",
+          "alt_text": "French Fries Pouch, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-POUCH-CUTLERY",
@@ -16436,7 +16865,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-cutlery-pouch-01",
+          "owner_type": "product",
+          "owner_id": "PRD-POUCH-CUTLERY",
+          "media_url_or_path": "/images/products/paper-bags-pouches/paper-pouches/cutlery-pouch_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Cutlery Pouch, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-STRAW",
@@ -18339,7 +18779,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-printed-sticker-sheet-01",
+          "owner_type": "product",
+          "owner_id": "PRD-STICKER-SHEET",
+          "media_url_or_path": "/images/products/food-service-essentials/labels-stickers/printed-sticker-sheet_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Printed Sticker Sheet, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-LABEL-ROLL",
@@ -18494,7 +18945,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-self-adhesive-label-roll-01",
+          "owner_type": "product",
+          "owner_id": "PRD-LABEL-ROLL",
+          "media_url_or_path": "/images/products/food-service-essentials/labels-stickers/self-adhesive-label-roll_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Self-Adhesive Label Roll, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-THERMAL-LABEL",
@@ -18561,7 +19023,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-thermal-label-roll-01",
+          "owner_type": "product",
+          "owner_id": "PRD-THERMAL-LABEL",
+          "media_url_or_path": "/images/products/food-service-essentials/labels-stickers/thermal-label-roll_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Thermal Label Roll, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-GIFT-TAG",
@@ -19153,7 +19626,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-product-sample-kit-01",
+          "owner_type": "product",
+          "owner_id": "PRD-SAMPLE-KIT",
+          "media_url_or_path": "/images/products/food-service-essentials/service-accessories/product-sample-kit_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Product Sample Kit, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-PAPER-TAPE",
@@ -19218,7 +19702,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-kraft-paper-tape-01",
+          "owner_type": "product",
+          "owner_id": "PRD-PAPER-TAPE",
+          "media_url_or_path": "/images/products/food-service-essentials/service-accessories/kraft-paper-tape_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Kraft Paper Tape, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-MAILER-BOX",
@@ -19412,7 +19907,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-regular-slotted-container-rsc-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-RSC",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/standard-box-styles/regular-slotted-container-rsc_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Regular Slotted Container (RSC), unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-HSC",
@@ -19434,7 +19940,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-half-slotted-container-hsc-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-HSC",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/standard-box-styles/half-slotted-container-hsc_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Half Slotted Container (HSC), unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-FOL",
@@ -19458,7 +19975,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-full-overlap-slotted-box-fol-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-FOL",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/standard-box-styles/full-overlap-slotted-box-fol_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Full Overlap Slotted Box (FOL), unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-TELESCOPE",
@@ -19561,7 +20089,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-telescope-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-TELESCOPE",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/standard-box-styles/telescope-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Telescope Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-FOLDER",
@@ -19664,7 +20203,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-corrugated-folder-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-FOLDER",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/standard-box-styles/corrugated-folder-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Corrugated Folder Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-SELF-LOCKING",
@@ -20041,7 +20591,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-heavy-duty-industrial-corrugated-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-HEAVY-DUTY",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/heavy-duty-industrial-boxes/heavy-duty-industrial-corrugated-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Heavy-Duty Industrial Corrugated Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-EXPORT",
@@ -20063,7 +20624,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-export-corrugated-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOX-EXPORT",
+          "media_url_or_path": "/images/products/shipping-corrugated-boxes/heavy-duty-industrial-boxes/export-corrugated-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Export Corrugated Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-BOX-PRINTED",
@@ -20311,7 +20883,18 @@
           ]
         }
       ],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-corrugated-sheet-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CORR-SHEET",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/corrugated-sheets-rolls/corrugated-sheet_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Corrugated Sheet, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CORR-ROLL",
@@ -20333,7 +20916,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-single-face-corrugated-roll-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CORR-ROLL",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/corrugated-sheets-rolls/single-face-corrugated-roll_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Single-Face Corrugated Roll, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-PARTITION",
@@ -20388,7 +20982,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-bottle-partition-01",
+          "owner_type": "product",
+          "owner_id": "PRD-BOTTLE-PARTITION",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/partitions-inserts/bottle-partition_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Bottle Partition, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-INSERT",
@@ -20410,7 +21015,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-protective-corrugated-insert-01",
+          "owner_type": "product",
+          "owner_id": "PRD-INSERT",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/partitions-inserts/protective-corrugated-insert_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Protective Corrugated Insert, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-SRP",
@@ -20432,7 +21048,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-shelf-ready-packaging-01",
+          "owner_type": "product",
+          "owner_id": "PRD-SRP",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/retail-display/shelf-ready-packaging_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Shelf-Ready Packaging, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-DISPLAY-BOX",
@@ -20454,7 +21081,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-retail-display-box-01",
+          "owner_type": "product",
+          "owner_id": "PRD-DISPLAY-BOX",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/retail-display/retail-display-box_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Retail Display Box, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-CDU",
@@ -20476,7 +21114,18 @@
       "source_confidence": "source_stated",
       "related_product_ids": [],
       "variants": [],
-      "media": []
+      "media": [
+        {
+          "media_id": "MED-counter-display-unit-01",
+          "owner_type": "product",
+          "owner_id": "PRD-CDU",
+          "media_url_or_path": "/images/products/industrial-retail-packaging/retail-display/counter-display-unit_01.jpg",
+          "media_role": "primary",
+          "alt_text": "Counter Display Unit, unbranded studio product photo, 3/4 view on a plain light background",
+          "source": "Generated studio product photo (illustrative; unbranded)",
+          "rights_status": "owned"
+        }
+      ]
     },
     {
       "product_id": "PRD-INDUSTRY",

@@ -221,7 +221,7 @@ Rules, from `frontend-design`:
 - **Radius:** the radius follows the element's role, so it is not the same everywhere. The logo's sharp architectural corners set the tone. Buttons and controls get 2 px, cards and images 4 px, and tables, the dieline and the logo get 0.
 - **Elevation:** flat, like the logo. Cards sit on `board` against `bone` with a 1 px `rule` border. Only the sticky header, the mobile action bar, drawers and dialogs get a shadow, because they float above content.
 - **Icons:** one SVG set (Lucide, 1.5 px stroke) sized 20 or 24 px. No emoji as icons. Decorative icons get `aria-hidden`.
-- **Imagery:** use real photography of the plant, machines, stacked dispatch and the actual products. Shoot products on a neutral bone-toned sweep from the same three-quarter angle with soft daylight, so grids look consistent. Never use stock "eco leaves" imagery. Use AVIF/WebP through `next/image` with `sizes` set.
+- **Imagery:** use real photography of the plant, machines, stacked dispatch and the actual products. Shoot products from the same three-quarter angle with soft daylight so grids look consistent. Product photos use a light sweep. Landing and category photos use a muted sage backdrop (`public/images/home/`, built by `scripts/prepare-home-photos.mjs`) so kraft and white packaging stands apart from the bone page and white cards. Never use flat illustrations in place of a photo. Never use stock "eco leaves" imagery. Use AVIF/WebP through `next/image` with `sizes` set.
 
 ### 5.6 Defaults we considered and rejected
 
@@ -241,8 +241,15 @@ The brand's bone-and-near-black base is close to looks that `frontend-design` li
 
 - There is one orchestrated moment. On first load, the hero dieline's cut and crease lines draw in over about 700 ms. The flat board then folds into the isometric carton from the logo over about 500 ms, and the lime tape strip slides across the top seam. Under `prefers-reduced-motion`, the folded box and the flat dieline render side by side with no animation.
 - All other motion responds to the user. Mega menu, drawers and accordions run 150–220 ms with ease-out, and exits are faster than entrances. The dieline redraws as dimensions change, and the enquiry-list badge pulses once when an item is added.
-- No scroll-triggered fade-ins on sections, and no hover lift on every card.
-- Animate only `transform` and `opacity`.
+- The feel is Apple and Google: calm, short, ease-out, never bouncy. Use the tokens in `globals.css` (`--ease-out-strong`, `--ease-in-out-strong`, `--ease-drawer`) and never the built-in CSS easings.
+- Restrained entrances are allowed, because they help the page feel built rather than dumped:
+  - Hero text rises in with a 80 ms stagger (`enter` utility), and the hero photo settles from 1.05 to 1. Never hide or fade the LCP image.
+  - Below the fold, sections and grids fade up once, 16 px and about 640 ms, through `<Reveal>` (`src/components/ui/Reveal.tsx`). Grid items stagger 70 ms apart, capped at five.
+  - The dashed fold line in the ordering steps draws in across the list, like a crease.
+- Interaction: buttons press to 0.97, photos zoom to 1.03 on hover (real pointers only), the header gains a soft shadow after 48 px of scroll, and the mega menu, mobile menu and filter sheet animate in and out (exit faster than entrance).
+- Still not allowed: hover lift, card shadows, parallax, looping or decorative motion, and any entrance on content that is already on screen when the page is reached by keyboard or anchor.
+- Animate only `transform` and `opacity` (plus `clip-path` for the fold line). Never `transition: all`.
+- Under `prefers-reduced-motion` and with JavaScript off, nothing is left hidden and nothing travels.
 
 ---
 

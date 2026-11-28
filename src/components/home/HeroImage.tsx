@@ -43,7 +43,7 @@ export function HeroImage({ className }: { className?: string }) {
         <source media="(min-width: 768px)" srcSet={wide} />
         {/* Alt text is passed through `img` above. */}
         {/* eslint-disable-next-line jsx-a11y/alt-text */}
-        <img {...img} srcSet={tall} className="block h-full w-full object-cover object-center" />
+        <img {...img} srcSet={tall} className="settle block h-full w-full object-cover object-center" />
       </picture>
     </div>
   );

@@ -29,6 +29,10 @@
   --text-h3--line-height: 1.25;
 
   --ease-out-quick: cubic-bezier(0.2, 0.8, 0.2, 1);
+  /* Motion curves (see docs/DESIGN.md §5.7). Built-in CSS easings are too weak for UI. */
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out-strong: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 @layer base {
@@ -122,4 +126,229 @@
 
 @utility pb-safe {
   padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* ------------------------------------------------------------------ */
+/* Motion. Calm, transform + opacity only, ease-out. See DESIGN.md 5.7. */
+/* ------------------------------------------------------------------ */
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes badge-pop {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.4;
+  }
+  60% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes check-in {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes header-shadow {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Page-load entrance for above-the-fold text. Stagger with style={{ "--i": n }}. */
+@utility enter {
+  animation: enter 560ms var(--ease-out-strong) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
+/* The hero photo settles in place. Transform only, so it never delays LCP. */
+@utility settle {
+  animation: settle 1200ms var(--ease-out-strong) both;
+}
+
+/* Mobile quote steps swap in place; desktop shows all steps, so it opts out with lg:animate-none. */
+@utility step-in {
+  animation: enter 300ms var(--ease-out-strong) both;
+}
+
+/* Opacity only, for content that takes focus (error summary) and must not shift. */
+@utility fade-in {
+  animation: fade-in 200ms var(--ease-out-strong) both;
+}
+
+@utility menu-in {
+  animation: menu-in 180ms var(--ease-out-strong) both;
+  transform-origin: top;
+}
+
+@utility badge-pop {
+  animation: badge-pop 320ms var(--ease-out-strong) both;
+}
+
+@utility check-in {
+  animation: check-in 180ms var(--ease-out-strong) both;
+}
+
+/* Scroll reveal. <Reveal> flips data-shown once, the first time the block is in view. */
+[data-reveal] {
+  transition:
+    opacity 640ms var(--ease-out-strong),
+    transform 640ms var(--ease-out-strong);
+}
+[data-reveal="block"]:not([data-shown]) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+[data-reveal="stagger"] > * {
+  transition:
+    opacity 640ms var(--ease-out-strong),
+    transform 640ms var(--ease-out-strong);
+}
+[data-reveal="stagger"]:not([data-shown]) > * {
+  opacity: 0;
+  transform: translateY(16px);
+}
+[data-reveal="stagger"] > :nth-child(2) { transition-delay: 70ms; }
+[data-reveal="stagger"] > :nth-child(3) { transition-delay: 140ms; }
+[data-reveal="stagger"] > :nth-child(4) { transition-delay: 210ms; }
+[data-reveal="stagger"] > :nth-child(5) { transition-delay: 280ms; }
+[data-reveal="stagger"] > :nth-child(n + 6) { transition-delay: 350ms; }
+
+/* The dashed fold line in the ordering steps draws in when its list is revealed (clip-path: no layout, no distortion). */
+[data-reveal] > .fold-line {
+  transition:
+    opacity 640ms var(--ease-out-strong),
+    transform 640ms var(--ease-out-strong),
+    clip-path 900ms var(--ease-in-out-strong) 150ms;
+}
+[data-reveal]:not([data-shown]) .fold-line {
+  clip-path: inset(0 0 100% 0);
+}
+@media (min-width: 1024px) {
+  [data-reveal]:not([data-shown]) .fold-line.fold-line-h {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+/* Photos zoom a hair on hover. Gated to real pointers; touch fires false hovers. */
+.zoom-group img {
+  transition: transform 500ms var(--ease-out-strong);
+}
+@media (hover: hover) and (pointer: fine) {
+  .zoom-group:hover img {
+    transform: scale(1.03);
+  }
+}
+
+/* Sticky header: a soft shadow fades in over the first 48px of scroll (no JS; skipped where unsupported). */
+.header-shadow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 10px 24px -18px rgb(14 14 14 / 0.45);
+}
+@supports (animation-timeline: scroll()) {
+  .header-shadow::after {
+    animation: header-shadow linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 48px;
+  }
+}
+
+/* Dialogs animate in and out. Exit is faster than entrance: the closed state carries the exit timing. */
+.sheet-bottom,
+.sheet-fade {
+  transition:
+    transform 180ms var(--ease-out-strong),
+    opacity 180ms var(--ease-out-strong),
+    overlay 180ms allow-discrete,
+    display 180ms allow-discrete;
+  opacity: 0;
+}
+.sheet-bottom {
+  transform: translateY(100%);
+  opacity: 1; /* a bottom sheet slides; it does not fade */
+}
+.sheet-fade {
+  transform: translateY(-8px);
+}
+.sheet-bottom[open],
+.sheet-fade[open] {
+  opacity: 1;
+  transform: none;
+  transition-duration: 300ms;
+  transition-timing-function: var(--ease-drawer);
+}
+.sheet-bottom::backdrop,
+.sheet-fade::backdrop {
+  opacity: 0;
+  transition:
+    opacity 180ms var(--ease-out-strong),
+    overlay 180ms allow-discrete,
+    display 180ms allow-discrete;
+}
+.sheet-bottom[open]::backdrop,
+.sheet-fade[open]::backdrop {
+  opacity: 1;
+  transition-duration: 300ms;
+}
+@starting-style {
+  .sheet-bottom[open] {
+    transform: translateY(100%);
+  }
+  .sheet-fade[open] {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  .sheet-bottom[open]::backdrop,
+  .sheet-fade[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* Reduced motion means gentler, not broken: nothing is left hidden and nothing travels.
+   Without JavaScript nothing can flip data-shown, so show everything as is. */
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  [data-reveal="block"]:not([data-shown]),
+  [data-reveal="stagger"]:not([data-shown]) > * {
+    opacity: 1;
+    transform: none;
+  }
+  [data-reveal]:not([data-shown]) .fold-line,
+  [data-reveal]:not([data-shown]) .fold-line.fold-line-h {
+    clip-path: none;
+  }
 }

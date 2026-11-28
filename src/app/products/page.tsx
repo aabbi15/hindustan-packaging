@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { IllustrationMat } from "@/components/catalogue/ProductIllustration";
+import { HomePhoto, isHomePhoto } from "@/components/home/HomePhoto";
 import { ButtonLink } from "@/components/ui/Button";
 import { Breadcrumbs, Container, PageHeader } from "@/components/ui/primitives";
 import {
@@ -11,7 +11,6 @@ import {
   subcategoryHref,
 } from "@/lib/catalogue";
 import { plural } from "@/lib/catalogue-ui/format";
-import { categoryIllustrationKind } from "@/lib/catalogue-ui/illustration-kind";
 
 export const metadata: Metadata = {
   title: "Products",
@@ -36,7 +35,14 @@ export default function ProductsPage() {
           const total = getProductsInCategory(category.category_id).length;
           return (
             <li key={category.category_id} className="flex flex-col rounded-card border border-rule bg-board p-3 sm:p-4">
-              <IllustrationMat kind={categoryIllustrationKind(category.category_id)} ratio="aspect-[16/9]" />
+              {isHomePhoto(category.slug) ? (
+                <HomePhoto
+                  photo={category.slug}
+                  ratio="aspect-[16/9]"
+                  className="rounded-card"
+                  sizes="(min-width: 1280px) 30vw, (min-width: 768px) 46vw, 92vw"
+                />
+              ) : null}
               <div className="flex flex-1 flex-col px-1 pt-4 pb-1">
                 <h2 className="font-heading text-h3">
                   <Link href={categoryHref(category)} className="link">

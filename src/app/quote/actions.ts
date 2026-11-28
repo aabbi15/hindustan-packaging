@@ -4,6 +4,7 @@ import { randomInt } from "node:crypto";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getProductById } from "@/lib/catalogue";
+import { deliverQuote, type QuoteArtwork, type QuoteItem, type QuotePayload } from "@/lib/quote-delivery";
 import {
   ARTWORK_MAX_BYTES,
   EMPTY_VALUES,
@@ -71,27 +72,6 @@ function text(formData: FormData, key: string, max = 5000): string {
   return typeof v === "string" ? v.slice(0, max).trim() : "";
 }
 
-type PayloadItem =
-  | {
-      kind: "catalogue";
-      productId: string;
-      productName: string;
-      variantId: string | null;
-      variantName: string | null;
-      quantity: number;
-    }
-  | {
-      kind: "custom_box";
-      style: string;
-      length: number | null;
-      width: number | null;
-      height: number | null;
-      unit: "mm" | "cm" | "inch";
-      ply: 3 | 5 | 7 | null;
-      printing: string | null;
-      quantity: number;
-    };
-
 function num(v: unknown): number | null {
   return typeof v === "number" && Number.isFinite(v) ? v : null;
 }
@@ -106,7 +86,7 @@ function str(v: unknown, max: number): string {
 }
 
 /** Never trusts names or shapes from the client: catalogue items are looked up by id, custom boxes are clamped. */
-function parseItems(raw: string, errors: Record<string, string>): PayloadItem[] {
+function parseItems(raw: string, errors: Record<string, string>): QuoteItem[] {
   let parsed: unknown;
   try {
     parsed = JSON.parse(raw);
@@ -122,7 +102,7 @@ function parseItems(raw: string, errors: Record<string, string>): PayloadItem[] 
     return [];
   }
 
-  const items: PayloadItem[] = [];
+  const items: QuoteItem[] = [];
   for (const entry of parsed as Record<string, unknown>[]) {
     if (!entry || typeof entry !== "object") {
       errors.items = "Something in your list couldn\u2019t be read. Remove it and add it again.";
@@ -197,9 +177,7 @@ function safeFilename(name: string) {
   return base.replace(/[^\w.\- ]+/g, "_").slice(-80) || "artwork";
 }
 
-type Artwork = { filename: string; contentType: string; size: number; contentBase64: string };
-
-async function readArtwork(file: File, errors: Record<string, string>): Promise<Artwork | null> {
+async function readArtwork(file: File, errors: Record<string, string>): Promise<QuoteArtwork | null> {
   const typeError = validateArtwork(file);
   if (typeError) {
     errors.artwork = typeError;
@@ -217,38 +195,6 @@ async function readArtwork(file: File, errors: Record<string, string>): Promise<
     size: buffer.length,
     contentBase64: buffer.toString("base64"),
   };
-}
-
-async function deliver(payload: Record<string, unknown>, artwork: Artwork | null) {
-  const url = process.env.QUOTE_WEBHOOK_URL;
-  if (!url) {
-    if (process.env.NODE_ENV === "production") {
-      // Fail loudly instead of silently dropping a lead.
-      console.error("[quote] QUOTE_WEBHOOK_URL is not set; quote request was not delivered.", payload.reference);
-      throw new Error("QUOTE_WEBHOOK_URL is not configured");
-    }
-    const artworkMeta = artwork
-      ? { filename: artwork.filename, contentType: artwork.contentType, size: artwork.size }
-      : null;
-    console.log(
-      "[quote] New quote request (QUOTE_WEBHOOK_URL not set, logging only)\n" +
-        JSON.stringify({ ...payload, artwork: artworkMeta }, null, 2),
-    );
-    return;
-  }
-
-  const secret = process.env.QUOTE_WEBHOOK_SECRET;
-  const res = await fetch(url, {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      ...(secret ? { "x-webhook-secret": secret } : {}),
-    },
-    body: JSON.stringify({ ...payload, artwork }),
-    signal: AbortSignal.timeout(10_000),
-    cache: "no-store",
-  });
-  if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -291,7 +237,7 @@ export async function submitQuote(_prev: QuoteActionState, formData: FormData): 
   const items = parseItems(text(formData, "items", 100_000), errors);
 
   const file = formData.get("artwork");
-  let artwork: Artwork | null = null;
+  let artwork: QuoteArtwork | null = null;
   // No file chosen arrives as an empty File, so zero bytes means "no artwork".
   if (file instanceof File && file.size > 0) {
     artwork = await readArtwork(file, errors);
@@ -300,10 +246,9 @@ export async function submitQuote(_prev: QuoteActionState, formData: FormData): 
   if (Object.keys(errors).length > 0) return { ok: false, errors };
 
   const reference = makeReference();
-  const payload = {
+  const payload: QuotePayload = {
     reference,
     submittedAt: new Date().toISOString(),
-    source: "website-quote-form",
     items,
     delivery: {
       city: values.city,
@@ -324,7 +269,7 @@ export async function submitQuote(_prev: QuoteActionState, formData: FormData): 
   };
 
   try {
-    await deliver(payload, artwork);
+    await deliverQuote(payload, artwork);
   } catch (error) {
     console.error("[quote] Delivery failed", reference, error);
     return {

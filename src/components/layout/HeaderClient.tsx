@@ -34,7 +34,10 @@ function EnquiryLink({ className }: { className?: string }) {
     >
       <ClipboardList aria-hidden className="h-6 w-6" />
       {count ? (
-        <span className="absolute right-0.5 top-0.5 min-w-5 rounded-full border border-ink bg-lime px-1 text-center text-xs font-bold leading-[1.15rem]">
+        <span
+          key={count}
+          className="badge-pop absolute right-0.5 top-0.5 min-w-5 rounded-full border border-ink bg-lime px-1 text-center text-xs font-bold leading-[1.15rem]"
+        >
           {count}
         </span>
       ) : null}
@@ -109,7 +112,7 @@ export function HeaderClient({ categories, phone }: { categories: NavCategory[];
                 )}
               >
                 Products
-                <ChevronDown aria-hidden className={cn("h-4 w-4 transition-transform duration-150", megaOpen && "rotate-180")} />
+                <ChevronDown aria-hidden className={cn("h-4 w-4 transition-transform duration-200 ease-out-strong", megaOpen && "rotate-180")} />
               </button>
             </li>
             {PRIMARY_LINKS.map((l) => (
@@ -155,7 +158,7 @@ export function HeaderClient({ categories, phone }: { categories: NavCategory[];
         <div
           id={megaId}
           ref={megaRef}
-          className="absolute inset-x-0 top-full hidden border-b border-rule bg-board shadow-[0_12px_24px_-12px_rgb(14_14_14/0.25)] lg:block"
+          className="menu-in absolute inset-x-0 top-full hidden border-b border-rule bg-board shadow-[0_12px_24px_-12px_rgb(14_14_14/0.25)] lg:block"
         >
           <div className="mx-auto grid max-w-[1280px] grid-cols-3 gap-x-8 gap-y-8 px-8 py-8">
             {categories.map((c) => (
@@ -206,7 +209,7 @@ function MobileDrawer({
     <dialog
       ref={ref}
       aria-label="Menu"
-      className="m-0 h-dvh max-h-none w-full max-w-none bg-bone p-0 text-ink backdrop:bg-ink/40 lg:hidden"
+      className="sheet-fade m-0 h-dvh max-h-none w-full max-w-none bg-bone p-0 text-ink backdrop:bg-ink/40 lg:hidden"
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}

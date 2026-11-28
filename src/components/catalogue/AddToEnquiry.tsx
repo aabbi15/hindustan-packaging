@@ -76,7 +76,7 @@ export function AddToEnquiry({
       </Field>
       <div className="flex flex-col gap-2 sm:flex-row">
         <Button size="lg" onClick={onAdd} disabled={needsVariant} className="sm:flex-1">
-          {justAdded ? <Check aria-hidden className="h-5 w-5" /> : <Plus aria-hidden className="h-5 w-5" />}
+          {justAdded ? <Check aria-hidden className="check-in h-5 w-5" /> : <Plus aria-hidden className="h-5 w-5" />}
           {justAdded ? "Added to enquiry" : inList ? "Update enquiry" : "Add to enquiry"}
         </Button>
         <ButtonLink href={quoteHref} variant="secondary" size="lg" className="sm:flex-1">

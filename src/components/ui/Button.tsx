@@ -6,7 +6,7 @@ type Variant = "primary" | "secondary" | "ghost" | "on-ink";
 type Size = "md" | "lg" | "sm";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-control font-semibold leading-none whitespace-nowrap transition-colors duration-150 ease-out-quick disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer select-none";
+  "inline-flex items-center justify-center gap-2 rounded-control font-semibold leading-none whitespace-nowrap transition-[color,background-color,border-color,scale] duration-150 ease-out-strong active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100 cursor-pointer select-none";
 
 const variants: Record<Variant, string> = {
   // Lime tape on a box: the ink border gives the button an edge against bone (lime/bone is ~1:1).

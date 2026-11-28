@@ -6,11 +6,13 @@ B2B catalogue and quote site for corrugated boxes and paper packaging. Next.js 1
 
 ```bash
 npm install
-cp .env.example .env.local   # fill in contact details and QUOTE_WEBHOOK_URL
+cp .env.example .env.local   # fill in contact details, Supabase and SMTP
 npm run dev                  # http://localhost:3000
 ```
 
-Contact details, the reply-time promise and the quote webhook are read from `.env.local`. Anything left blank is hidden on the site. Without `QUOTE_WEBHOOK_URL`, quote requests are logged to the server console in development and rejected in production.
+Contact details and the reply-time promise are read from `.env.local`. Anything left blank is hidden on the site.
+
+Quote requests are saved to Supabase (table `quote_requests`, artwork in the private `quote-artwork` bucket; run `supabase/quote_requests.sql` once in the SQL Editor) and emailed over SMTP to the addresses in `QUOTE_NOTIFY_TO`. A visitor sees success if at least one of the two worked. With neither configured, requests are logged to the server console in development and rejected in production.
 
 ## Catalogue data
 

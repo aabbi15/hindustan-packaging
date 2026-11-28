@@ -1,18 +1,9 @@
 import Link from "next/link";
-import { IllustrationMat } from "@/components/catalogue/ProductIllustration";
 import { ButtonLink } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 import { Container, Section } from "@/components/ui/primitives";
 import { categoryHref, getCategoryTree, getProductsInSubcategory, subcategoryHref } from "@/lib/catalogue";
-import type { IllustrationKind } from "@/lib/catalogue-ui/illustration-kind";
-
-const ART: Record<string, IllustrationKind> = {
-  "takeaway-restaurant": "takeaway",
-  "pizza-fast-food": "pizza_box",
-  "bakery-desserts": "clamshell",
-  "bowls-tubs-containers": "bowl",
-  "trays-food-holders": "tray",
-  "asian-specialty-food": "takeaway",
-};
+import { HomePhoto, isHomePhoto } from "./HomePhoto";
 
 const BLURB: Record<string, string> = {
   "takeaway-restaurant": "Meal, lunch, burger and sandwich boxes, and food pails.",
@@ -33,7 +24,7 @@ export function FoodPackaging() {
   return (
     <Section id="food-packaging" aria-labelledby="food-title" className="border-y border-rule bg-board">
       <Container>
-        <div className="mb-8 flex flex-col gap-4 lg:mb-12 lg:flex-row lg:items-end lg:justify-between">
+        <Reveal className="mb-8 flex flex-col gap-4 lg:mb-12 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-[60ch] space-y-3">
             <h2 id="food-title" className="font-heading text-h2">
               Food packaging for restaurants, bakeries and cloud kitchens
@@ -62,14 +53,16 @@ export function FoodPackaging() {
           <ButtonLink href={categoryHref(food)} variant="secondary" size="lg" className="self-start">
             All food packaging
           </ButtonLink>
-        </div>
+        </Reveal>
 
-        <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+        <Reveal as="ul" mode="stagger" className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
           {food.children.map((s) => {
             const count = getProductsInSubcategory(s.category_id).length;
             return (
-              <li key={s.category_id} className="flex flex-col overflow-hidden rounded-card border border-rule bg-bone">
-                <IllustrationMat kind={ART[s.slug] ?? "takeaway"} className="rounded-none" />
+              <li key={s.category_id} className="zoom-group flex flex-col overflow-hidden rounded-card border border-rule bg-bone">
+                {isHomePhoto(s.slug) ? (
+                  <HomePhoto photo={s.slug} sizes="(min-width: 1024px) 30vw, (min-width: 768px) 30vw, 46vw" />
+                ) : null}
                 <div className="flex flex-1 flex-col gap-1.5 p-3 sm:p-4">
                   <h3 className="font-subheading text-base sm:text-lg">
                     <Link href={subcategoryHref(food, s)} className="link">
@@ -86,7 +79,7 @@ export function FoodPackaging() {
               </li>
             );
           })}
-        </ul>
+        </Reveal>
       </Container>
     </Section>
   );

@@ -1,33 +1,33 @@
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/Button";
-import { IllustrationMat } from "@/components/catalogue/ProductIllustration";
+import { Reveal } from "@/components/ui/Reveal";
 import { Container, Section } from "@/components/ui/primitives";
 import { getCategoryTree, subcategoryHref } from "@/lib/catalogue";
-import type { IllustrationKind } from "@/lib/catalogue-ui/illustration-kind";
+import { HomePhoto, type HomePhotoKey } from "./HomePhoto";
 
 /**
  * Delivery boxes for online sellers. Everything listed here maps to a real catalogue family or a stated
  * capability (custom size, 3–11 ply, flexo/offset print with logo, barcode and QR, partitions and inserts).
  * Marketplace names are used only to say who the sellers ship through; no partnership or approval is claimed.
  */
-const OFFERS: Array<{ title: string; body: string; href: string; art: IllustrationKind }> = [
+const OFFERS: Array<{ title: string; body: string; href: string; art: HomePhotoKey }> = [
   {
     title: "Mailer boxes",
     body: "Fold-lock corrugated mailers for apparel, accessories and small items. Some styles assemble without glue or tape.",
     href: "/product/corrugated-mailer-box",
-    art: "mailer",
+    art: "mailer-boxes",
   },
   {
     title: "Shipping cartons",
     body: "Regular slotted cartons and other standard styles, made to your product size.",
     href: "/product/corrugated-shipping-box",
-    art: "carton",
+    art: "shipping-cartons",
   },
   {
     title: "Printed boxes",
     body: "Your logo, colours, barcode or QR code, printed by flexographic or offset methods.",
     href: "/product/printed-corrugated-box",
-    art: "carton",
+    art: "printed-boxes",
   },
 ];
 
@@ -42,7 +42,7 @@ export function DeliveryBoxes() {
     <Section id="delivery-boxes" aria-labelledby="delivery-title">
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-          <div className="space-y-5 lg:col-span-5">
+          <Reveal className="space-y-5 lg:col-span-5">
             <h2 id="delivery-title" className="font-heading text-h2">
               Delivery boxes for online sellers
             </h2>
@@ -82,12 +82,12 @@ export function DeliveryBoxes() {
                 </ButtonLink>
               ) : null}
             </div>
-          </div>
+          </Reveal>
 
-          <ul className="grid gap-4 sm:grid-cols-3 lg:col-span-7 lg:grid-cols-3">
+          <Reveal as="ul" mode="stagger" className="grid gap-4 sm:grid-cols-3 lg:col-span-7 lg:grid-cols-3">
             {OFFERS.map((o) => (
-              <li key={o.title} className="flex flex-col overflow-hidden rounded-card border border-rule bg-board">
-                <IllustrationMat kind={o.art} className="rounded-none" />
+              <li key={o.title} className="zoom-group flex flex-col overflow-hidden rounded-card border border-rule bg-board">
+                <HomePhoto photo={o.art} sizes="(min-width: 1024px) 18vw, (min-width: 640px) 30vw, 92vw" />
                 <div className="flex flex-1 flex-col gap-2 p-4">
                   <h3 className="font-subheading text-lg">
                     <Link href={o.href} className="link">
@@ -102,7 +102,7 @@ export function DeliveryBoxes() {
               Amazon, Flipkart and Myntra are trademarks of their owners. We name them only to say where our customers
               sell. We are not affiliated with them.
             </li>
-          </ul>
+          </Reveal>
         </div>
       </Container>
     </Section>

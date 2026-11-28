@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/cn";
 import { PROCESS_STEPS } from "./process";
 
@@ -5,14 +6,24 @@ import { PROCESS_STEPS } from "./process";
  * The real five-step ordering sequence, so numbering is allowed here.
  * A dashed line joins the steps the way a fold line joins panels.
  */
-export function ProcessList({ detailed = false, className }: { detailed?: boolean; className?: string }) {
-  return (
-    <ol className={cn("relative grid gap-8", detailed ? "" : "lg:grid-cols-5 lg:gap-6", className)}>
+export function ProcessList({
+  detailed = false,
+  reveal = false,
+  className,
+}: {
+  detailed?: boolean;
+  /** Steps arrive one by one and the fold line draws across when the list scrolls into view. */
+  reveal?: boolean;
+  className?: string;
+}) {
+  const classes = cn("relative grid gap-8", detailed ? "" : "lg:grid-cols-5 lg:gap-6", className);
+  const items = (
+    <>
       <span
         aria-hidden
         className={cn(
-          "absolute left-[21px] top-3 bottom-3 border-l-[1.5px] border-dashed border-ink/60",
-          detailed ? "" : "lg:left-[22px] lg:right-[calc(20%-22px)] lg:bottom-auto lg:top-[22px] lg:border-l-0 lg:border-t-[1.5px]",
+          "fold-line absolute left-[21px] top-3 bottom-3 border-l-[1.5px] border-dashed border-ink/60",
+          detailed ? "" : "fold-line-h lg:left-[22px] lg:right-[calc(20%-22px)] lg:bottom-auto lg:top-[22px] lg:border-l-0 lg:border-t-[1.5px]",
         )}
       />
       {PROCESS_STEPS.map((step, i) => (
@@ -39,6 +50,13 @@ export function ProcessList({ detailed = false, className }: { detailed?: boolea
           ) : null}
         </li>
       ))}
-    </ol>
+    </>
+  );
+  return reveal ? (
+    <Reveal as="ol" mode="stagger" className={classes}>
+      {items}
+    </Reveal>
+  ) : (
+    <ol className={classes}>{items}</ol>
   );
 }

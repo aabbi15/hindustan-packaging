@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 import { Container } from "@/components/ui/primitives";
 import { site, telHref } from "@/lib/site";
 
@@ -12,7 +13,7 @@ export function QuoteBand({
 }) {
   return (
     <Container className="pb-12 lg:pb-24">
-      <div className="on-ink rounded-card bg-ink px-6 py-10 text-bone sm:px-10 lg:px-14 lg:py-14">
+      <Reveal className="on-ink rounded-card bg-ink px-6 py-10 text-bone sm:px-10 lg:px-14 lg:py-14">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
             <h2 className="font-heading text-h2">{title}</h2>
@@ -36,7 +37,7 @@ export function QuoteBand({
             )}
           </div>
         </div>
-      </div>
+      </Reveal>
     </Container>
   );
 }

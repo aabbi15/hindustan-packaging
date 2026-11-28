@@ -1,17 +1,18 @@
 import Link from "next/link";
+import { Reveal } from "@/components/ui/Reveal";
 import { categoryHref, getCategoryTree, subcategoryHref } from "@/lib/catalogue";
-import { CategoryArt } from "./CategoryArt";
+import { HomePhoto, isHomePhoto } from "./HomePhoto";
 
-/** The six product categories, each with a flat illustration and its first few subcategories. */
+/** The six product categories, each with a photo of several of its products and its first few subcategories. */
 export function CategoryTiles() {
   const categories = getCategoryTree();
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <Reveal as="ul" mode="stagger" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {categories.map((c) => (
-        <li key={c.category_id} className="flex flex-col overflow-hidden rounded-card border border-rule bg-board">
-          <div className="bg-flute px-6 pt-5">
-            <CategoryArt slug={c.slug} className="mx-auto block h-auto w-full max-w-[17rem]" />
-          </div>
+        <li key={c.category_id} className="zoom-group flex flex-col overflow-hidden rounded-card border border-rule bg-board">
+          {isHomePhoto(c.slug) ? (
+            <HomePhoto photo={c.slug} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, 92vw" />
+          ) : null}
           <div className="flex flex-1 flex-col p-5">
             <h3 className="font-subheading text-h3">
               <Link href={categoryHref(c)} className="link">
@@ -30,6 +31,6 @@ export function CategoryTiles() {
           </div>
         </li>
       ))}
-    </ul>
+    </Reveal>
   );
 }

@@ -11,7 +11,7 @@ export function SiteHeader() {
   }));
 
   return (
-    <header className="sticky top-0 z-40 border-b border-rule bg-bone/95 backdrop-blur supports-[backdrop-filter]:bg-bone/85">
+    <header className="header-shadow sticky top-0 z-40 border-b border-rule bg-bone/95 backdrop-blur supports-[backdrop-filter]:bg-bone/85">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-control focus:bg-lime focus:px-3 focus:py-2 focus:font-semibold"

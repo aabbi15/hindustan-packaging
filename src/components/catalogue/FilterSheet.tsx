@@ -49,7 +49,7 @@ export function FilterSheet({
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
-        className="fixed inset-x-0 top-auto bottom-0 m-0 h-auto max-h-[85dvh] w-full max-w-none translate-y-0 flex-col overflow-hidden rounded-t-card border border-b-0 border-rule bg-bone p-0 text-ink shadow-[0_-12px_32px_-12px_rgb(14_14_14/0.35)] transition-transform duration-200 ease-out-quick backdrop:bg-ink/50 open:flex starting:open:translate-y-full lg:hidden"
+        className="sheet-bottom fixed inset-x-0 top-auto bottom-0 m-0 h-auto max-h-[85dvh] w-full max-w-none flex-col overflow-hidden rounded-t-card border border-b-0 border-rule bg-bone p-0 text-ink shadow-[0_-12px_32px_-12px_rgb(14_14_14/0.35)] backdrop:bg-ink/50 open:flex lg:hidden"
       >
         <div className="flex items-center justify-between border-b border-rule px-4 py-2 sm:px-6">
           <h2 id="filter-sheet-title" className="font-subheading text-h3">

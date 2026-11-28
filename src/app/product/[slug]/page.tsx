@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AddToEnquiry } from "@/components/catalogue/AddToEnquiry";
 import { ConfigureBoxPanel } from "@/components/catalogue/ConfigureBoxPanel";
-import { productIllustrationKind, ProductCard, ProductGrid } from "@/components/catalogue/ProductCard";
+import { categoryPhotoKey, ProductCard, ProductGrid } from "@/components/catalogue/ProductCard";
+import { HomePhoto } from "@/components/home/HomePhoto";
 import { ProductGallery } from "@/components/catalogue/ProductImage";
-import { IllustrationMat } from "@/components/catalogue/ProductIllustration";
 import { SelectedSpecs } from "@/components/catalogue/SelectedSpecs";
 import { SpecTable } from "@/components/catalogue/SpecTable";
 import { VariantProvider } from "@/components/catalogue/VariantProvider";
@@ -137,13 +137,14 @@ export default async function ProductPage({ params, searchParams }: Props) {
           <div className="lg:col-span-6 xl:col-span-7">
             {product.media.length > 0 ? (
               <ProductGallery media={product.media} name={product.product_name} />
-            ) : (
-              <IllustrationMat
-                kind={productIllustrationKind(product)}
+            ) : categoryPhotoKey(product) ? (
+              <HomePhoto
+                photo={categoryPhotoKey(product)!}
                 ratio="aspect-[3/2] sm:aspect-[4/3] lg:aspect-square xl:aspect-[4/3]"
-                className="border border-rule p-4 sm:p-10"
+                className="rounded-card border border-rule"
+                sizes="(min-width: 1280px) 58vw, (min-width: 1024px) 50vw, 100vw"
               />
-            )}
+            ) : null}
           </div>
 
           <div className="min-w-0 space-y-6 lg:col-span-6 xl:col-span-5">
