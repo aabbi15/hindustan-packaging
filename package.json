@@ -7,10 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "catalogue": "node scripts/extract-catalogue.mjs && node scripts/apply-additions.mjs && node scripts/build-catalogue.mjs"
+    "catalogue": "node scripts/extract-catalogue.mjs && node scripts/apply-additions.mjs && node scripts/build-catalogue.mjs",
+    "new-post": "node scripts/new-post.mjs",
+    "blog:check": "node scripts/blog-check.mjs"
   },
   "dependencies": {
+    "gray-matter": "^4.0.3",
     "lucide-react": "^1.77.0",
+    "marked": "^18.3.0",
     "next": "16.2.9",
     "nodemailer": "^10.6.1",
     "react": "19.2.4",

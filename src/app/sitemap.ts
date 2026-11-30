@@ -1,6 +1,10 @@
 import type { MetadataRoute } from "next";
 import { getAllProducts, getCategoryTree, productHref, categoryHref, subcategoryHref } from "@/lib/catalogue";
+import { getCategoriesWithPosts, getPublishedPosts } from "@/lib/blog";
 import { site } from "@/lib/site";
+
+// Rebuilt hourly so posts dated for today appear in the sitemap without a redeploy.
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url.replace(/\/$/, "");
@@ -21,7 +25,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/about", 0.5),
     entry("/contact", 0.6),
     entry("/quote", 0.8),
+    entry("/blog", 0.8, "daily"),
   ];
+
+  const blogCategories = getCategoriesWithPosts().map((c) => entry(`/blog/category/${c.slug}`, 0.6, "weekly"));
+  const blogPosts = getPublishedPosts().map((p) => ({
+    url: `${base}/blog/${p.slug}`,
+    lastModified: new Date(`${p.updated ?? p.date}T00:00:00Z`),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
 
   const categories = getCategoryTree().flatMap((c) => [
     entry(categoryHref(c), 0.8, "weekly"),
@@ -30,5 +43,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const products = getAllProducts().map((p) => entry(productHref(p), 0.6));
 
-  return [...staticRoutes, ...categories, ...products];
+  return [...staticRoutes, ...blogCategories, ...blogPosts, ...categories, ...products];
 }
