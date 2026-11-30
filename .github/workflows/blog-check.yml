@@ -1,0 +1,45 @@
+name: Blog check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "content/blog/**"
+      - "scripts/blog-check.mjs"
+      - "src/components/home/industries.ts"
+      - ".github/workflows/blog-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  blog-check:
+    name: Blog check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      # PRs from a blog/ branch may only add or change posts (and the industry page mapping).
+      - name: Only blog files changed
+        if: startsWith(github.head_ref, 'blog/')
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          bad=$(git diff --name-only "origin/$BASE...HEAD" | grep -Ev '^(content/blog/[a-z0-9-]+\.md|src/components/home/industries\.ts)$' || true)
+          if [ -n "$bad" ]; then
+            echo "A blog/ branch may only change content/blog/*.md and src/components/home/industries.ts. Also changed:"
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: Lint every post
+        run: npm run blog:check
