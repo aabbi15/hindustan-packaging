@@ -8,6 +8,7 @@ const COMPANY_LINKS = [
   { label: "Custom boxes", href: "/custom-packaging" },
   { label: "How ordering works", href: "/how-we-work" },
   { label: "Industries", href: "/industries" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
   { label: "Request a quote", href: "/quote" },

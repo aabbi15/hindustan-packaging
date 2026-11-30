@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { ChevronDown, ClipboardList, Menu, Phone, Plus, Minus, X } from "lucide-react";
+import { ChevronDown, Menu, Phone, Plus, Minus, ShoppingCart, X } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { buttonClasses } from "@/components/ui/Button";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
@@ -20,27 +20,32 @@ export type NavCategory = {
 const PRIMARY_LINKS = [
   { label: "Custom boxes", href: "/custom-packaging" },
   { label: "Industries", href: "/industries" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
 
+/** The quote list works like a basket, so it wears a basket icon: people already know what a cart-with-count means. */
 function EnquiryLink({ className }: { className?: string }) {
   const { count } = useEnquiry();
   return (
     <Link
       href="/quote"
-      aria-label={count ? `Enquiry list, ${count} ${count === 1 ? "item" : "items"}` : "Enquiry list"}
-      className={cn("relative inline-flex h-11 w-11 items-center justify-center rounded-control hover:bg-ink/5", className)}
+      aria-label={count ? `Quote list, ${count} ${count === 1 ? "item" : "items"}` : "Quote list"}
+      className={cn("inline-flex h-11 items-center gap-2 rounded-control px-2.5 hover:bg-ink/5", className)}
     >
-      <ClipboardList aria-hidden className="h-6 w-6" />
-      {count ? (
-        <span
-          key={count}
-          className="badge-pop absolute right-0.5 top-0.5 min-w-5 rounded-full border border-ink bg-lime px-1 text-center text-xs font-bold leading-[1.15rem]"
-        >
-          {count}
-        </span>
-      ) : null}
+      <span className="relative">
+        <ShoppingCart aria-hidden className="h-6 w-6" />
+        {count ? (
+          <span
+            key={count}
+            className="badge-pop absolute -right-2.5 -top-2 min-w-5 rounded-full border border-ink bg-lime px-1 text-center text-xs font-bold leading-[1.15rem]"
+          >
+            {count}
+          </span>
+        ) : null}
+      </span>
+      <span className="hidden text-[0.9375rem] font-medium 2xl:inline">Quote list</span>
     </Link>
   );
 }
@@ -107,7 +112,7 @@ export function HeaderClient({ categories, phone }: { categories: NavCategory[];
                   setMegaOpen((o) => !o);
                 }}
                 className={cn(
-                  "inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-control px-3 font-medium hover:bg-ink/5",
+                  "inline-flex min-h-11 cursor-pointer items-center gap-1 whitespace-nowrap rounded-control px-3 font-medium hover:bg-ink/5",
                   (megaOpen || pathname.startsWith("/product")) && "underline decoration-2 underline-offset-8",
                 )}
               >
@@ -120,7 +125,7 @@ export function HeaderClient({ categories, phone }: { categories: NavCategory[];
                 <Link
                   href={l.href}
                   aria-current={pathname.startsWith(l.href) ? "page" : undefined}
-                  className="inline-flex min-h-11 items-center rounded-control px-3 font-medium hover:bg-ink/5 aria-[current=page]:underline aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
+                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-control px-3 font-medium hover:bg-ink/5 aria-[current=page]:underline aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
                 >
                   {l.label}
                 </Link>
@@ -130,12 +135,6 @@ export function HeaderClient({ categories, phone }: { categories: NavCategory[];
         </nav>
 
         <div className="ml-auto flex items-center gap-1 lg:gap-2">
-          {phone ? (
-            <a href={telHref(phone)} className="hidden items-center gap-1.5 px-2 text-[0.9375rem] font-medium xl:inline-flex">
-              <Phone aria-hidden className="h-4 w-4" />
-              {phone}
-            </a>
-          ) : null}
           <EnquiryLink />
           <span className="hidden lg:block">
             <Link href="/quote" className={buttonClasses()}>
