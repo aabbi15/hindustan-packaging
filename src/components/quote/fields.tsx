@@ -1,5 +1,6 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Check } from "lucide-react";
+import { parseQuantity } from "./validation";
 import { Field, FieldError, Hint, Input } from "@/components/ui/Field";
 import { cn } from "@/lib/cn";
 
@@ -97,5 +98,44 @@ export function OptionGroup({
       </div>
       <FieldError id={`${id}-error`}>{error}</FieldError>
     </fieldset>
+  );
+}
+
+export const QTY_PRESETS = [500, 1000, 2500, 5000, 10000] as const;
+
+/** One-tap quantities (Flipkart/Zepto style) so most buyers never type a number. The text field stays for anything else. */
+export function QtyChips({
+  value,
+  onPick,
+  label = "Common quantities",
+  className,
+}: {
+  value: string;
+  onPick: (quantity: number) => void;
+  label?: string;
+  className?: string;
+}) {
+  const current = parseQuantity(value);
+  return (
+    <div role="group" aria-label={label} className={cn("flex flex-wrap gap-2", className)}>
+      {QTY_PRESETS.map((n) => {
+        const selected = current === n;
+        return (
+          <button
+            key={n}
+            type="button"
+            aria-pressed={selected}
+            onClick={() => onPick(n)}
+            className={cn(
+              "inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-full border px-3.5 text-sm tabular-nums transition-[color,background-color,border-color,scale] duration-150 ease-out-strong active:scale-[0.97] sm:min-h-10",
+              selected ? "border-ink bg-lime font-semibold" : "border-control bg-board hover:border-ink",
+            )}
+          >
+            {selected ? <Check aria-hidden className="h-3.5 w-3.5" /> : null}
+            {n.toLocaleString("en-IN")}
+          </button>
+        );
+      })}
+    </div>
   );
 }

@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { Field, Select } from "@/components/ui/Field";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
 import { catalogueItemKey } from "@/lib/enquiry";
-import { describedBy, TextField } from "./fields";
+import { describedBy, QtyChips, TextField } from "./fields";
 import type { PickerProduct } from "./items";
 import { parseQuantity, validateQuantity } from "./validation";
 
@@ -117,8 +117,8 @@ export function ProductPicker({ products }: { products: PickerProduct[] }) {
 
       <TextField
         id="quote-add-product-qty"
-        label="Quantity"
-        hint="Number of pieces."
+        label="How many?"
+        placeholder="e.g. 5,000"
         inputMode="numeric"
         autoComplete="off"
         value={quantity}
@@ -132,12 +132,20 @@ export function ProductPicker({ products }: { products: PickerProduct[] }) {
         }}
         className="max-w-48"
       />
+      <QtyChips
+        value={quantity}
+        onPick={(n) => {
+          setQuantity(String(n));
+          setStatus("");
+          if (errors.quantity) setErrors((cur) => ({ ...cur, quantity: undefined }));
+        }}
+      />
 
-      <Button variant="secondary" onClick={submit}>
+      <Button onClick={submit}>
         <Plus aria-hidden className="h-4 w-4" />
         Add to list
       </Button>
-      <p role="status" className="min-h-5 text-sm text-slate">
+      <p role="status" className="min-h-5 text-sm font-medium text-ok">
         {status}
       </p>
     </div>

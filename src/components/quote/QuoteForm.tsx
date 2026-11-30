@@ -10,7 +10,7 @@ import {
   type FormEvent,
   type ReactNode,
 } from "react";
-import { ArrowLeft, ArrowRight, ChevronDown, CircleAlert, Loader2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown, CircleAlert, Loader2, Package, PencilRuler, Upload, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Field, Textarea } from "@/components/ui/Field";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
@@ -43,6 +43,13 @@ import {
 type Step = 1 | 2 | 3;
 
 const STEP_TITLES: Record<Step, string> = { 1: "What you need", 2: "Delivery", 3: "Your details" };
+const STEP_HINTS: Record<Step, string> = {
+  1: "Pick products or describe a custom box, then say how many.",
+  2: "Where it should go and when you need it.",
+  3: "So we know who to send the quote to.",
+};
+
+const FORM_ID = "quote-form";
 
 const SEND_FAILED =
   "Something went wrong while sending. Check your connection and try again. If you attached large artwork, try without it and send the file by email or WhatsApp.";
@@ -149,8 +156,8 @@ function QuoteFormInner({
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [step, setStep] = useState<Step>(1);
   const [summaryNonce, setSummaryNonce] = useState(0);
-  const [pickerOpen, setPickerOpen] = useState(true);
-  const [boxOpen, setBoxOpen] = useState(false);
+  const [addMode, setAddMode] = useState<"range" | "custom">(products.length > 0 ? "range" : "custom");
+  const [moreOpen, setMoreOpen] = useState(Boolean(initialValues.company || initialValues.gstin || initialValues.message));
 
   const [state, formAction, pending] = useActionState(sendQuote, { ok: true } as QuoteActionState);
   const [seenState, setSeenState] = useState(state);
@@ -247,7 +254,8 @@ function QuoteFormInner({
 
   function focusField(key: string) {
     setStep(stepOfKey(key));
-    if (key === "items") setPickerOpen(true);
+    if (key === "items" && products.length > 0) setAddMode("range");
+    if (key === "items" && products.length === 0) setAddMode("custom");
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         let el: HTMLElement | null = null;
@@ -304,18 +312,48 @@ function QuoteFormInner({
     return FIELD_LABELS[key] ?? key;
   }
 
-  const section = (n: Step) => cn(n === step ? "step-in block lg:animate-none" : "hidden lg:block");
+  const section = (n: Step) =>
+    cn(
+      "overflow-hidden rounded-card border border-rule bg-board shadow-[0_1px_0_rgb(14_14_14/0.04)]",
+      n === step ? "step-in block lg:animate-none" : "hidden lg:block",
+    );
+
+  // Silent "is this step finished?" check that drives the green ticks. Errors are only shown after blur or Next.
+  const clean = (keys: TextFieldKey[]) => keys.every((key) => validateField(key, values, 0) === null);
+  const done: Record<Step, boolean> = {
+    1: items.length > 0 && items.every((item) => validateQuantity(item.quantity) === null),
+    2: clean(["city", "pin", "orderType"]),
+    3: clean(["name", "email", "phone", "company", "gstin", "message"]),
+  };
+
   const stepHeading = (n: Step) => (
-    <h2
-      id={`quote-step-${n}`}
-      ref={(el) => {
-        headingRefs.current[n] = el;
-      }}
-      tabIndex={-1}
-      className="font-heading text-h2 scroll-mt-24 focus:outline-none"
-    >
-      {STEP_TITLES[n]}
-    </h2>
+    <div className="flex items-center gap-3 border-b border-rule bg-flute/60 px-4 py-3.5 sm:px-6 sm:py-4">
+      <span
+        aria-hidden
+        className={cn(
+          "flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-base font-bold tabular-nums transition-colors duration-300 ease-out-strong",
+          done[n] ? "bg-ok text-white" : "bg-ink text-bone",
+        )}
+      >
+        {done[n] ? <Check className="check-in h-5 w-5" strokeWidth={3} /> : n}
+      </span>
+      <div className="min-w-0 flex-1">
+        <h2
+          id={`quote-step-${n}`}
+          ref={(el) => {
+            headingRefs.current[n] = el;
+          }}
+          tabIndex={-1}
+          className="scroll-mt-24 font-subheading text-h3 focus:outline-none"
+        >
+          {STEP_TITLES[n]}
+        </h2>
+        <p className="text-sm text-slate">{STEP_HINTS[n]}</p>
+      </div>
+      {done[n] ? (
+        <span className="shrink-0 rounded-full bg-ok-soft px-2.5 py-0.5 text-sm font-semibold text-ok">Done</span>
+      ) : null}
+    </div>
   );
 
   const submitLabel = pending ? (
@@ -327,40 +365,57 @@ function QuoteFormInner({
     "Send quote request"
   );
 
-  return (
-    <div className="grid gap-8 lg:grid-cols-12 lg:gap-x-12">
-      <aside
-        aria-label="About this request"
-        className="space-y-6 lg:sticky lg:top-24 lg:col-start-8 lg:col-end-13 lg:row-start-1 lg:max-h-[calc(100dvh-7rem)] lg:self-start lg:overflow-y-auto lg:p-1 lg:-m-1"
-      >
-        <div className="hidden lg:block">
-          <QuoteSummary />
-        </div>
-        {children}
-      </aside>
+  const addTiles = [
+    { mode: "range", title: "From our range", hint: "Cups, boxes, bags and more", Icon: Package },
+    { mode: "custom", title: "Custom size box", hint: "Made to your size", Icon: PencilRuler },
+  ] as const;
 
+  return (
+    <div className="grid gap-6 lg:grid-cols-12 lg:gap-x-10">
       <form
+        id={FORM_ID}
         noValidate
         onSubmit={handleSubmit}
         aria-label="Quote request"
-        className="relative space-y-8 pb-28 lg:col-start-1 lg:col-end-8 lg:row-start-1 lg:pb-0"
+        className="relative space-y-5 pb-28 lg:col-span-7 lg:col-start-1 lg:row-start-1 lg:pb-0"
       >
+        {/* Phone progress: three dots joined by a line; only the current step carries its name. */}
         <div ref={topRef} className="scroll-mt-20 lg:hidden">
           <nav aria-label="Progress">
-            <p className="font-semibold">
-              Step {step} of 3: <span className="font-normal text-slate">{STEP_TITLES[step]}</span>
-            </p>
-            <ol className="mt-2 grid grid-cols-3 gap-1.5">
+            <ol className="flex items-center">
               {([1, 2, 3] as const).map((n) => (
                 <li
                   key={n}
                   aria-current={n === step ? "step" : undefined}
-                  className={cn("h-1.5 rounded-full transition-colors duration-300 ease-out-strong", n <= step ? "bg-ink" : "bg-rule")}
+                  className={cn("flex items-center", n < 3 && "flex-1")}
                 >
-                  <span className="sr-only">
-                    Step {n}: {STEP_TITLES[n]}
-                    {n < step ? ", done" : ""}
+                  <span
+                    aria-hidden
+                    className={cn(
+                      "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-[1.5px] text-sm font-bold tabular-nums transition-colors duration-300 ease-out-strong",
+                      done[n] && n !== step
+                        ? "border-ok bg-ok text-white"
+                        : n === step
+                          ? "border-ink bg-ink text-bone"
+                          : "border-control bg-board text-slate",
+                    )}
+                  >
+                    {done[n] && n !== step ? <Check className="h-4 w-4" strokeWidth={3} /> : n}
                   </span>
+                  <span className={cn("ml-2 text-sm font-semibold", n !== step && "sr-only")}>
+                    <span className="sr-only">Step {n} of 3: </span>
+                    {STEP_TITLES[n]}
+                    {n < step ? <span className="sr-only">, done</span> : null}
+                  </span>
+                  {n < 3 ? (
+                    <span
+                      aria-hidden
+                      className={cn(
+                        "mx-2 h-0.5 flex-1 rounded-full transition-colors duration-300 ease-out-strong",
+                        n < step ? "bg-ok" : "bg-rule",
+                      )}
+                    />
+                  ) : null}
                 </li>
               ))}
             </ol>
@@ -405,141 +460,147 @@ function QuoteFormInner({
         </div>
 
         {/* Step 1 */}
-        <section aria-labelledby="quote-step-1" className={cn(section(1), "space-y-6")}>
+        <section aria-labelledby="quote-step-1" className={section(1)}>
           {stepHeading(1)}
-
-          <div className="space-y-3">
-            <h3 className="font-subheading text-h3">Your list</h3>
-            <ItemList errors={errors} onError={setError} />
-            {errors.items ? (
-              <p id="quote-items-error" className="flex items-start gap-1.5 text-sm font-medium text-cut">
-                <CircleAlert aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
-                <span>{errors.items}</span>
-              </p>
+          <div className="space-y-7 p-4 sm:p-6">
+            {items.length > 0 ? (
+              <div className="space-y-3">
+                <h3 className="font-subheading text-lg">Your list</h3>
+                <ItemList errors={errors} onError={setError} />
+              </div>
             ) : null}
+
+            <div className="space-y-3">
+              <h3 className="font-subheading text-lg">
+                {items.length > 0 ? "Add another item" : "What would you like a quote for?"}
+              </h3>
+              {errors.items ? (
+                <p id="quote-items-error" className="flex items-start gap-1.5 text-sm font-medium text-cut">
+                  <CircleAlert aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
+                  <span>{errors.items}</span>
+                </p>
+              ) : null}
+
+              {products.length > 0 ? (
+                <div role="group" aria-label="Choose how to add an item" className="grid grid-cols-2 gap-2.5">
+                  {addTiles.map(({ mode, title, hint, Icon }) => (
+                    <button
+                      key={mode}
+                      type="button"
+                      aria-pressed={addMode === mode}
+                      onClick={() => setAddMode(mode)}
+                      className="flex cursor-pointer items-start gap-2.5 rounded-card border-[1.5px] border-rule bg-board p-3 text-left transition-[color,background-color,border-color,scale] duration-150 ease-out-strong hover:border-ink active:scale-[0.98] aria-pressed:border-ink aria-pressed:bg-lime"
+                    >
+                      <Icon aria-hidden className="mt-0.5 h-5 w-5 shrink-0" />
+                      <span className="min-w-0">
+                        <span className="block font-semibold leading-snug">{title}</span>
+                        <span className="block text-sm leading-snug text-slate max-sm:hidden">{hint}</span>
+                      </span>
+                      {addMode === mode ? <Check aria-hidden className="ml-auto h-4 w-4 shrink-0" strokeWidth={3} /> : null}
+                    </button>
+                  ))}
+                </div>
+              ) : null}
+
+              {products.length > 0 ? (
+                <div hidden={addMode !== "range"} className="rounded-card border border-rule bg-bone/60 p-4">
+                  <ProductPicker products={products} />
+                </div>
+              ) : null}
+              <div hidden={products.length > 0 && addMode !== "custom"} className="rounded-card border border-rule bg-bone/60 p-4">
+                <CustomBoxForm />
+              </div>
+            </div>
+
+            <ArtworkField fileRef={fileRef} error={errors.artwork} onError={(m) => setError("artwork", m)} />
           </div>
-
-          {products.length > 0 ? (
-            <Disclosure title="Add a product from our range" open={pickerOpen} onToggle={setPickerOpen}>
-              <ProductPicker products={products} />
-            </Disclosure>
-          ) : null}
-          <Disclosure title="Add a custom corrugated box" open={boxOpen} onToggle={setBoxOpen}>
-            <CustomBoxForm />
-          </Disclosure>
-
-          <ArtworkField fileRef={fileRef} error={errors.artwork} onError={(m) => setError("artwork", m)} />
         </section>
 
         {/* Step 2 */}
-        <section
-          aria-labelledby="quote-step-2"
-          className={cn(section(2), "space-y-6 lg:border-t lg:border-rule lg:pt-10")}
-        >
+        <section aria-labelledby="quote-step-2" className={section(2)}>
           {stepHeading(2)}
-          <div className="grid gap-5 sm:grid-cols-2">
-            <TextField
-              id="quote-city"
-              name="city"
-              label="City or town"
-              autoComplete="address-level2"
-              value={values.city}
-              error={errors.city}
-              onChange={(e) => setValue("city", e.target.value)}
-              onBlur={() => blur("city")}
+          <div className="space-y-6 p-4 sm:p-6">
+            <div className="grid gap-5 sm:grid-cols-2">
+              <TextField
+                id="quote-city"
+                name="city"
+                label="City or town"
+                autoComplete="address-level2"
+                value={values.city}
+                error={errors.city}
+                onChange={(e) => setValue("city", e.target.value)}
+                onBlur={() => blur("city")}
+              />
+              <TextField
+                id="quote-pin"
+                name="pin"
+                label="PIN code"
+                inputMode="numeric"
+                autoComplete="postal-code"
+                maxLength={6}
+                value={values.pin}
+                error={errors.pin}
+                onChange={(e) => setValue("pin", e.target.value.replace(/\D/g, "").slice(0, 6))}
+                onBlur={() => blur("pin")}
+              />
+            </div>
+            <OptionGroup
+              id="quote-orderType"
+              legend="Is this a one-off or a repeat order?"
+              name="orderType"
+              value={values.orderType}
+              onChange={(v) => setValue("orderType", v === "repeat" ? "repeat" : "one_off")}
+              options={ORDER_TYPES}
+              error={errors.orderType}
             />
             <TextField
-              id="quote-pin"
-              name="pin"
-              label="PIN code"
-              inputMode="numeric"
-              autoComplete="postal-code"
-              maxLength={6}
-              value={values.pin}
-              error={errors.pin}
-              onChange={(e) => setValue("pin", e.target.value.replace(/\D/g, "").slice(0, 6))}
-              onBlur={() => blur("pin")}
+              id="quote-requiredBy"
+              name="requiredBy"
+              type="date"
+              label="Required by"
+              optional
+              hint="The date you need the order delivered, if there is one."
+              autoComplete="off"
+              value={values.requiredBy}
+              error={errors.requiredBy}
+              onChange={(e) => setValue("requiredBy", e.target.value)}
+              onBlur={() => blur("requiredBy")}
+              className="max-w-64"
             />
           </div>
-          <TextField
-            id="quote-requiredBy"
-            name="requiredBy"
-            type="date"
-            label="Required by"
-            optional
-            hint="The date you need the order delivered, if there is one."
-            autoComplete="off"
-            value={values.requiredBy}
-            error={errors.requiredBy}
-            onChange={(e) => setValue("requiredBy", e.target.value)}
-            onBlur={() => blur("requiredBy")}
-            className="max-w-64"
-          />
-          <OptionGroup
-            id="quote-orderType"
-            legend="Is this a one-off or a repeat order?"
-            name="orderType"
-            value={values.orderType}
-            onChange={(v) => setValue("orderType", v === "repeat" ? "repeat" : "one_off")}
-            options={ORDER_TYPES}
-            error={errors.orderType}
-          />
         </section>
 
         {/* Step 3 */}
-        <section
-          aria-labelledby="quote-step-3"
-          className={cn(section(3), "space-y-6 lg:border-t lg:border-rule lg:pt-10")}
-        >
+        <section aria-labelledby="quote-step-3" className={section(3)}>
           {stepHeading(3)}
-          <div className="grid gap-5 sm:grid-cols-2">
-            <TextField
-              id="quote-name"
-              name="name"
-              label="Your name"
-              autoComplete="name"
-              value={values.name}
-              error={errors.name}
-              onChange={(e) => setValue("name", e.target.value)}
-              onBlur={() => blur("name")}
-            />
-            <TextField
-              id="quote-company"
-              name="company"
-              label="Company"
-              optional
-              autoComplete="organization"
-              value={values.company}
-              error={errors.company}
-              onChange={(e) => setValue("company", e.target.value)}
-              onBlur={() => blur("company")}
-            />
-          </div>
-          <TextField
-            id="quote-email"
-            name="email"
-            type="email"
-            label="Work email"
-            autoComplete="email"
-            spellCheck={false}
-            value={values.email}
-            error={errors.email}
-            onChange={(e) => setValue("email", e.target.value)}
-            onBlur={() => blur("email")}
-          />
-          <div className="space-y-2">
-            <TextField
-              id="quote-phone"
-              name="phone"
-              type="tel"
-              label="Phone"
-              autoComplete="tel"
-              value={values.phone}
-              error={errors.phone}
-              onChange={(e) => setValue("phone", e.target.value)}
-              onBlur={() => blur("phone")}
-            />
-            <label className="flex min-h-11 cursor-pointer items-center gap-3 text-[0.9375rem]">
+          <div className="space-y-6 p-4 sm:p-6">
+            <div className="lg:hidden">
+              <QuoteSummary compact onEdit={() => setStep(1)} />
+            </div>
+            <div className="grid gap-5 sm:grid-cols-2">
+              <TextField
+                id="quote-name"
+                name="name"
+                label="Your name"
+                autoComplete="name"
+                value={values.name}
+                error={errors.name}
+                onChange={(e) => setValue("name", e.target.value)}
+                onBlur={() => blur("name")}
+              />
+              <TextField
+                id="quote-phone"
+                name="phone"
+                type="tel"
+                label="Phone"
+                autoComplete="tel"
+                value={values.phone}
+                error={errors.phone}
+                onChange={(e) => setValue("phone", e.target.value)}
+                onBlur={() => blur("phone")}
+              />
+            </div>
+            <label className="-mt-2 flex min-h-11 cursor-pointer items-center gap-3 text-[0.9375rem]">
               <input
                 type="checkbox"
                 name="whatsapp"
@@ -549,45 +610,86 @@ function QuoteFormInner({
               />
               Also contact me on WhatsApp
             </label>
-          </div>
-          <TextField
-            id="quote-gstin"
-            name="gstin"
-            label="GSTIN"
-            optional
-            hint="15 characters, for example 27AAAAA0000A1Z5. Add it if you want a GST invoice."
-            autoComplete="off"
-            spellCheck={false}
-            autoCapitalize="characters"
-            maxLength={20}
-            value={values.gstin}
-            error={errors.gstin}
-            onChange={(e) => setValue("gstin", e.target.value)}
-            onBlur={() => {
-              const next = { ...values, gstin: values.gstin.replace(/\s/g, "").toUpperCase() };
-              setValues(next);
-              setError("gstin", validateField("gstin", next, localTodayUtcMs()));
-            }}
-          />
-          <Field
-            label="Message"
-            htmlFor="quote-message"
-            optional
-            hint="Anything that helps us quote: how the box is used, strength needs, delivery limits."
-            error={errors.message}
-          >
-            <Textarea
-              id="quote-message"
-              name="message"
-              rows={4}
-              autoComplete="off"
-              value={values.message}
-              aria-invalid={errors.message ? true : undefined}
-              aria-describedby={describedBy("quote-message", { hint: true, error: Boolean(errors.message) })}
-              onChange={(e) => setValue("message", e.target.value)}
-              onBlur={() => blur("message")}
+            <TextField
+              id="quote-email"
+              name="email"
+              type="email"
+              label="Work email"
+              autoComplete="email"
+              spellCheck={false}
+              value={values.email}
+              error={errors.email}
+              onChange={(e) => setValue("email", e.target.value)}
+              onBlur={() => blur("email")}
             />
-          </Field>
+
+            <Disclosure
+              title="Add company, GSTIN or a note"
+              hint="Optional"
+              open={moreOpen || Boolean(errors.company || errors.gstin || errors.message)}
+              onToggle={setMoreOpen}
+            >
+              <div className="space-y-5">
+                <TextField
+                  id="quote-company"
+                  name="company"
+                  label="Company"
+                  optional
+                  autoComplete="organization"
+                  value={values.company}
+                  error={errors.company}
+                  onChange={(e) => setValue("company", e.target.value)}
+                  onBlur={() => blur("company")}
+                />
+                <TextField
+                  id="quote-gstin"
+                  name="gstin"
+                  label="GSTIN"
+                  optional
+                  hint="15 characters, for example 27AAAAA0000A1Z5. Add it if you want a GST invoice."
+                  autoComplete="off"
+                  spellCheck={false}
+                  autoCapitalize="characters"
+                  maxLength={20}
+                  value={values.gstin}
+                  error={errors.gstin}
+                  onChange={(e) => setValue("gstin", e.target.value)}
+                  onBlur={() => {
+                    const next = { ...values, gstin: values.gstin.replace(/\s/g, "").toUpperCase() };
+                    setValues(next);
+                    setError("gstin", validateField("gstin", next, localTodayUtcMs()));
+                  }}
+                />
+                <Field
+                  label="Message"
+                  htmlFor="quote-message"
+                  optional
+                  hint="Anything that helps us quote: how the box is used, strength needs, delivery limits."
+                  error={errors.message}
+                >
+                  <Textarea
+                    id="quote-message"
+                    name="message"
+                    rows={4}
+                    autoComplete="off"
+                    value={values.message}
+                    aria-invalid={errors.message ? true : undefined}
+                    aria-describedby={describedBy("quote-message", { hint: true, error: Boolean(errors.message) })}
+                    onChange={(e) => setValue("message", e.target.value)}
+                    onBlur={() => blur("message")}
+                  />
+                </Field>
+              </div>
+            </Disclosure>
+
+            {/* Desktop submit, repeated under the last field so nobody has to look for it. */}
+            <div className="hidden border-t border-rule pt-6 lg:block">
+              <Button type="submit" size="lg" disabled={pending} aria-disabled={pending} className="w-full sm:w-auto">
+                {submitLabel}
+              </Button>
+              <p className="mt-3 text-sm text-slate">We use these details only to reply to this request.</p>
+            </div>
+          </div>
         </section>
 
         <input type="hidden" name="items" value={JSON.stringify(items)} />
@@ -597,14 +699,6 @@ function QuoteFormInner({
             Leave this field empty
             <input type="text" name="contact_url" tabIndex={-1} autoComplete="off" />
           </label>
-        </div>
-
-        {/* Desktop submit */}
-        <div className="hidden border-t border-rule pt-8 lg:block">
-          <Button type="submit" size="lg" disabled={pending} aria-disabled={pending}>
-            {submitLabel}
-          </Button>
-          <p className="mt-3 text-sm text-slate">We use these details only to reply to this request.</p>
         </div>
 
         {/* Mobile step bar */}
@@ -635,17 +729,36 @@ function QuoteFormInner({
           </div>
         </div>
       </form>
+
+      {/* Sticky summary on desktop (with the send button), guidance on phones. DOM order keeps the form first for keyboards. */}
+      <aside
+        aria-label="About this request"
+        className="space-y-6 max-lg:order-first lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:self-start lg:overflow-y-auto lg:p-1 lg:-m-1"
+      >
+        <div className="hidden lg:block">
+          <QuoteSummary
+            cta={
+              <Button type="submit" form={FORM_ID} size="lg" disabled={pending} aria-disabled={pending} className="w-full">
+                {submitLabel}
+              </Button>
+            }
+          />
+        </div>
+        {children}
+      </aside>
     </div>
   );
 }
 
 function Disclosure({
   title,
+  hint,
   open,
   onToggle,
   children,
 }: {
   title: string;
+  hint?: string;
   open: boolean;
   onToggle: (open: boolean) => void;
   children: ReactNode;
@@ -654,13 +767,16 @@ function Disclosure({
     <details
       open={open}
       onToggle={(e) => onToggle(e.currentTarget.open)}
-      className="group rounded-card border border-rule bg-board"
+      className="group rounded-card border border-rule bg-bone/60"
     >
-      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-subheading text-lg [&::-webkit-details-marker]:hidden">
-        {title}
-        <ChevronDown aria-hidden className="h-5 w-5 shrink-0 transition-transform duration-150 group-open:rotate-180" />
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
+        <span>
+          {title}
+          {hint ? <span className="ml-2 font-normal text-slate">({hint.toLowerCase()})</span> : null}
+        </span>
+        <ChevronDown aria-hidden className="h-5 w-5 shrink-0 transition-transform duration-200 ease-out-strong group-open:rotate-180" />
       </summary>
-      <div className="border-t border-rule p-4">{children}</div>
+      <div className="border-t border-rule bg-board p-4">{children}</div>
     </details>
   );
 }
@@ -677,8 +793,13 @@ function ArtworkField({
   const [fileName, setFileName] = useState("");
 
   return (
+    <div className="flex items-start gap-3 rounded-card border-[1.5px] border-dashed border-control bg-bone/40 p-4">
+      <span aria-hidden className="flex h-11 w-11 shrink-0 items-center justify-center rounded-card bg-flute text-kraft-deep">
+        <Upload className="h-5 w-5" />
+      </span>
+      <div className="min-w-0 flex-1">
     <Field
-      label="Artwork"
+      label="Have a logo or artwork?"
       htmlFor="quote-artwork"
       optional
       hint={
@@ -728,5 +849,7 @@ function ArtworkField({
         ) : null}
       </div>
     </Field>
+      </div>
+    </div>
   );
 }

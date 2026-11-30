@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { Field, Select } from "@/components/ui/Field";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
 import type { CustomBoxEnquiryItem } from "@/lib/enquiry";
-import { describedBy, OptionGroup, TextField } from "./fields";
+import { describedBy, OptionGroup, QtyChips, TextField } from "./fields";
 import { BOX_STYLES, PLY_OPTIONS, PRINT_OPTIONS, UNIT_OPTIONS } from "./items";
 import { MAX_DIMENSION, parseDecimal, parseQuantity, validateQuantity } from "./validation";
 
@@ -169,8 +169,8 @@ export function CustomBoxForm() {
 
       <TextField
         id="quote-box-quantity"
-        label="Quantity"
-        hint="Number of boxes."
+        label="How many boxes?"
+        placeholder="e.g. 1,000"
         inputMode="numeric"
         autoComplete="off"
         value={quantity}
@@ -185,12 +185,20 @@ export function CustomBoxForm() {
         }}
         className="max-w-48"
       />
+      <QtyChips
+        value={quantity}
+        onPick={(n) => {
+          setQuantity(String(n));
+          setStatus("");
+          if (errors.quantity) setError("quantity", undefined);
+        }}
+      />
 
-      <Button variant="secondary" onClick={submit}>
+      <Button onClick={submit}>
         <Plus aria-hidden className="h-4 w-4" />
         Add custom box to list
       </Button>
-      <p role="status" className="min-h-5 text-sm text-slate">
+      <p role="status" className="min-h-5 text-sm font-medium text-ok">
         {status}
       </p>
     </div>
