@@ -80,15 +80,19 @@ Supporting content (supplied by the client, never invented): plant photos, machi
 /products/[category]/[subcategory] Product-family cards + filters, e.g. /products/cups-beverage-packaging/paper-cups
 /product/[slug]                    One page per product family (variant selector + spec table), e.g. /product/double-wall-paper-cup?v=<variant_id>
 /custom-packaging                  Dieline builder + measuring, ply/flute, print and MOQ guidance (accepts ?style=)
-/industries                        Industry applications, with #anchors per industry
+/industries                        Per industry: photo, what it needs, 3 example products, one guide, quote CTA (#anchor per industry). Data in src/components/home/industries.ts
 /how-we-work                       Process: enquiry → sample → approval → production → dispatch
 /about                             What we make and how
 /quote                             RFQ form (accepts ?product=<id or slug>&variant=&qty=)
 /quote/thanks                      Confirmation with reference number + reply-time promise
 /contact                           Addresses, map, phone, WhatsApp, email
+/blog                              Guides index (paginated: /blog/page/[n]); see docs/BLOG.md
+/blog/category/[category]          Topic hub per category (paginated)
+/blog/[slug]                       Article: short-answer box, contents, FAQ, related links, quote CTA
+/blog/feed.xml                     RSS feed
 ```
 
-- The primary navigation has five items: **Products** (mega menu), **Custom packaging**, **Industries**, **About**, **Contact**, plus a persistent **Get a quote** button.
+- The primary navigation has six items: **Products** (mega menu), **Custom packaging**, **Industries**, **Blog**, **About**, **Contact**, plus a persistent **Get a quote** button.
 - The **enquiry list** works like a basket for quotes, not a checkout. Buyers add several product variants and quantities, then submit one RFQ. Typical orders mix items such as cups, lids and carriers, so this matters for B2B.
 - Every product and variant has a deep-linkable URL. Selected variant and filters live in `searchParams` so links shared on WhatsApp reopen the same state.
 
@@ -165,6 +169,7 @@ The three brand colours come from the logo brief. Supporting colours are named a
 | `kraft` | `#B5875A` | Material fills: the dieline board, illustration, image mats |
 | `kraft-deep` | `#7A5232` | Small material accents and badges on light backgrounds |
 | `flute` | `#E6DCCB` | Alternate section band and table zebra striping |
+| `ok` / `ok-soft` | `#1A7F37` / `#E3F2E7` | Completed steps and reassurance ticks on the quote flow. White on `ok` is 5:1. Never a brand accent |
 | `cut` | `#C8102E` | Dieline cut lines **and** error states, the two places "red" means stop |
 | `rule` | `#DAD5CA` | Decorative dividers only |
 | `control` | `#7D7A72` | Input, checkbox and select borders (≥ 3:1 non-text contrast) |
@@ -271,7 +276,7 @@ The build is mobile-first with Tailwind v4's default breakpoints: `sm` 640, `md`
 
 | Component | Mobile (< 768) | Tablet (768–1023) | Desktop (≥ 1024) |
 |---|---|---|---|
-| Header | Monogram logo (mark + `HindPack`), enquiry-list icon with count, menu button. Hides on scroll down and returns on scroll up | Same as mobile | Horizontal lockup, full nav, phone number, **Get a quote** button. Sticky at 64 px |
+| Header | Monogram logo (mark + `HindPack`), quote-list basket icon with count, menu button. Hides on scroll down and returns on scroll up | Same as mobile | Horizontal lockup, full nav, **Get a quote** button (phone lives on Contact, footer and the mobile menu). Sticky at 64 px |
 | Products menu | Full-screen drawer with accordion groups and a search field at the top | Drawer | Mega menu: 3 columns of groups and families, plus one featured tile |
 | Primary actions | **Sticky bottom bar**: `Get a quote` (primary), `WhatsApp`, `Call` | Sticky bottom bar | In header and inline. No bottom bar |
 | Hero dieline | Headline, then dieline, then L/W/H inputs in one row of three (`inputmode="decimal"`), then CTA | Two columns at 6/6 | Two columns at 5/7 with live callouts |
@@ -280,7 +285,7 @@ The build is mobile-first with Tailwind v4's default breakpoints: `sm` 640, `md`
 | Spec table | Each variant becomes a **stacked card** (label on the left, value on the right). A `Compare as table` toggle switches to a scrollable table with a sticky first column | Scrollable table, sticky first column | Full table with sticky header row and row selection |
 | Variant selector | Horizontally scrollable chips with snap points and visible overflow fade | Wrapping chips | Wrapping chips |
 | Product gallery | Swipeable carousel with dots and counter, tap to zoom | Same | Thumbnails on the left, main image on the right |
-| RFQ form | One column, three steps with a progress indicator | One column | Two columns: form at 7/12, sticky summary of enquiry items and reply-time promise at 5/12 |
+| RFQ form | One column, three steps with a stepper (done = green tick) and a review of the list before sending | One column | Two columns: three step cards at 7/12, sticky "Your quote request" summary at 5/12 with the reassurance ticks and the **Send quote request** button |
 | Footer | Accordion link groups, then contact block | Two columns | Four columns |
 
 ### 6.3 Mobile performance budget
@@ -379,6 +384,7 @@ Form rules, from the skills and RFQ research:
 - Visible labels above fields, never placeholder-only labels. Use the correct `type`, `inputmode` and `autocomplete` (`organization`, `email`, `tel`, `postal-code`).
 - Validate on blur. Errors appear next to the field in `cut` with an icon, and an error summary is announced with `aria-live` on submit.
 - Before the form, state MOQ, typical lead time, and **"We reply within N working hours"** with the person or team who replies.
+- The quote page follows the cart-and-checkout pattern buyers already know from Amazon, Flipkart and Zepto: a coloured header band with three reassurance ticks, white step cards on bone with numbered badges that turn green when complete, a basket-style list with one-tap quantity chips (500, 1,000, 2,500, 5,000, 10,000), and a sticky summary that holds the send button. Optional fields (company, GSTIN, message) sit behind one "Add company, GSTIN or a note" disclosure. `ok` green is used only for completed steps and reassurance ticks.
 - The submit label says what happens: **"Send quote request"**. The confirmation page shows a reference number, a summary, the reply-time promise and a WhatsApp link. It never just says "Submitted successfully".
 - Drafts persist in `localStorage` so a mobile buyer can leave and return.
 

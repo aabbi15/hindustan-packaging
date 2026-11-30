@@ -6,6 +6,8 @@
 | `web-design-guidelines` | https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines | `5a37a6329fbad3666c3207392a6a7c0110e92efb` | Vercel Labs agent-skills repo |
 | `ui-ux-pro-max` | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | `6ec2bb58334ca3014573c4cbd4834ee3a40afd9d` | MIT, `ui-ux-pro-max/LICENSE` |
 | `animate`, `animation-performance`, `animation-vocabulary`, `review-animations`, `improve-animations`, `find-animation-opportunities` | https://github.com/emilkowalski/skills | installed via `npx skills add emilkowalski/skills` (see `skills-lock.json`) | See upstream repo |
+| `seo-audit`, `ai-seo`, `content-strategy`, `schema` | https://github.com/coreyhaines31/marketingskills | installed via `npx skills add` (see `skills-lock.json`) | See upstream repo |
+| `seo` | https://github.com/addyosmani/web-quality-skills | installed via `npx skills add` (see `skills-lock.json`) | See upstream repo |
 
 Local changes:
 
