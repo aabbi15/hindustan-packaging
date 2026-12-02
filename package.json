@@ -12,6 +12,7 @@
     "blog:check": "node scripts/blog-check.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.77.0",
     "marked": "^18.3.0",

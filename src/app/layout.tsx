@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { EnquiryProvider } from "@/components/enquiry/EnquiryProvider";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SiteFooter />
           <MobileActionBar phone={site.phone} whatsapp={site.whatsapp} />
         </EnquiryProvider>
+        <Analytics />
       </body>
     </html>
   );
